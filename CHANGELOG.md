@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `codes.md`: the 9 codes from the automated check tried in the game on 30 Nov. Already used on this account
+  ("Redemption limit reached!" or "Redeemed"): `GOBBLE`, `Bw8Gkp9Kn`, `Bw8Qk3E4j`, `7VAEyXPV7`, `KS27TGS`. Expired:
+  `1T1G2D2`, `SAYHIHI`, `THANKS4WORK`. `THANKS` is not a code ("Gift Code not found!") and went to the baseline.
 - `troops.md`, `profile.md`: 21 Nov after the King's Castle rallies: 30,962 / 48,786 / 39,348 troops (119,096, −78,869),
   infirmary full (75,800 / 75,800); power 20,585,227, kills 736,458, stamina 127 / 200, gems 22,010. Infantry card:
   about 74,100 more.

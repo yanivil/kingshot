@@ -22,15 +22,6 @@ with ✓.
 
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
-| `Bw8Gkp9Kn` | Not recorded | Unverified: found by the automated gift-code check on 21 Nov, listed on 2 trackers (kingshot.net, kingshotguide.org); not tried in the game yet | 2026-11-21 |
-| `SAYHIHI` | Not recorded | Unverified: found by the automated gift-code check on 21 Nov, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-11-21 |
-| `1T1G2D2` | Not recorded | Unverified: found by the automated gift-code check on 23 Nov, listed on 3 trackers (kingshot.net, kingshotguide.org, kingshotmastery.com); not tried in the game yet | 2026-11-23 |
-| `Bw8Qk3E4j` | Not recorded | Unverified: found by the automated gift-code check on 23 Nov, listed on 2 trackers (kingshot.net, kingshotguide.org); not tried in the game yet | 2026-11-23 |
-| `KS27TGS` | Not recorded | Unverified: found by the automated gift-code check on 23 Nov, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-11-23 |
-| `THANKS4WORK` | Not recorded | Unverified: found by the automated gift-code check on 23 Nov, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-11-23 |
-| `7VAEyXPV7` | Not recorded | Unverified: found by the automated gift-code check on 23 Nov, listed on one tracker only (kingshot.net), so less certain; not tried in the game yet | 2026-11-23 |
-| `THANKS` | Not recorded | Unverified: found by the automated gift-code check on 25 Nov, listed on one tracker only (boostbot.org), so less certain; not tried in the game yet | 2026-11-25 |
-| `GOBBLE` | Not recorded | Unverified: found by the automated gift-code check on 27 Nov, listed on 5 trackers (boostbot.org, kingshot.net, kingshotguide.org, kingshotmastery.com, kingshotoptimizer.com); not tried in the game yet | 2026-11-27 |
 
 ## Expired Codes
 
@@ -42,6 +33,14 @@ outside of redemption period!" for an expired code or "Redemption limit reached!
 
 | Gift Code | Redeemed | Rewards | Source / Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
+| `Bw8Gkp9Kn` | ✓ | Not recorded | Found by the automated gift-code check on 21 Nov (kingshot.net, kingshotguide.org). Tried in the game on 30 Nov: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-11-30 |
+| `SAYHIHI` | ✗ | Not recorded | Found by the automated gift-code check on 21 Nov (kingshot.net, kingshotmastery.com). Tried in the game on 30 Nov: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-11-30 |
+| `1T1G2D2` | ✗ | Not recorded | Found by the automated gift-code check on 23 Nov (3 trackers). Tried in the game on 30 Nov: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-11-30 |
+| `Bw8Qk3E4j` | ✓ | Not recorded | Found by the automated gift-code check on 23 Nov (kingshot.net, kingshotguide.org). Tried in the game on 30 Nov: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-11-30 |
+| `KS27TGS` | ✓ | Not recorded | Found by the automated gift-code check on 23 Nov (kingshot.net, kingshotmastery.com). Tried in the game on 30 Nov: the game answered "Redeemed" and showed no rewards window, so it was presumably redeemed on this account before (inferred) | 2026-11-30 |
+| `THANKS4WORK` | ✗ | Not recorded | Found by the automated gift-code check on 23 Nov (kingshot.net, kingshotmastery.com). Tried in the game on 30 Nov: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-11-30 |
+| `7VAEyXPV7` | ✓ | Not recorded | Found by the automated gift-code check on 23 Nov (kingshot.net only). Tried in the game on 30 Nov: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-11-30 |
+| `GOBBLE` | ✓ | Not recorded | Found by the automated gift-code check on 27 Nov (5 trackers). Tried in the game on 30 Nov: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-11-30 |
 | `FORTHEKINGDOM` | ✓ | Not recorded | Redeemed, told by the account owner on 5 Nov; moved here from the old Redeemed list on 5 Nov (every redeemed code goes to Expired with ✓) | 2026-11-05 |
 | `KS1104` | ✓ | Not recorded | Found by the automated gift-code check on 4 Nov (kingshot.net, kingshotmastery.com); redeemed on this account (told by the account owner on 5 Nov); moved here on 5 Nov because the account owner thinks it is old | 2026-11-05 |
 | `VIP777` | ✓ | 200 Gems, 2x Gold Key, 2x Mythic Conquest Skill Book, 2x Mythic Expedition Skill Manual | Starter gift code; redeemed on this account (told by the account owner on 5 Nov); moved here on 5 Nov because the account owner thinks it is old | 2026-11-05 |
