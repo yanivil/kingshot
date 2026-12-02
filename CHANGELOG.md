@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Gift-code check (owner, 2 Dec): it squash-merges its own `gift-codes` pull request and starts the dashboard build,
+  so new codes show under To redeem within minutes instead of waiting for a manual merge (the 21 Nov pull request
+  waited 9 days and three codes expired). It runs twice a day (05:17 and 17:17 UTC) instead of every two days, as
+  GitHub skipped the 1 Dec run. If the merge fails, the pull request stays open with a comment for the owner.
 - `codes.md`: the 9 codes from the automated check tried in the game on 30 Nov. Already used on this account
   ("Redemption limit reached!" or "Redeemed"): `GOBBLE`, `Bw8Gkp9Kn`, `Bw8Qk3E4j`, `7VAEyXPV7`, `KS27TGS`. Expired:
   `1T1G2D2`, `SAYHIHI`, `THANKS4WORK`. `THANKS` is not a code ("Gift Code not found!") and went to the baseline.

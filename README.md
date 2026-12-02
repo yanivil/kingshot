@@ -147,7 +147,7 @@ then open `build/index.html`. `build/` is git-ignored.
 
 ### New gift-code check
 
-Every two days (11:23 UTC on odd days of the month; GitHub may start it a little late),
+Twice a day (05:17 and 17:17 UTC; GitHub may start it late or skip a run),
 `.github/workflows/check-gift-codes.yml` runs `scripts/check_gift_codes.py` (standard library only):
 
 1. It reads the codes already in `codes.md` (Active and Expired lists) and in `data/gift_codes_baseline.txt`:
@@ -163,12 +163,19 @@ Every two days (11:23 UTC on odd days of the month; GitHub may start it a little
    branch and opens **one pull request** labelled `gift-codes` that mentions the repo owner (so GitHub sends a
    notification). If a `gift-codes` pull request is still open, the new codes are added to it instead (a second
    one would conflict with it in `codes.md`), with a comment that mentions the owner.
+5. It **squash-merges that pull request by itself** and starts "Build and deploy dashboard" (GitHub does not
+   start it for a merge made by a workflow), so the codes show on the dashboard's To redeem list within minutes.
+   If the merge fails, for example on a conflict in `codes.md`, the pull request stays open with a comment that
+   mentions the owner.
 
-**Merging the pull request puts the codes on the dashboard's To redeem list.** The workflow never pushes to
-`main`; codes reach it only when the owner merges. Why a pull request (since 2026-11-18): until then the check only
-opened an issue, nothing copied its codes into `codes.md`, and `11OFFICIALSTORE08` (issue #122, 9 Nov) expired
-before anyone tried it. After trying a code in the game, move its row to Expired; a code that is old or not real
-is deleted from Active and added to the baseline file.
+Why it merges by itself (owner, 2026-12-02): codes live only a few days, and the pull request of 21 Nov waited for
+a manual merge until 30 Nov while three of its codes expired. The rows stay "Unverified" until a code is tried in the
+game, and a code that is not real only answers "Gift Code not found!" there. Why a pull request at all (since
+2026-11-18): until then the check only opened an issue, nothing copied its codes into `codes.md`, and
+`11OFFICIALSTORE08` (issue #122, 9 Nov) expired before anyone tried it; the pull request keeps the report on record.
+Why twice a day: GitHub skipped the 1 Dec run, which left the codes unchecked from 29 Nov to 2 Dec. After trying a
+code in the game (`play_tasks.md` task 15), move its row to Expired; a code that is old or not real is deleted from
+Active and added to the baseline file.
 
 **One-time setting:** GitHub lets the workflow open pull requests only with **Settings → Actions → General →
 Workflow permissions → Allow GitHub Actions to create and approve pull requests** ticked (it was off on
