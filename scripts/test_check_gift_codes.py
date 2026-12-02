@@ -150,10 +150,11 @@ class ReportTests(unittest.TestCase):
         self.assertNotIn("| Code |", text)
 
     def test_says_merge_adds_to_dashboard(self) -> None:
-        """The next step tells the owner that merging puts the codes on the dashboard."""
+        """The next step says the check merges by itself and the codes go on the dashboard."""
         text = gc.build_report({"TREAT4U": ["a"]}, {}, {}, "2026-11-05")
         self.assertIn("To redeem", text)
         self.assertIn("Active", text)
+        self.assertIn("merges this pull request by itself", text)
 
 
 SAMPLE_CODES_MD = """---

@@ -1,4 +1,4 @@
-# Look for new Kingshot gift codes every two days and propose them in a pull request.
+# Look for new Kingshot gift codes twice a day, add them to codes.md and put them on the dashboard.
 #
 # Why GitHub Actions: it runs on GitHub's own schedule, with nothing to keep
 # running elsewhere. The script (scripts/check_gift_codes.py) reads a few
@@ -6,14 +6,22 @@
 # data/gift_codes_baseline.txt (old codes trackers still list) or already named
 # in a gift-codes issue or pull request, and adds the rest to the Active table
 # of codes.md as unverified rows. This workflow commits that change to a
-# gift-codes/... branch (never to main) and opens a pull request labelled
-# "gift-codes" that mentions the repo owner. Merging it is a push to main, so
-# the dashboard workflow rebuilds and the codes show under "To redeem".
+# gift-codes/... branch, opens a pull request labelled "gift-codes" that
+# mentions the repo owner, and squash-merges it at once.
 #
-# Why a pull request and not only an issue: on 9 Nov the check reported
-# 11OFFICIALSTORE08 in an issue; nothing copied it into codes.md, the dashboard
-# kept showing no codes, and it expired unused. The codes are still unverified
-# (third-party pages), so they reach main only when the owner merges.
+# Why it merges by itself (owner, 2026-12-02): codes live only a few days, and
+# a pull request that waited for a manual merge sat from 21 to 30 Nov while
+# three of its codes expired. The rows say "Unverified" until a code is tried
+# in the game, and a code that is not real only answers "Gift Code not found!"
+# there, so merging without review costs nothing. The pull request is kept for
+# the record: its body lists the codes and the trackers.
+#
+# Why it starts the dashboard build itself: GitHub does not start other
+# workflows for a merge made with GITHUB_TOKEN (a push by a workflow), except
+# through workflow_dispatch, so "Build and deploy dashboard" is run by name.
+#
+# Why twice a day: on 1 Dec GitHub skipped the scheduled run, and with a run
+# every two days that left the codes unchecked from 29 Nov to 2 Dec.
 #
 # One-time setting: Settings -> Actions -> General -> Workflow permissions ->
 # tick "Allow GitHub Actions to create and approve pull requests". Without it
@@ -27,7 +35,7 @@ name: Check for new gift codes
 
 on:
   schedule:
-    - cron: "23 11 */2 * *"   # 11:23 UTC on odd days of the month (GitHub may start it late)
+    - cron: "17 5,17 * * *"   # 05:17 and 17:17 UTC every day (GitHub may start it late or skip one)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -36,9 +44,10 @@ on:
         default: false
 
 permissions:
-  contents: write        # push the gift-codes/... branch; main changes only when the owner merges
-  pull-requests: write   # open or update the gift-codes pull request
+  contents: write        # push the gift-codes/... branch and squash-merge its pull request
+  pull-requests: write   # open, update and merge the gift-codes pull request
   issues: write          # create the label; fallback issue when the pull request is refused
+  actions: write         # start "Build and deploy dashboard" after the merge
 
 concurrency:
   group: gift-codes
@@ -148,4 +157,28 @@ jobs:
             } > "$RUNNER_TEMP/issue.md"
             gh issue create --repo "$REPO" --label gift-codes \
               --title "New Kingshot gift codes ($today)" --body-file "$RUNNER_TEMP/issue.md"
+          fi
+
+      - name: Merge the codes and rebuild the dashboard
+        # Squash-merges the open gift-codes pull request (also one left open by an
+        # earlier run) and deletes its branch through the API; --repo keeps gh away
+        # from the local worktrees. If the merge fails (for example a conflict in
+        # codes.md), the pull request stays open with a comment for the owner.
+        if: inputs.dry_run != true
+        run: |
+          pr=$(gh pr list --repo "$REPO" --label gift-codes --state open --json number,headRefName,isCrossRepository \
+            --jq '[.[] | select((.isCrossRepository | not) and (.headRefName | startswith("gift-codes/")))][0].number // empty')
+          if [ -z "$pr" ]; then
+            echo "No open gift-codes pull request to merge."
+            exit 0
+          fi
+          branch=$(gh pr view "$pr" --repo "$REPO" --json headRefName --jq .headRefName)
+          if gh pr merge "$pr" --repo "$REPO" --squash; then
+            gh api -X DELETE "repos/$REPO/git/refs/heads/$branch" >/dev/null 2>&1 || true
+            gh workflow run build-dashboard.yml --repo "$REPO" --ref main
+            echo "Merged #$pr and started the dashboard build." >> "$GITHUB_STEP_SUMMARY"
+          else
+            gh pr comment "$pr" --repo "$REPO" \
+              --body "@$OWNER the check could not merge this pull request by itself (see the run log); please merge it."
+            exit 1
           fi

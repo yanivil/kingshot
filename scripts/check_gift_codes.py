@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Look for new Kingshot gift codes on community tracker sites.
 
-Run by ``.github/workflows/check-gift-codes.yml`` every two days on GitHub's
+Run by ``.github/workflows/check-gift-codes.yml`` twice a day on GitHub's
 runners (standard library only, no installs). It:
 
 1. reads the codes already recorded in ``codes.md`` (Active, and Expired, which
@@ -17,13 +17,15 @@ runners (standard library only, no installs). It:
 6. with ``--add-to-codes``, adds those codes to the Active table of
    ``codes.md`` as unverified rows.
 
-The workflow then commits ``codes.md`` to a ``gift-codes/...`` branch and opens
-a pull request with the report as its body; merging it puts the codes on the
-dashboard's "To redeem" list. Why a pull request: on 9 Nov the check reported
-11OFFICIALSTORE08 in an issue only, nothing copied it into ``codes.md``, and it
-expired before anyone tried it. The codes are still unverified (tracker pages
-are written by third parties), so they reach ``main`` only when the owner
-merges, and each row says so until the code is tried in the game.
+The workflow then commits ``codes.md`` to a ``gift-codes/...`` branch, opens
+a pull request with the report as its body and squash-merges it at once, so the
+codes reach the dashboard's "To redeem" list within minutes. Why a pull request:
+on 9 Nov the check reported 11OFFICIALSTORE08 in an issue only, nothing copied
+it into ``codes.md``, and it expired before anyone tried it; the pull request
+keeps the report on record. Why it merges by itself (owner, 2 Dec): a pull
+request that waited for a manual merge sat from 21 to 30 Nov and three of its
+codes expired. The codes are still unverified (tracker pages are written by
+third parties), and each row says so until the code is tried in the game.
 
 Usage::
 
@@ -360,10 +362,11 @@ def build_report(
     lines += ["", "Recorded codes are those in `codes.md` or `data/gift_codes_baseline.txt`. A tracker that downloads "
               "but shows 0 of them has probably changed its page; codes it lists may be missed."]
     if new:
-        lines += ["", "Next step: merge the pull request that adds these codes to the Active list in `codes.md` "
-                  "(marked unverified), so the dashboard shows them under To redeem. Then try them in the game and "
-                  "tell Claude how each one went, so its row is moved to Expired. A code that is old or not real: "
-                  "delete its row and add it to `data/gift_codes_baseline.txt`."]
+        lines += ["", "Next step: the check merges this pull request by itself, which adds these codes to the "
+                  "Active list in `codes.md` (marked unverified), so the dashboard shows them under To redeem within "
+                  "minutes. Try them in the game, or let Claude try them on the phone (play task 15), so each row is "
+                  "moved to Expired. A code that is old or not real: delete its row and add it to "
+                  "`data/gift_codes_baseline.txt`."]
     return "\n".join(lines) + "\n"
 
 
