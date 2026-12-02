@@ -28,7 +28,7 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 | **Available March Queues** | 4 / 4 | Shown as "March Queue 4/4" on the Troops Preview screen (21 Nov, as on 20 Nov, 18 Nov, 5 Nov and 24 Oct). With the 22 Oct reading of 2/4 (when most troops were not counted in town), this suggests the first number is free queues (inferred; the screen does not say) | 2026-11-21 |
 | **Infirmary Hospital Capacity** | 75,800 | **75,800 / 75,800 injured, full** (Troops Preview, 21 Nov; 0 / 75,800 on 20 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-11-21 |
 | **Overall Account Power** | Not recorded (kept in profile.md only, so this copy cannot fall behind) | See profile.md | 2026-10-22 |
-| **Town Center Level** | Level 23 | Town Center screen, 18 Nov (first deduced from the hero screens of 17 Nov); Level 22 on 5 Nov | 2026-11-18 |
+| **Town Center Level** | Level 24 | Governor Profile, 30 Nov ("Lv. 24"; Level 23 on 18 Nov from the Town Center screen, Level 22 on 5 Nov) | 2026-11-30 |
 
 ## Saved March Formations
 
