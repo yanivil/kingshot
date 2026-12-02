@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`, `troops.md`: 30 Nov screens: **Town Center 24** (Governor Profile "Lv. 24"; the quest bar moved on to
+  the Mill), power 26,245,592, kills 739,706, stamina 59 / 200, bread 212.0M, gems 74,708.
 - `play_tasks.md` task 15 (owner, 30 Nov): try new gift codes without asking for each one; `scripts/phone.sh code`
   types a code into the Gift Code box. `CLAUDE.md`: gift codes need no OK each time; push with the computer's `gh`
   sign-in when the repo token fails; the check merges its own gift-code pull requests. `learned.md` updated.
