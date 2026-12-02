@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `play_tasks.md` task 15 (owner, 30 Nov): try new gift codes without asking for each one; `scripts/phone.sh code`
+  types a code into the Gift Code box. `CLAUDE.md`: gift codes need no OK each time; push with the computer's `gh`
+  sign-in when the repo token fails; the check merges its own gift-code pull requests. `learned.md` updated.
 - Gift-code check (owner, 2 Dec): it squash-merges its own `gift-codes` pull request and starts the dashboard build,
   so new codes show under To redeem within minutes instead of waiting for a manual merge (the 21 Nov pull request
   waited 9 days and three codes expired). It runs twice a day (05:17 and 17:17 UTC) instead of every two days, as

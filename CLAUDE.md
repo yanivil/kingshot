@@ -46,7 +46,7 @@ the owner accepted that risk.
   (`adb shell dumpsys activity activities | grep topResumedActivity` must show `com.run.tower.defense`) and stop if it
   is not. Never record anything from another app; delete such a screenshot at once.
 - **Owner's tasks** (the only taps beyond reading) are in `play_tasks.md`: for example, Confirm on the "Welcome back!"
-  popup, the alliance-help handshake and the storehouse chest. Trying gift codes (Redeem) needs the owner's OK each time.
+  popup, the alliance-help handshake and the storehouse chest. Trying gift codes is task 15 and needs no OK for each code (owner, 2026-11-30).
 - **Back** on the city screen opens "Quit game?": press **Cancel**.
 - **Checking every 30 seconds** (owner, 2026-11-20): run `python3 scripts/phone_watch.py watch` in the background. It
   taps the help hand itself (task 2) and stops when a rally, Mail or a full round needs Claude; after each stop, do
@@ -110,6 +110,12 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
 - Never commit to `main`. Work on `feature/<desc>` or `fix/<desc>`, open a draft pull request with the sections Title,
   Context / Why, Summary of Changes, Test Steps and Doc Impact, then mark it ready and squash-merge it.
 - Keep `README.md`, `CHANGELOG.md` (`[Unreleased]`) and `docs/SCHEMA.md` up to date with every change.
+- **Pushing:** the repo uses its own keychain token. When a push or pull fails with "could not read Password" (an
+  expired token), do not ask the owner for a new one: they are signed in with `gh` for the whole computer (owner,
+  2026-11-30). Run the same command once with `git -c credential.helper= -c 'credential.helper=!gh auth
+  git-credential' push ...`, without changing the repo's git config.
+- **Gift-code pull requests** (label `gift-codes`) are opened and squash-merged by the scheduled check itself
+  (owner, 2026-12-02); a session only merges one the check left open with a comment.
 - Code gets docstrings and comments that explain why.
 
 ## Replies to the owner
