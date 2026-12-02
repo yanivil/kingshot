@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- The owner's 1 Dec plans ended (no speedups; no upgrades other than research): removed from `CLAUDE.md`,
+  `play_tasks.md`, `learned.md` and `README.md`; the KvK save list stays. Cards: the Town Center 24 card is removed
+  (done by 30 Nov); the KvK card now says to use the saved items when the alliance says; the Drill Camp and book
+  cards wait only for XP and books; the Infantry card keeps training speedups for KvK.
 - `profile.md`, `troops.md`: 30 Nov screens: **Town Center 24** (Governor Profile "Lv. 24"; the quest bar moved on to
   the Mill), power 26,245,592, kills 739,706, stamina 59 / 200, bread 212.0M, gems 74,708.
 - `play_tasks.md` task 15 (owner, 30 Nov): try new gift codes without asking for each one; `scripts/phone.sh code`

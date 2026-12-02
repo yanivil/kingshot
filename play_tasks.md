@@ -8,12 +8,11 @@ available. A task is added, changed or removed here only from the owner's own wo
 
 - Never spend real money: no Shop, Deals, packs, top-ups or anything with a price in a currency.
 - Never spend gems unless a task below says so.
-- **No speedups until 2026-12-01** (alliance request, told by the owner on 2026-11-18).
 - **Save for KvK** (alliance announcement "KVK: WHAT TO SAVE", read on 2026-11-18): 1. all speedups; 2. gems, Roulette
   spins, hero shards; 3. Mithril, Widgets, Forgehammers; 4. Governor Charm and Governor Gear items; 5. Taming Marks, pet
   food and items. No task uses any of these.
-- **No upgrades other than research until 2026-12-01** (buildings including Town Center 24, hero levels, skills,
-  stars, gear; told by the owner on 2026-11-18).
+- **No task upgrades anything or uses speedups.** The owner's plans of no speedups and no upgrades other than research
+  until 2026-12-01 (told on 2026-11-18) ended on 1 Dec; speedups stay on the KvK save list above.
 - Never write in chat or mail, start a rally, attack, scout, teleport, or change alliance, unless a task says so.
   Joining an alliance rally is task 12.
 - Before every tap, check that Kingshot is the app in front; stop if it is not (the owner may be using the phone).

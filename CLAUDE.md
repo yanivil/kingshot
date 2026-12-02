@@ -98,12 +98,12 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
   details go in `why`, `steps`, `evidence` and `note`.
 - Formation cards give exact heroes and troop counts, never general advice.
 - Remove a card when the owner has done it.
-- Standing account plans to respect in every card and play task (told by the owner on 2026-11-18): **no speedups
-  until 2026-12-01** (alliance request), and **no upgrades other than research until 2026-12-01** (buildings including
-  Town Center 24, hero levels, skills, stars, gear); the owner finishes research first. The alliance's KvK save list
-  (announcement, 2026-11-18) is in `play_tasks.md`: speedups; gems, Roulette spins, hero shards; Mithril, Widgets,
-  Forgehammers; Governor Charm and Governor Gear items; Taming Marks, pet food and items. Remove a line once its date has passed or the
-  owner says it no longer applies.
+- Standing account plans to respect in every card and play task: the alliance's KvK save list (announcement,
+  2026-11-18) is in `play_tasks.md`: speedups; gems, Roulette spins, hero shards; Mithril, Widgets, Forgehammers;
+  Governor Charm and Governor Gear items; Taming Marks, pet food and items. They are spent when the alliance says, for
+  the first KvK (28 Nov – 7 Dec by the server tracker, Unverified). The owner's plans of no speedups and no upgrades
+  other than research until 2026-12-01 (told on 2026-11-18) ended on 1 Dec and were removed on 2 Dec. Remove a line
+  once its date has passed or the owner says it no longer applies.
 
 ## Git
 

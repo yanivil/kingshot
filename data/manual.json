@@ -135,18 +135,18 @@
       "id": "kvk-save-list",
       "priority": 1,
       "type": "Events",
-      "what": "First KvK 28 Nov – 7 Dec: keep the save list for it",
-      "summary": "A server tracker puts your first Kingdom vs Kingdom on 28 Nov – 7 Dec, before your 1 Dec no-speedups date. Ask the alliance when the saved speedups are to be used.",
-      "why": "The kingshotmastery.com Server Timeline for Kingdom 2508 (read 20 Nov) lists the First Kingdom of Power (KvK) on 28 Nov – 7 Dec, server days 70–79. The game showed no KvK date on the screens read, and the site says dates can shift. Your alliance's \"KVK: WHAT TO SAVE\" list (18 Nov) covers speedups; gems, Roulette spins and hero shards; Mithril, Widgets and Forgehammers; Governor Charm and Governor Gear items; Taming Marks, pet food and items. Its other request, no speedups until 1 Dec, ends three days into KvK, so when the saved items are spent is the alliance's call. Saved now: General 4 h 36 min, Training 15 h 27 min, Construction 3 days 19 h 25 min, Research 11 h 36 min and Healing 2 days 17 h 8 min of speedups and 33,029 gems (20 Nov); Mythic 24 and Epic 6 Redeem shards (17 Nov). The same tracker puts Generation 2 Pets (Cheetah, Moose) on 30 Nov.",
+      "what": "KvK until 7 Dec: use saved items when the alliance says",
+      "summary": "By the server tracker, your first KvK runs 28 Nov – 7 Dec. Your 1 Dec no-speedups date has passed, but speedups stay on the alliance's KvK save list: use them on the days it names.",
+      "why": "The kingshotmastery.com Server Timeline for Kingdom 2508 (read 20 Nov) lists the First Kingdom of Power (KvK) on 28 Nov – 7 Dec, server days 70–79. The game showed no KvK date on the screens read, and the site says dates can shift. Your alliance's \"KVK: WHAT TO SAVE\" list (18 Nov) covers speedups; gems, Roulette spins and hero shards; Mithril, Widgets and Forgehammers; Governor Charm and Governor Gear items; Taming Marks, pet food and items. Your plans of no speedups and no upgrades other than research ended on 1 Dec, so what holds the saved items back now is only that list, and when they are spent is the alliance's call. Saved on the last readings: General 4 h 36 min, Training 15 h 27 min, Construction 3 days 19 h 25 min, Research 11 h 36 min and Healing 2 days 17 h 8 min of speedups (20 Nov); 74,708 gems (30 Nov); Mythic 24 and Epic 6 Redeem shards (17 Nov).",
       "steps": [
-        "Keep every item on the alliance's save list unused; no play task spends them.",
-        "Ask the alliance whether speedups may be used in KvK before 1 Dec, and on which day.",
-        "On 28 Nov, check Events → Calendar for the KvK dates (the tracker's dates can shift)."
+        "Follow the alliance's KvK announcements for the day to use speedups, gems and the other saved items.",
+        "Check Events → Calendar for the KvK stages and their end (the tracker's dates can shift).",
+        "No play task spends any of these items."
       ],
       "evidence": [
-        "profile.md Server timeline, 20 Nov: First Kingdom of Power 28 Nov – 7 Dec (days 70–79), Generation 2 Pets 30 Nov (kingshotmastery.com, Unverified)",
-        "play_tasks.md Limits: the alliance's KvK save list (18 Nov) and no speedups until 1 Dec",
-        "profile.md, 20 Nov: speedups (Backpack overview) and 33,029 gems (city top bar); hero.md, 17 Nov: Redeem shards Mythic 24, Epic 6"
+        "profile.md Server timeline, 20 Nov: First Kingdom of Power 28 Nov – 7 Dec (days 70–79) (kingshotmastery.com, Unverified)",
+        "play_tasks.md Limits: the alliance's KvK save list (18 Nov); the 1 Dec plans ended (owner, 2 Dec)",
+        "profile.md: speedups (Backpack overview, 20 Nov) and 74,708 gems (city top bar, 30 Nov); hero.md, 17 Nov: Redeem shards Mythic 24, Epic 6"
       ],
       "cost": "None (saving)",
       "confidence": [
@@ -162,7 +162,7 @@
       "type": "Troops",
       "what": "Train about 74,100 more Infantry",
       "summary": "The 21 Nov castle rallies left 30,962 Infantry: not enough for one full Ter (47,795) or Iron (52,547). About 74,100 more lets Iron and Wood go out together again.",
-      "why": "Troops Preview on 21 Nov: 30,962 Infantry (69,530 on 20 Nov), after the King's Castle rallies; the infirmary is full (75,800 / 75,800), so healing brings some back, but a System mail says not all injured were saved. Ter and Att each need 47,795 Infantry, Iro and Woo 52,547 each; Iron and Wood together need 105,094, about 74,100 more than you have. Healed troops count toward this as they return. Training is not an upgrade, so it fits the plan until 1 Dec, without speedups.",
+      "why": "Troops Preview on 21 Nov: 30,962 Infantry (69,530 on 20 Nov), after the King's Castle rallies; the infirmary is full (75,800 / 75,800), so healing brings some back, but a System mail says not all injured were saved. Ter and Att each need 47,795 Infantry, Iro and Woo 52,547 each; Iron and Wood together need 105,094, about 74,100 more than you have. Healed troops count toward this as they return. Training speedups (15 h 27 min on 20 Nov) are on the alliance's KvK save list, so train without them until the alliance says otherwise.",
       "changes": [
         {
           "where": "Elite Infantry",
@@ -176,7 +176,7 @@
         }
       ],
       "steps": [
-        "Train Elite Infantry in the Barracks whenever its queue is free, without speedups.",
+        "Train Elite Infantry in the Barracks whenever its queue is free; keep training speedups for the alliance's KvK call.",
         "Heal the injured as the infirmary frees up (play task 4)."
       ],
       "evidence": [
@@ -248,52 +248,23 @@
       "note": "Verified: the presets, troop capacities and powers. Unverified: the one-march-per-hero rule (community), which the Army page also marks."
     },
     {
-      "id": "tc24-idle-builders",
-      "priority": 5,
-      "type": "City",
-      "what": "Town Center 24 from 1 Dec, after your research",
-      "summary": "No upgrades until 1 Dec, and research first. After that, Town Center 24 raises the hero level cap to 74 (Jabel is capped at 69) and leads to Drill Camp slot 10 at Town Center 25.",
-      "why": "The side panel showed Building Queue 1 and 2 Idle on 20 Nov, and the quest bar says \"Upgrade Town Center to Lv. 24\". Jabel is at Lv 69 (hero screen, 20 Nov), the cap at Town Center 23; on 17 Nov her screen said the next level needs Town Center 24. Community tables give a Lv 74 cap at Town Center 24 (Unverified). The Drill Camp's slot 10 needs Town Center 25. Your alliance asks members not to use speedups until 1 Dec (told by the account owner on 18 Nov), so the 3 days 19 h 25 min of construction speedups (20 Nov) stay saved and the upgrade runs on its own time. The account owner plans to finish all research first and has time (18 Nov), so this waits.",
-      "steps": [
-        "After the research is done: Town Center → Upgrade, and read what it requires.",
-        "Upgrade any required building below 23 with the second queue, then the Town Center.",
-        "Do not use construction speedups until 1 Dec (alliance request)."
-      ],
-      "evidence": [
-        "Side panel, 20 Nov: Building Queue 1 and 2 Idle",
-        "hero.md, 20 Nov: Jabel Lv 69; on 17 Nov her next level needed Town Center 24",
-        "data/manual.json Drill Camp, 20 Nov: slot 10 needs Town Center 25",
-        "Alliance request, told by the account owner on 18 Nov: no speedups until 1 Dec"
-      ],
-      "cost": "Town Center 24 cost and time not recorded; requirements not read",
-      "confidence": [
-        "Verified",
-        "Unverified"
-      ],
-      "heroes": [
-        "Jabel"
-      ],
-      "note": "Verified: idle queues and Jabel's cap. Unverified: the Lv 74 cap (community table). The upgrade's requirements, cost and build time were not read.",
-      "ready": false,
-      "waitingFor": "Not before 1 Dec (no upgrades other than research until then), and after your research (owner, 18 Nov)."
-    },
-    {
       "id": "drill-xp-four-to-69",
       "priority": 6,
       "type": "Heroes",
       "ready": false,
-      "waitingFor": "Not before 1 Dec: no upgrades other than research until then (owner, 18 Nov). About 2.7M Hero XP for the four levels; 600.63K in stock (20 Nov).",
+      "waitingFor": "About 2.7M Hero XP for the four levels; 600.63K in stock on 20 Nov (not read since).",
       "what": "Hero XP: Chenko, Olive, Quinn and Diana to Lv 69",
       "summary": "Olive and Quinn reached Lv 68 by 20 Nov, so the 9 Drill Camp heroes are at 68. When the four Lv 68 instructors all reach 69, the 9 rise to 69 for free.",
-      "why": "Drill Camp on 20 Nov: instructors Jabel 69, Chenko 68, Olive 68, Quinn 68 and Diana 68, so the Level Minimum is 68 and the 9 slotted heroes (Amane, Helga, Howard, Gordon, Yeonwoo, Fahd, Forrest, Saul, Seth) are Lv 68. They auto-level to the lowest instructor, so the minimum moves to 69 only when the last of the four reaches 69, the Town Center 23 cap (Jabel is there already). Four levels of XP then give 13 heroes a level; XP on any other hero levels only that hero. One level near Lv 68 costs about 670,000 (Diana's Upgrade button, 17 Nov), so the four need about 2.7M; you have 600.63K (Backpack overview, 20 Nov). The earlier card, Olive and Quinn to Lv 68, is done.",
+      "why": "Drill Camp on 20 Nov: instructors Jabel 69, Chenko 68, Olive 68, Quinn 68 and Diana 68, so the Level Minimum is 68 and the 9 slotted heroes (Amane, Helga, Howard, Gordon, Yeonwoo, Fahd, Forrest, Saul, Seth) are Lv 68. They auto-level to the lowest instructor, so the minimum moves to 69 only when the last of the four reaches 69, the level Jabel already has; Town Center 24 (30 Nov) lifts the cap to 74 by community tables (Unverified). Four levels of XP then give 13 heroes a level; XP on any other hero levels only that hero. One level near Lv 68 costs about 670,000 (Diana's Upgrade button, 17 Nov), so the four need about 2.7M; you have 600.63K (Backpack overview, 20 Nov). The earlier card, Olive and Quinn to Lv 68, is done.",
       "steps": [
-        "After 1 Dec, put Hero XP only into Chenko, Olive, Quinn and Diana until all four are Lv 69.",
+        "Put Hero XP only into Chenko, Olive, Quinn and Diana until all four are Lv 69.",
         "Then check Heroes → Drill Camp: the Level Minimum should read 69."
       ],
       "evidence": [
         "data/manual.json Drill Camp, 20 Nov: instructors 69 / 68 / 68 / 68 / 68, 9 slotted heroes at 68",
         "profile.md Backpack, 20 Nov: Hero XP 600.63K in stock",
-        "hero.md, 17 Nov: Diana's Upgrade button 200,457 / 670,000 to Lv 69"
+        "hero.md, 17 Nov: Diana's Upgrade button 200,457 / 670,000 to Lv 69",
+        "profile.md, 30 Nov: Town Center 24; your no-upgrades plan ended on 1 Dec"
       ],
       "cost": "About 2.7M Hero XP (4 × 670,000, inferred from Diana's cost)",
       "confidence": [
@@ -313,7 +284,7 @@
       "priority": 7,
       "type": "Skills",
       "ready": false,
-      "waitingFor": "Not before 1 Dec: no upgrades other than research until then (owner, 18 Nov). 26 more Mythic Conquest Books for Gallant Throw Lv 5 (49 / 75, 17 Nov)",
+      "waitingFor": "26 more Mythic Conquest Books for Gallant Throw Lv 5 (49 / 75 on 17 Nov, not read since).",
       "what": "Mythic books: save them for Jabel, not Saul",
       "summary": "Saul is 1 book from Lv 4 (49 / 50), but he only gathers stone (Sto). Jabel is in both Arena squads, Barricade 1, the Guard Station, Ter and Att; her Gallant Throw needs 75.",
       "why": "Mythic books are one shared stock for Jabel, Saul and Helga. Saul's Final Prayer and Superior Techniques need 50 Mythic Conquest Books (you have 49, 17 Nov), but Saul is only in Sto (stone gathering), and Conquest skills work only in the Arena and Conquest stages. Jabel is in the Arena attack and defense squads, Barricade 1, the Guard Station, Ter and Att (20–21 Nov); her Gallant Throw goes from 234% to 252% at Lv 5 for 75 books. Helga's skills are capped until 2-Star.",
@@ -341,7 +312,7 @@
       "priority": 8,
       "type": "Skills",
       "ready": false,
-      "waitingFor": "Not before 1 Dec: no upgrades other than research until then (owner, 18 Nov). 12 more Epic Conquest Books (38 / 50) and 7 more Epic Expedition Manuals (43 / 50), 17 Nov",
+      "waitingFor": "12 more Epic Conquest Books (38 / 50) and 7 more Epic Expedition Manuals (43 / 50) on 17 Nov (not read since).",
       "what": "Next Epic books go to Quinn's two Lv 3 skills",
       "summary": "Quinn is in both Arena squads, Barricade 1, the Guard Station and Att. At 50 books, Natural Selection goes to +25% damage and Precision Shot to +40%.",
       "why": "Every Epic skill that can be raised now needs 50 books (Lv 3 → 4) or 75 (Lv 4 → 5); you have 38 Epic Conquest Books and 43 Epic Expedition Manuals (17 Nov). In the Arena, Quinn and Diana are in both squads, Chenko only in the attack and Gordon only in the defense; all four have Lv 3 Conquest skills. Quinn's Natural Selection raises all his damage (+20% → +25%); Diana's Lv 3 skills raise only her attack speed and crit rate. Of the heroes in the attack march (Att), only Quinn has a Lv 3 Expedition skill: Precision Shot, a 50% chance of +30% → +40% damage for the whole march. The rally preset Ter (Diana, Howard, Jabel) has no Epic skill that 50 manuals can raise: Howard's are Lv 4 and Diana's are hunting skills.",

@@ -220,8 +220,7 @@ Take one tap at a time and look at the screen before the next one.
 - **Pushing:** when the repo token fails, push with the computer's `gh` sign-in; never ask for a new token (30 Nov).
 - **Server age and events:** use the server timeline link above.
 - **Standing plans:**
-  - No speedups until 1 Dec (alliance request).
-  - No upgrades other than research until 1 Dec.
-  - Keep everything on the alliance's KvK save list (see `play_tasks.md`).
-  - The first KvK (28 Nov – 7 Dec, Unverified) starts before 1 Dec. The suggestion card "First KvK 28 Nov – 7 Dec" asks the
-    owner to check with the alliance.
+  - Keep everything on the alliance's KvK save list (see `play_tasks.md`) until the alliance says to use it; the first
+    KvK runs 28 Nov – 7 Dec by the tracker (Unverified).
+  - The plans of no speedups and no upgrades other than research ended on 1 Dec (removed on 2 Dec). Town Center 24
+    was done by 30 Nov.
