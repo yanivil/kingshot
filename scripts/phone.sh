@@ -16,6 +16,8 @@
 #   scripts/phone.sh back [WAIT]               Android Back key
 #   scripts/phone.sh crop NAME X Y W H         full-resolution crop of phone_shots/NAME.png -> NAME_crop.png
 #   scripts/phone.sh front                     exit 0 if Kingshot is the app in front, 3 if not
+#   scripts/phone.sh code CODE                 type CODE into the open Redeem Gift Code box (play task 15) and
+#                                              screenshot it as phone_shots/code.png; Redeem is a separate tap
 #
 # Every input command first checks that Kingshot is in front and stops (exit 3) if not: the owner may be using the
 # phone, and a tap must never land in another app. Screenshots go to phone_shots/, which .gitignore keeps out of git;
@@ -46,11 +48,22 @@ guard() {
 case $1 in
   shot) shot $2 $3 ;;
   front) guard; echo "Kingshot is in front" ;;
+  code)
+    # Play task 15. Why not one tap: the field keeps the last code, so it is emptied first; the keyboard's OK closes
+    # the keyboard, which otherwise covers Redeem. The screenshot shows the typed code before Redeem is pressed.
+    guard
+    adb -s $SERIAL shell input tap $(sc 229) $(sc 501); sleep 1.2
+    adb -s $SERIAL shell input keyevent KEYCODE_MOVE_END
+    for i in {1..20}; do adb -s $SERIAL shell input keyevent KEYCODE_DEL; done
+    adb -s $SERIAL shell input text "$2"; sleep 0.8
+    guard
+    adb -s $SERIAL shell input tap $(sc 414) $(sc 586); sleep 1.2
+    shot code ;;
   tap) guard; adb -s $SERIAL shell input tap $(sc $2) $(sc $3); sleep ${4:-1.5} ;;
   tapshot) guard; adb -s $SERIAL shell input tap $(sc $2) $(sc $3); sleep ${5:-1.8}; shot $4 ;;
   swipe) guard; adb -s $SERIAL shell input swipe $(sc $2) $(sc $3) $(sc $4) $(sc $5) ${6:-400}; sleep 1.2 ;;
   back) guard; adb -s $SERIAL shell input keyevent 4; sleep ${2:-1.2} ;;
   crop) sips -c $(sc $6) $(sc $5) --cropOffset $(sc $4) $(sc $3) "$SHOTS/$2.png" --out "$SHOTS/$2_crop.png" >/dev/null \
           && echo "$SHOTS/$2_crop.png" ;;
-  *) sed -n '2,24p' "$0"; exit 1 ;;
+  *) sed -n '2,26p' "$0"; exit 1 ;;
 esac

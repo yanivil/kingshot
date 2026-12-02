@@ -149,6 +149,10 @@ Ascension calculator.
 - **Gift codes:**
   - Avatar → Settings → Gift Code. The screen keeps no history.
   - An expired code says "Cannot be redeemed outside of redemption period!" (HELLOWORLD25, 20 Nov).
+  - "Redemption limit reached!" or "Redeemed" with no rewards: presumably already used on this account (inferred;
+    5 of the 9 codes tried on 30 Nov). "Gift Code not found!": not a code (THANKS, 30 Nov).
+  - Codes live only a few days: of the 9 codes found from 21 to 27 Nov, none gave rewards on 30 Nov. Since 2 Dec
+    the check runs twice a day and merges its own pull request, and task 15 tries codes without asking.
 - **Quit game:** Back on the city screen opens "Quit game?". Press **Cancel**.
 
 ## 3. Playing on the phone
@@ -212,7 +216,8 @@ Take one tap at a time and look at the screen before the next one.
 - **When to play:** check every 30 seconds with the watcher (20 Nov). When the owner says "when done, stop playing"
   (20 Nov), finish the current task and stop the watcher.
 - **Merging:** split data updates into small chunks and merge each one (20 Nov).
-- **Gift codes:** trying a gift code needs the owner's OK each time.
+- **Gift codes:** try every new code without asking ("dont need to ask me for each code", 30 Nov; task 15).
+- **Pushing:** when the repo token fails, push with the computer's `gh` sign-in; never ask for a new token (30 Nov).
 - **Server age and events:** use the server timeline link above.
 - **Standing plans:**
   - No speedups until 1 Dec (alliance request).
