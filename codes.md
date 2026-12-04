@@ -23,6 +23,7 @@ with ✓.
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
 | `SAUL1130` | Not recorded | Unverified: found by the automated gift-code check on 2 Dec, listed on 4 trackers (kingshot.net, kingshotguide.org, kingshotmastery.com, kingshotoptimizer.com); not tried in the game yet | 2026-12-02 |
+| `HUGITOUT` | Not recorded | Unverified: found by the automated gift-code check on 3 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-03 |
 
 ## Expired Codes
 
