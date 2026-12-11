@@ -26,6 +26,7 @@ with ✓.
 | `HUGITOUT` | Not recorded | Unverified: found by the automated gift-code check on 3 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-03 |
 | `Bw8J2DVqe` | Not recorded | Unverified: found by the automated gift-code check on 7 Dec, listed on one tracker only (kingshot.net), so less certain; not tried in the game yet | 2026-12-07 |
 | `OFFICIAL12STORE10` | Not recorded | Unverified: found by the automated gift-code check on 10 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-10 |
+| `OFFICIAL` | Not recorded | Unverified: found by the automated gift-code check on 11 Dec, listed on one tracker only (boostbot.org), so less certain; not tried in the game yet | 2026-12-11 |
 
 ## Expired Codes
 
