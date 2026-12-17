@@ -21,7 +21,7 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 | **Stamina** | **129 / 200** | The bar under the portrait on the Governor Profile, 17 Dec. Earlier, 59 / 200 on 30 Nov: Governor hunting and expedition energy (the bar under the portrait on the Governor Profile, 30 Nov; 127 / 200 on 21 Nov, 20 / 200 on 20 Nov, 79 on the Backpack overview on the morning of 18 Nov, 103 / 200 the night before, 124 / 200 on 5 Nov) | 2026-12-17 |
 | **Display Avatar / Skin** | **Saul** | Featured character model | 2026-10-23 |
 | **Governor Gear** | **6 / 6 Equipped** | 17 Dec: 4 Rare and 2 Uncommon (1-Star) pieces worn (see "Governor Gear" below). On 18 Nov: 6 Uncommon pieces worn, four of them 1-Star (see "Governor Gear" below; one was 1-Star on 5 Nov); 3 / 6 on 27 Oct | 2026-12-17 |
-| **Conquest Stage** | **339** | Current stage on the Conquest screen (stage 306 on 5 Nov) | 2026-11-18 |
+| **Conquest Stage** | **350** | Current stage on the Conquest screen, 17 Dec (349 cleared; 350 is a boss stage). 339 on 18 and 20 Nov, 306 on 5 Nov | 2026-12-17 |
 
 ### Governor Gear
 
@@ -52,9 +52,9 @@ The Town Center represents the administrative heart of the settlement, governing
 * **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-12-17)_
 * **Stored Food (Bread):** **406.1M** (city top bar, 17 Dec. Earlier: 212.0M (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct)) _(2026-12-17)_
 * **Free Gems:** **10,389** (city top bar, 17 Dec; 64,319 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
-* **Stored Wood:** **209.2M** (Backpack, Overview: Resources & Speedups, 20 Nov: 731.38M in stock minus 522.20M in backpack items; the subtraction is inferred, as for bread, where 745.90M − 550.37M = 195.53M matches the city top bar's 195.5M. 164.1M on 18 Nov) _(2026-11-20)_
-* **Stored Stone:** **41.4M** (same screen, 20 Nov: 147.92M in stock minus 106.57M in items; inferred. 32.7M on 18 Nov) _(2026-11-20)_
-* **Stored Iron:** **9.12M** (same screen, 20 Nov: 36.88M in stock minus 27.76M in items; inferred. 6.98M on 18 Nov) _(2026-11-20)_
+* **Stored Wood:** **436M** (Backpack overview, 17 Dec: 1.29B in stock minus 853.61M in items; inferred, and rough because the stock is shown to 0.01B. 209.2M on 20 Nov) _(2026-12-17)_
+* **Stored Stone:** **88.95M** (same screen, 17 Dec: 259.76M in stock minus 170.81M in items; inferred. 41.4M on 20 Nov) _(2026-12-17)_
+* **Stored Iron:** **33.82M** (same screen, 17 Dec: 79.85M in stock minus 46.03M in items; inferred. 9.12M on 20 Nov) _(2026-12-17)_
 
 | Attribute | Base Value | Tactical Function | Updated |
 | :--- | :---: | :--- | :---: |
@@ -80,88 +80,90 @@ The Town Center screens of 5 Nov and 18 Nov show the same six perk icons in the 
 
 The building's Details screen of 22 Oct reads "An Institute for researching new technologies. Upgrade for access to more powerful tech." On 18 Nov the building's label on the city map reads **Academy** with level 23.
 
-* **Institute Level:** **Level 23** (the Academy's label on the city map, 18 Nov; Level 20 on 22 Oct) _(2026-11-18)_
-* **Research Speed Bonus:** **+13.60%** in total (Tech Bonus Overview, below, unchanged on 20 Nov; the Academy itself gave +2.0% at Lv 20 on 22 Oct) _(2026-11-20)_
+* **Institute Level:** **Level 24** (the Academy's label on the city map, 17 Dec; Level 23 on 18 Nov, Level 20 on 22 Oct) _(2026-12-17)_
+* **Research Speed Bonus:** **+15.60%** in total (Tech Bonus Overview, 17 Dec; +13.60% on 20 Nov) _(2026-12-17)_
 * **Building Power:** **94,996** at Lv 20; Lv 21 shows 107,624 (+12,628); later levels were not read _(2026-10-22)_
-* **Current Research:** **Targeted Sniping IV**, shown at 1 / 5 with 9:29 left on 20 Nov (Battle tab and side panel; the research is inferred to take it to 2 / 5). On the morning of 18 Nov it was Special Defensive Training IV, 3 / 5 to 4 / 5, which is now 4 / 5 _(2026-11-20)_
-* **Queues (side panel, 20 Nov):** Building Queue 1 and 2 **Idle** (no upgrades other than research until 1 Dec); Infantry, Cavalry and Archer training, 5:37 left in each _(2026-11-20)_
-* **Research Levels:** Battle tab, tier IV, 20 Nov: Weapons Prep, Reprisal Tactics, Precision Targeting, Cavalry Charge, Defensive Formations, Picket Lines and Bulwark Formations at MAX (Shield Upgrade III, Leathercraft III and Fortified Mail III at MAX above them); Special Defensive Training, Survival Techniques and Assault Techniques **4 / 5** (3 / 5 on 18 Nov); Regimental Expansion 3 / 5; Close Combat 2 / 5; Targeted Sniping, Lance Upgrade, Shield Upgrade, Leathercraft and Fortified Mail 1 / 5; the next node (two blades, name not shown) 0 / 6. Regimental Expansion and the techs below it were not read on 18 Nov, so when they rose is not known. The Growth and Economy trees were not opened; their totals are in the table below _(2026-11-20)_
+* **Current Research:** **Picket Lines V**, 0 / 6, with 1 day 13 h 20 min left on 17 Dec (Battle tab and side panel). Targeted Sniping IV on 20 Nov _(2026-12-17)_
+* **Queues (side panel, 17 Dec):** Building Queue 1 **Idle**; Building Queue 2 on the **Town Center upgrade to Lv. 25**, 3 days 28 min left; Infantry, Cavalry and Archer training all **Idle** _(2026-12-17)_
+* **Research Levels:** Battle tab, tier V, 17 Dec: Weapons Prep 2 / 6; Reprisal Tactics, Precision Targeting, Cavalry Charge and Bulwark Formations 1 / 6; Defensive Formations and Picket Lines 0 / 6; Special Defensive Training V and the techs below it still locked. Tier IV was in progress on 20 Nov (Special Defensive Training, Survival and Assault Techniques 4 / 5). The Growth and Economy trees were not opened; their totals are in the table below _(2026-12-17)_
 
 #### Tech Bonus Overview
 
-All research bonuses together, from the list button on the Tech Research screen, read again on 20 Nov (18 Nov values in brackets where they changed). These are research only; heroes, gear and buildings add their own.
+All research bonuses together, from the list button on the Tech Research screen, read again on 17 Dec (20 Nov values in brackets where they changed). These are research only; heroes, gear and buildings add their own.
 
 | Tree | Bonus | Total | Updated |
 | :--- | :--- | :---: | :---: |
-| Growth | **Research Speed** | +13.60% | 2026-11-20 |
-| Growth | **Construction Speed** | +15.60% | 2026-11-20 |
-| Growth | **Healing Speed** | +172.40% | 2026-11-20 |
-| Growth | **Training Speed** | +86.40% | 2026-11-20 |
-| Growth | **Infirmary Capacity** | +56,300 | 2026-11-20 |
-| Growth | **Training Capacity** | +112 | 2026-11-20 |
-| Growth | **March Queue** | +3 | 2026-11-20 |
-| Economy | **Bread Output** | +67.50% | 2026-11-20 |
-| Economy | **Wood Output** | +67.50% | 2026-11-20 |
-| Economy | **Stone Output** | +67.50% | 2026-11-20 |
-| Economy | **Iron Output** | +67.50% | 2026-11-20 |
-| Economy | **Bread Gathering Speed** | +117.50% | 2026-11-20 |
-| Economy | **Wood Gathering Speed** | +117.50% | 2026-11-20 |
-| Economy | **Stone Gathering Speed** | +117.00% | 2026-11-20 |
-| Economy | **Iron Mining Speed** | +103.50% | 2026-11-20 |
-| Battle | **Infantry Attack / Defense** | +43.50% / +43.50% | 2026-11-20 |
-| Battle | **Infantry Lethality / Health** | +29.00% (+25.00%) / +25.00% | 2026-11-20 |
-| Battle | **Cavalry Attack / Defense** | +43.50% / +43.50% | 2026-11-20 |
-| Battle | **Cavalry Lethality / Health** | +25.00% / +25.00% | 2026-11-20 |
-| Battle | **Archer Attack / Defense** | +43.50% / +43.50% | 2026-11-20 |
-| Battle | **Archer Lethality / Health** | +25.00% / +25.00% | 2026-11-20 |
-| Battle | **Squads' Attack** | +18.50% | 2026-11-20 |
-| Battle | **Squads' Defense / Lethality / Health** | +15.50% / +15.50% / +15.50% (each +13.75%) | 2026-11-20 |
-| Battle | **Troops Deployment Capacity** | +8,100 (+7,100) | 2026-11-20 |
+| Growth | **Research Speed** | +15.60% (+13.60%) | 2026-12-17 |
+| Growth | **Construction Speed** | +17.40% (+15.60%) | 2026-12-17 |
+| Growth | **Healing Speed** | +224.80% (+172.40%) | 2026-12-17 |
+| Growth | **Training Speed** | +112.60% (+86.40%) | 2026-12-17 |
+| Growth | **Infirmary Capacity** | +56,300 | 2026-12-17 |
+| Growth | **Training Capacity** | +112 | 2026-12-17 |
+| Growth | **March Queue** | +3 | 2026-12-17 |
+| Economy | **Bread Output** | +83.50% (+67.50%) | 2026-12-17 |
+| Economy | **Wood Output** | +83.50% (+67.50%) | 2026-12-17 |
+| Economy | **Stone Output** | +83.50% (+67.50%) | 2026-12-17 |
+| Economy | **Iron Output** | +67.50% | 2026-12-17 |
+| Economy | **Bread Gathering Speed** | +135.50% (+117.50%) | 2026-12-17 |
+| Economy | **Wood Gathering Speed** | +135.50% (+117.50%) | 2026-12-17 |
+| Economy | **Stone Gathering Speed** | +135.00% (+117.00%) | 2026-12-17 |
+| Economy | **Iron Mining Speed** | +135.00% (+103.50%) | 2026-12-17 |
+| Battle | **Infantry Attack / Defense** | +48.25% (+43.50%) / +43.50% | 2026-12-17 |
+| Battle | **Infantry Lethality / Health** | +33.00% (+29.00%) / +33.00% (+25.00%) | 2026-12-17 |
+| Battle | **Cavalry Attack / Defense** | +48.25% / +48.25% (each +43.50%) | 2026-12-17 |
+| Battle | **Cavalry Lethality / Health** | +33.00% / +33.00% (each +25.00%) | 2026-12-17 |
+| Battle | **Archer Attack / Defense** | +48.25% (+43.50%) / +43.50% | 2026-12-17 |
+| Battle | **Archer Lethality / Health** | +33.00% / +33.00% (each +25.00%) | 2026-12-17 |
+| Battle | **Squads' Attack** | +22.50% (+18.50%) | 2026-12-17 |
+| Battle | **Squads' Defense / Lethality / Health** | +18.50% / +18.50% / +18.50% (each +15.50%) | 2026-12-17 |
+| Battle | **Troops Deployment Capacity** | +9,100 (+8,100) | 2026-12-17 |
 
 ## Backpack (Overview: Resources & Speedups)
 
-From the chart button on the Backpack screen, 2026-11-20 (values of 18 Nov in brackets). "Items" are resource packs still in the backpack; "In Stock"
+From the chart button on the Backpack screen, 2026-12-17 ("in stock" values of 20 Nov in brackets). "Items" are resource packs still in the backpack; "In Stock"
 is the city's storage plus those items. Custom Resource Chests are not counted (the screen says so).
 
 | Resource | In backpack items | In stock (city + items) | Updated |
 | :--- | :---: | :---: | :---: |
-| **Bread** | 550.37M | 745.90M (677.06M) | 2026-11-20 |
-| **Wood** | 522.20M | 731.38M (659.89M) | 2026-11-20 |
-| **Stone** | 106.57M | 147.92M (134.08M) | 2026-11-20 |
-| **Iron** | 27.76M | 36.88M (33.30M) | 2026-11-20 |
-| **Gold** | — | 2.95M (2.80M) | 2026-11-20 |
-| **Hero XP** | 8K | 600.63K (429.72K) | 2026-11-20 |
-| **Pet Food** | — | 2.60K (65; where the rise came from was not shown) | 2026-11-20 |
+| **Bread** | 876.28M | 1.28B (745.90M) | 2026-12-17 |
+| **Wood** | 853.61M | 1.29B (731.38M) | 2026-12-17 |
+| **Stone** | 170.81M | 259.76M (147.92M) | 2026-12-17 |
+| **Iron** | 46.03M | 79.85M (36.88M) | 2026-12-17 |
+| **Gold** | — | 4.11M (2.95M) | 2026-12-17 |
+| **Hero XP** | 60K | 190.23K (600.63K; spent on hero levels, inferred) | 2026-12-17 |
+| **Pet Food** | — | 1.47K (2.60K) | 2026-12-17 |
 
 | Speedup | Total time in the backpack | Updated |
 | :--- | :---: | :---: |
-| **General Speedup** | 4 h 36 min (no items on 18 Nov) | 2026-11-20 |
-| **Soldier Training Speedup** | 15 h 27 min (12 h 38 min) | 2026-11-20 |
-| **Construction Speedup** | 3 days 19 h 25 min (2 days 16 h) | 2026-11-20 |
-| **Research Speedup** | 11 h 36 min (10 h 27 min) | 2026-11-20 |
-| **Soldier Healing Speedup** | 2 days 17 h 8 min (3 days 12 h 52 min; 19 h 44 min fewer, and the screens read do not show where they went) | 2026-11-20 |
+| **General Speedup** | 20 h 45 min (4 h 36 min) | 2026-12-17 |
+| **Soldier Training Speedup** | 21 h 4 min (15 h 27 min) | 2026-12-17 |
+| **Construction Speedup** | 2 days 7 min (3 days 19 h 25 min) | 2026-12-17 |
+| **Research Speedup** | 2 h 30 min (11 h 36 min) | 2026-12-17 |
+| **Soldier Healing Speedup** | 4 days 20 h 51 min (2 days 17 h 8 min) | 2026-12-17 |
 
-Hero skill books and Redeem shards are shared stock per rarity and are read on the hero screens (`hero.md`, 17 Nov):
-Mythic Conquest Books 49, Mythic Expedition Manuals 41; Epic Conquest Books 38, Epic Expedition Manuals 43; Rare Conquest
-Books 10, Rare Development Books 12. Redeem shards: Mythic 24, Epic 6, Rare 0. _(2026-11-17)_
+Hero skill books are shared stock per rarity and are read on the hero screens (`hero.md`, 17 Dec): Mythic Conquest Books 18,
+Epic Conquest Books 31, Rare Conquest Books 55. The Expedition manuals and the Redeem shards were not read on 17 Dec; on
+17 Nov they were Mythic Expedition 41, Epic Expedition 43, Rare Development 12, and Redeem shards Mythic 24, Epic 6, Rare 0. _(2026-12-17)_
 
-## Events (week of 16–22 Nov)
+## Events (week of 14–20 Dec)
 
-From the Events screen, Calendar tab (UTC 2026-11-18 08:30). The calendar shows bars across Mon 16 to Sun 22 Nov;
-start and end days are read from where each bar begins and ends (inferred), except Hall of Governors, which states
-its dates. _(2026-11-18)_
+From the Events screen, Calendar tab (UTC 2026-12-17 08:04), which shows Tue 15 to Mon 21 Dec. Start and end days are read from
+where each bar begins and ends (inferred), except Strongest Governor, which states its dates. Three more events start on
+21 Dec (icons only). _(2026-12-17)_
 
 | Event | Type | Days shown | Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
-| **Hall of Governors** | Event | 16–22 Nov | Stages I–VII; stage III, Soldier Training, on 18 Nov (15:29:45 left). My ranking 392, 1,915,350 points; next targets 2,210,000 / 3,680,000 / 5,360,000; season ends in 4d 15:29. Hero of the Season: a hooded heroine (portrait only) | 2026-11-18 |
-| **Alliance Championship** | Event | all week | | 2026-11-18 |
-| **Sanctuary Battle** | Event | 17–19 Nov | | 2026-11-18 |
-| **Viking…** (name cut off) | Event | 17–18 Nov | Viking Vengeance in the guides (Unverified) | 2026-11-18 |
-| **Defea…** (name cut off) | Event | 17–18 Nov | | 2026-11-18 |
-| **Hero Roulette** | Event | 17–19 Nov | Also a tab on the Events screen | 2026-11-18 |
-| **All Out** | Event | from 20 Nov | | 2026-11-18 |
-| **Hero Ascension Fund** | Deal | all week | | 2026-11-18 |
-| **Hero Rally** | Deal | all week | | 2026-11-18 |
+| **Strongest Governor** | Event | 14–20 Dec | Stages I–VII; stage 4, Combat Training, ends at 00:00 UTC on 18 Dec (15:56:19 left). My ranking 198, 120,000 points; 9,500, 68,000 and 100,000 claimed, next target 190,000. Points: 23 for each Lv. 8 troop trained (30 for Lv. 9, 39 for Lv. 10), 4,000 for a Forgehammer, 8,000 for a Widget, 40,000 for a Mithril, 70 for each point of Governor Charm score. Training for a higher level by promotion scores the difference | 2026-12-17 |
+| **Alliance Championship** | Event | to 20 Dec | Another starts on 21 Dec | 2026-12-17 |
+| **Sanctuary Battle** | Event | to 18 Dec | | 2026-12-17 |
+| **Viking…** (name cut off) | Event | to 17 Dec | Viking Vengeance in the guides (Unverified) | 2026-12-17 |
+| **Grand Defense** | Event | 17–19 Dec | | 2026-12-17 |
+| **All Out** | Event | 18–19 Dec | | 2026-12-17 |
+| **Castle battle** (icon only) | Event | 19 Dec | A red castle icon; the name is not shown | 2026-12-17 |
+| **Hero Roulette** | Event | to 17 Dec | Also a tab on the Events screen | 2026-12-17 |
+| **Buccaneer Bounty** | Event | from 16 Dec | With Harbor Drill and Emporium of Enigma | 2026-12-17 |
+| **Exclusive Gear Fund** | Deal | all week | | 2026-12-17 |
+| **Hero Rally** | Deal | all week | | 2026-12-17 |
 
 ### Server timeline (Kingdom 2508)
 

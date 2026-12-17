@@ -103,9 +103,9 @@ the 20 Nov hero screens (884,890, 671,099 and 682,725). _(2026-11-20)_
 
 | Preset Name | Tag | Primary Lead | Deputy 1 | Deputy 2 | Troop Allocation | Combat Power | Updated |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Terror & Beasts** | `Ter` | Diana (Lv. 68) | Howard (Lv. 68) | Jabel (Lv. 69) | 50% Inf / 20% Cav / 30% Arc | 26,571,624 | 2026-11-20 |
-| **Iron Gathering** | `Iro` | Seth (Lv. 68) | Gordon (Lv. 68) | Quinn (Lv. 68) | 55% Inf / 0% Cav / 0% Arc | 12,610,901 | 2026-11-20 |
-| **Stone Gathering** | `Sto` | Edwin (Lv. 67) | Helga (Lv. 68) | Saul (Lv. 68) | 0% Inf / 55% Cav / 0% Arc | 12,050,568 | 2026-11-20 |
-| **Wood Gathering** | `Woo` | Forrest (Lv. 68) | Chenko (Lv. 68) | Yeonwoo (Lv. 68) | 55% Inf / 0% Cav / 0% Arc | 12,401,638 | 2026-11-20 |
-| **Bread Gathering** | `Bre` | Olive (Lv. 68) | Fahd (Lv. 68) | — | 0% Inf / 0% Cav / 61% Arc | 11,670,426 | 2026-11-20 |
-| **Attack** | `Att` | Jabel (Lv. 69) | Howard (Lv. 68) | Quinn (Lv. 68) | 50% Inf / 20% Cav / 30% Arc | 26,835,011 | 2026-11-20 |
+| **Terror & Beasts** | `Ter` | Diana (Lv. 74) | Howard (Lv. 73) | Jabel (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 33,616,466 | 2026-12-17 |
+| **Iron Gathering** | `Iro` | Seth (Lv. 73) | Gordon (Lv. 73) | Quinn (Lv. 74) | 55% Inf / 0% Cav / 0% Arc | 15,981,374 | 2026-12-17 |
+| **Stone Gathering** | `Sto` | Edwin (Lv. 1) | Helga (Lv. 73) | Saul (Lv. 73) | 0% Inf / 55% Cav / 0% Arc | 13,712,586 | 2026-12-17 |
+| **Wood Gathering** | `Woo` | Forrest (Lv. 73) | Chenko (Lv. 73) | Yeonwoo (Lv. 73) | 55% Inf / 0% Cav / 0% Arc | 15,887,681 | 2026-12-17 |
+| **Bread Gathering** | `Bre` | Olive (Lv. 73) | Fahd (Lv. 1) | — | 0% Inf / 0% Cav / 61% Arc | 12,951,890 | 2026-12-17 |
+| **Attack** | `Att` | Jabel (Lv. 74) | Howard (Lv. 73) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 34,098,617 | 2026-12-17 |

@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `troops.md`, `lineups.md`, `profile.md`: 17 Dec march presets (`Ter` 33,616,466 and `Att` 34,098,617, 99,750 troops;
+  Edwin and Fahd at Lv. 1 shrink `Sto` and `Bre`), Backpack overview, research totals (tier V; Picket Lines V running),
+  Town Center 25 upgrading, Conquest stage 350 and the events of 14–20 Dec.
 - `profile.md`, `troops.md`: 17 Dec screens: power 32,808,969, kills 777,624, VIP 5, bread 406.1M, gems 10,389; four
   Governor Gear pieces are now Rare (gear power 2,244,000); troops recovered to 105,861 / 93,165 / 93,459 (292,710)
   with 0 / 79,300 injured.
