@@ -294,6 +294,7 @@ Take one tap at a time and look at the screen before the next one.
 - **Server age and events:** use the server timeline link above.
 - **Standing plans:**
   - Keep everything on the alliance's KvK save list (see `play_tasks.md`) until the alliance says to use it; the next
-    KvK prepares from 28 Dec, battle 2 Jan (Unverified).
+    KvK prepares from 28 Dec, battle 2 Jan (Unverified). Exception: the owner uses the construction and general speedups of 17 Dec on
+    18 Dec (owner, 17 Dec).
   - The plans of no speedups and no upgrades other than research ended on 1 Dec (removed on 2 Dec). Town Center 24
     was done by 30 Nov.

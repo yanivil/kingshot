@@ -104,8 +104,8 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
   2026-11-18) is in `play_tasks.md`: speedups; gems, Roulette spins, hero shards; Mithril, Widgets, Forgehammers;
   Governor Charm and Governor Gear items; Taming Marks, pet food and items. They are spent when the alliance says. The
   next KvK prepares from 28 Dec to 1 Jan, battle 2 Jan (an experienced player in the kingdom and the event calendar, 17 Dec,
-  Unverified); which item scores on which day is in `learned.md`, section 2c. Until then only the first rewards of an event are worth
-  speedups. The owner's plans of no speedups and no upgrades
+  Unverified); which item scores on which day is in `learned.md`, section 2c. The owner chose to use
+  the construction and general speedups of 17 Dec on 18 Dec (Strongest Governor), not to keep them; those earned later can wait. The owner's plans of no speedups and no upgrades
   other than research until 2026-12-01 (told on 2026-11-18) ended on 1 Dec and were removed on 2 Dec. Remove a line
   once its date has passed or the owner says it no longer applies.
 
