@@ -42,6 +42,8 @@ Add to this file when something new is learned, and correct it when the game sho
 
   - The site gives no reason for the difference (the offset is inferred by comparing the two lists).
   - Use the kingdom's timeline. Generation 2 heroes are only in the generic list, at Day 50.
+- **Bot check:** on 17 Dec the page showed a security check instead of the timeline. Do not try to get past it; ask the
+  owner to open the page in the browser pane.
 - **Accuracy:** the site says fixed unlocks are accurate to within 1–2 days and that event dates can shift. Check the
   game's Event Center before spending anything.
 
@@ -94,6 +96,11 @@ Ascension calculator.
     the heroes outside the camp.
   - Slot 10 needs Town Center 25.
 - **Shared stocks:** skill books and Redeem shards are one shared stock per rarity (Epic, Mythic, Rare).
+- **Town Center 24** caps heroes at Lv 74: Jabel's, Diana's and Quinn's screens say the next level needs Town Center 25
+  (17 Dec). One level from 73 to 74 costs 1.1M Hero XP.
+- **Leaving the Drill Camp:** a hero taken out of a slot goes back to their own level (Fahd, Lv 73 to Lv 1, when Zoe took
+  his slot; seen on 17 Dec).
+- **Stars:** each star has six petals; a lit petal is one tier (17 Dec).
 - **Skill caps:** a skill's level is capped at the hero's stars plus one. Lv 5 needs 4 stars (guide).
 
 ### Marches and presets
@@ -144,6 +151,8 @@ Ascension calculator.
   - The building is the golden one with a red carpet.
   - A white key bubble above it means keys are waiting. The keys show at the top of the screen: silver for Advanced, gold for Epic.
   - On 20 Nov, 2 silver keys gave "Recruit 2 times".
+- **Strongest Governor:** the list icon beside the stage name shows what scores. Stage 4, Combat Training: 23 points for
+  each Lv. 8 troop trained, 30 for Lv. 9, 39 for Lv. 10 (17 Dec).
 - **Mail:** inside an opened battle report, the spot of **Read & Claim All** is the **Share** button.
 - **Alliance tech:** the tech with the thumbs-up changes place. On 20 Nov it was at (374, 765), not (374, 850).
 - **Gift codes:**

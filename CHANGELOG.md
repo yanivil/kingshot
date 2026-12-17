@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards, 17 Dec: new "train 3,800 Infantry" (Strongest Governor stage 4, today), "Att: Zoe in place of
+  Howard" and "Chenko and Olive to Lv 74"; the Iron preset card has the new numbers. Removed: KvK (over by the tracker),
+  Infantry, Lv 69, and both skill-book cards (done). Feature notes and `learned.md` updated.
 - `lineups.md`: 17 Dec Arena defense 4,569,945 (rank 687, 1,111 points), Guard Station 2.7M with City Defense 20,000 / 20,000,
   Barricades 2.7M and 2.5M; the same heroes everywhere. The Arena attack squad was not opened.
 - `hero.md`, `data/manual.json`: 17 Dec hero screens: **Zoe** recruited (Lv. 73, 3-Star); Jabel, Diana and Quinn Lv. 74, the
