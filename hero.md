@@ -140,16 +140,16 @@ Post-promotion values below are the current value plus the increase the game sho
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,213** | Moderate attack output focused on utility whacks (1,107 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,912** | Solid frontline armor reducing physical damage (1,790 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **23,772** | **Highest health pool on the account**, anchoring the frontline (21,972 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **403** | Attack rating of his 9 bodyguard defenders (367 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **637** | Defense value of bodyguard escort (596 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **7,923** | High escort health pool absorbing splash damage (7,323 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Infantry Attack** | **+103.45%** | Offensive multiplier for all deployed Infantry troops (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Defense** | **+103.45%** | Primary mitigation stat for deployed Infantry (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Lethality** | **+28.92%** | Casualty conversion rate for infantry (from gear) (+22.77% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Health** | **+29.13%** | Base durability multiplier for frontline troops (from gear) (+26.82% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,353** | Moderate attack output focused on utility whacks (1,213 on 17 Nov) | 2026-12-17 |
+|  | **Hero Defense** | **2,136** | Solid frontline armor reducing physical damage (1,912 on 17 Nov) | 2026-12-17 |
+|  | **Hero Health** | **26,496** | **Highest health pool on the account**, anchoring the frontline (23,772 on 17 Nov) | 2026-12-17 |
+| **Conquest (Escort)** | **Escort Attack** | **449** | Attack rating of his 9 bodyguard defenders (403 on 17 Nov) | 2026-12-17 |
+|  | **Escort Defense** | **712** | Defense value of bodyguard escort (637 on 17 Nov) | 2026-12-17 |
+|  | **Escort Health** | **8,832** | High escort health pool absorbing splash damage (7,923 on 17 Nov) | 2026-12-17 |
+| **Expedition (March)** | **Infantry Attack** | **+116.09%** | Offensive multiplier for all deployed Infantry troops (+103.45% on 17 Nov) | 2026-12-17 |
+|  | **Infantry Defense** | **+116.09%** | Primary mitigation stat for deployed Infantry (+103.45% on 17 Nov) | 2026-12-17 |
+|  | **Infantry Lethality** | **+30.60%** | Casualty conversion rate for infantry (from gear) (+28.92% on 17 Nov) | 2026-12-17 |
+|  | **Infantry Health** | **+30.60%** | Base durability multiplier for frontline troops (from gear) (+29.13% on 17 Nov) | 2026-12-17 |
 
 Since 5 Nov: +106 / +122 / +1,800 ATK / DEF / HP (escort +36 / +41 / +600). The 5 Nov stats were read before that day's boots swap, which the gear table already showed, so the change is not split by source. Infantry Lethality and Health equal the sums of the gear bonuses below exactly, and Infantry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -1289,7 +1289,22 @@ Gear power is 38,850 + 37,890 + 36,945 + 24,010 = 137,695 (107,845 on 5 Nov). Ch
 * **Total Equipped Gear Power:** **Not recorded** (17 Dec: the four pieces come to 164,250 from the same rarity and level read before, inferred; the widget's power was not read) _(2026-12-17)_
 * **Exclusive Widget:** **The Unrighteous (+1)** (gear screen, 17 Dec; its stats were not opened) _(2026-12-17)_
 
-Her Hero Stats panel and promotion preview were not opened on 17 Dec. _(2026-12-17)_
+### 1. Overall Combat Attributes (Base + Gear)
+
+| Category | Attribute | Total Value | Tactical Effect | Updated |
+| :--- | :--- | :---: | :--- | :---: |
+| **Conquest (Hero)** | **Hero Attack** | **1,471** | Hero Stats panel (Howard: 1,353) | 2026-12-17 |
+|  | **Hero Defense** | **1,826** | Hero Stats panel (Howard: 2,136) | 2026-12-17 |
+|  | **Hero Health** | **28,116** | Hero Stats panel (Howard: 26,496) | 2026-12-17 |
+| **Conquest (Escort)** | **Escort Attack** | **488** | Hero Stats panel (Howard: 449) | 2026-12-17 |
+|  | **Escort Defense** | **608** | Hero Stats panel (Howard: 712) | 2026-12-17 |
+|  | **Escort Health** | **9,372** | Hero Stats panel (Howard: 8,832) | 2026-12-17 |
+| **Expedition (March)** | **Infantry Attack** | **+129.37%** | Hero Stats panel (Howard: +116.09%) | 2026-12-17 |
+|  | **Infantry Defense** | **+129.37%** | Hero Stats panel (Howard: +116.09%) | 2026-12-17 |
+|  | **Infantry Lethality** | **+36.60%** | Hero Stats panel (Howard: +30.60%) | 2026-12-17 |
+|  | **Infantry Health** | **+26.40%** | Hero Stats panel (Howard: +30.60%) | 2026-12-17 |
+
+Her promotion preview was not opened on 17 Dec. _(2026-12-17)_
 
 ### 3. Equipped Hero Gear
 
