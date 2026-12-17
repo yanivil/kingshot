@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards from guides checked against the 17 Dec data: construction speedups on 18 Dec, the last two gear
+  pieces to Rare, a Bear Hunt march in tab 7, Edwin in Drill Camp slot 10, gems for Generation 3, Governor Charms.
+  `learned.md`: section 2b, what the guides advise, with links.
 - `codes.md`: five codes tried in the game on 17 Dec: `OFFICIAL12STORE10` and `Bw8J2DVqe` already used on this account,
   `HUGITOUT` and `SAUL1130` expired; `OFFICIAL` is not a code and went to the baseline.
 - `data/manual.json` cards, 17 Dec: new "train 3,800 Infantry" (Strongest Governor stage 4, today), "Att: Zoe in place of

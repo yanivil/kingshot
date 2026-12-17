@@ -153,12 +153,14 @@
       "steps": [
         "Barracks → train 3,800 Elite Infantry (Lv. 8).",
         "Start Cavalry and Archers too: every Elite troop scores 23 points.",
-        "Events → Strongest Governor: claim 190,000 when it turns green, before 00:00 UTC."
+        "Events → Strongest Governor: claim 190,000 when it turns green, before 00:00 UTC.",
+        "19 Dec is Combat Training again by the guide (stage 6): have the three queues free that day."
       ],
       "evidence": [
         "profile.md Events, 17 Dec: stage 4, 120,000 points, next target 190,000, 23 points for each Lv. 8 troop",
         "profile.md side panel, 17 Dec: all three training queues idle",
-        "troops.md, 17 Dec: 105,861 Infantry; Iro 54,840, Woo 54,818"
+        "troops.md, 17 Dec: 105,861 Infantry; Iro 54,840, Woo 54,818",
+        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 6 scores the same 23 points for each Lv. 8 troop"
       ],
       "cost": "Training resources and time (not recorded)",
       "confidence": [
@@ -169,12 +171,36 @@
       "note": "Verified: points, target, idle queues, troop counts. Unverified: whether a batch scores when it starts or when it finishes; if it is when it finishes, pick a batch that ends before 00:00 UTC."
     },
     {
-      "id": "att-zoe-for-howard",
+      "id": "sg-stage5-construction-speedups",
       "priority": 2,
+      "type": "Events",
+      "what": "18 Dec: construction speedups on Town Center 25",
+      "summary": "By the guide, stage 5 gives 30 points per speedup minute. Your 2 days 7 min of construction speedups would score about 86,600 and finish Town Center 25 about 2 days sooner.",
+      "why": "Strongest Governor stage 5 runs on 18 Dec (UTC). A guide lists 30 points for each 1-minute construction, research or training speedup used that day. You have 2 days 7 min of construction speedups (2,887 minutes, 86,610 points), and Town Center 25 had 3 days 9 min left on 17 Dec at 08:21 UTC, so about 2 days 8 h will be left when stage 5 starts: all of them fit. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
+      "steps": [
+        "After 00:00 UTC on 18 Dec (02:00 Israel time), open Events → Strongest Governor and check the list icon: speedups should score in stage 5.",
+        "If they do, use the construction speedups on the Town Center, and no gems.",
+        "If they do not, keep them for a stage that lists them."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: 2 days 7 min of construction speedups; Town Center 25 upgrading",
+        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 5, 30 points per minute of construction, research or training speedup"
+      ],
+      "cost": "2 days 7 min of construction speedups",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the speedups and the upgrade. Unverified: the stage 5 scoring (a 2025 guide). Keep the speedups if the alliance is already saving for another KvK."
+    },
+    {
+      "id": "att-zoe-for-howard",
+      "priority": 3,
       "type": "Formations",
       "what": "Att: put Zoe in place of Howard",
       "summary": "Zoe is in no march. Her skills add damage (+20% squad Attack, 50% chance of +40% damage); Howard's only protect. Att keeps its 99,750 troops, and Howard stays free for Ter.",
-      "why": "Att is the attack preset (Jabel lead, Howard, Quinn). Zoe (Mythic Infantry, Lv 73) brings the same troop capacity as Howard (+13,190) and the same class. Her march skills are offensive: Charisma +20% squad Attack, Infinite Arsenal a 50% chance that enemies take 40% more damage, Sundering Wound a 20% chance of 32% damage per turn for 3 turns. Howard's are defensive: 16% less damage taken and 16% less enemy Attack. Their hero powers are close (752,700 against 776,500). It also leaves only Jabel shared between Ter and Att. Keep Howard in Att when you expect a counter-attack.",
+      "why": "Att is the attack preset (Jabel lead, Howard, Quinn). Zoe (Mythic Infantry, Lv 73) brings the same troop capacity as Howard (+13,190) and the same class. Her march skills are offensive: Charisma +20% squad Attack, Infinite Arsenal a 50% chance that enemies take 40% more damage, Sundering Wound a 20% chance of 32% damage per turn for 3 turns. Howard's are defensive: 16% less damage taken and 16% less enemy Attack. Their hero powers are close (752,700 against 776,500). It also leaves only Jabel shared between Ter and Att. Keep Howard in Att when you expect a counter-attack. Guides agree on the trio: the Bear event guide's free-to-play line for Generation 2 is Zoe, Jabel and Quinn (as Merlin's replacement), and the troop guide gives 50 / 20 / 30 for attacks on players, the split Att already has.",
       "changes": [
         {
           "where": "Att (Attack)",
@@ -215,12 +241,15 @@
       ],
       "evidence": [
         "hero.md, 17 Dec: Zoe's and Howard's march skills, capacity +13,190 each, hero power 752,700 and 776,500",
-        "troops.md, Deploy screen of 17 Dec: Att Jabel, Howard, Quinn, 99,750 troops; Zoe in no preset"
+        "troops.md, Deploy screen of 17 Dec: Att Jabel, Howard, Quinn, 99,750 troops; Zoe in no preset",
+        "kingshotguide.org Bear event guide (1 Mar 2026): Zoe, Jabel, Merlin, or Quinn in Merlin's place",
+        "kingshotguides.com troop setup guide (Aug 2025): 50 / 20 / 30 for PvP"
       ],
       "cost": "None",
       "confidence": [
         "Verified",
-        "Inferred"
+        "Inferred",
+        "Unverified"
       ],
       "heroes": [
         "Zoe",
@@ -229,8 +258,109 @@
       "note": "Verified: the skills, capacities and presets. Inferred: that her damage skills are worth more than Howard's protection in an attack."
     },
     {
+      "id": "gear-legs-amulet-rare",
+      "priority": 4,
+      "type": "Gear",
+      "what": "Governor Gear: Breeches to Rare, then the Charmstone",
+      "summary": "Four of six pieces are Rare. Raising the last two adds +4.25% Attack and Defense to Infantry, then Cavalry, and by a guide completes the six-piece Rare set (+3% Attack for all troops).",
+      "why": "Two guides give the order Infantry, Archers, Cavalry and say to keep the pieces even. The Infantry legs (Plain Breeches) and the Cavalry amulet (Charmstone) are the last Uncommon pieces, at +12.75% against +17.00% for a Rare piece. A guide says three pieces of one tier give all troops a Defense bonus and six an Attack bonus: +2% at the green tier, +3% at the blue one. You should have the blue Defense bonus already; the blue Attack bonus needs all six.",
+      "changes": [
+        {
+          "where": "Legs (Infantry)",
+          "before": [
+            "Plain Breeches, Uncommon 1-Star, +12.75%"
+          ],
+          "after": [
+            "Rare, +17.00%"
+          ]
+        },
+        {
+          "where": "Amulet (Cavalry)",
+          "before": [
+            "Charmstone, Uncommon 1-Star, +12.75%"
+          ],
+          "after": [
+            "Rare, +17.00%"
+          ]
+        }
+      ],
+      "steps": [
+        "Avatar → Plain Breeches → Gear Enhancement: check the materials, then raise it to Rare.",
+        "Then the same for the Charmstone.",
+        "Do not star the four Rare pieces before both are done."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: four Rare pieces at +17.00%, two Uncommon 1-Star at +12.75%",
+        "heaven-guardian.com Governor Gear guide (1 Dec 2026): three- and six-piece bonuses",
+        "kingshotguides.com gear priority guide (May 2025): Infantry, Archers, Cavalry, kept even"
+      ],
+      "cost": "Satin and Gilded Threads (your stock was not read)",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the pieces and their stats. Inferred: that the guide's blue tier is Rare (your Rare icons are blue). Unverified: the set bonuses."
+    },
+    {
+      "id": "bear-preset-tab7",
+      "priority": 5,
+      "type": "Formations",
+      "what": "Save a Bear Hunt march in the empty tab 7",
+      "summary": "Guides want mostly Archers against the bear: 10 / 20 / 70 for Generation 2. Your marches are 50 / 20 / 30. Zoe, Jabel and Quinn can take 69,825 Archers; you have 93,459.",
+      "why": "No preset fits Bear Hunt. The Bear event guide gives 10% Infantry, 20% Cavalry, 70% Archers for Generation 2 rallies you lead, with Zoe, Jabel and Merlin, or Quinn in Merlin's place. An older guide says 10 / 10 / 80, so both want Archers. Capacity is 60,100 + 13,190 + 13,230 + 13,230 = 99,750. When you join someone else's rally, the guide says only your first hero's top-right skill counts, so put Jabel first, and send no Infantry.",
+      "changes": [
+        {
+          "where": "Tab 7 (Bear Hunt, when you lead)",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [],
+              "after": [
+                "Zoe",
+                "Jabel",
+                "Quinn"
+              ]
+            },
+            {
+              "label": "Troops",
+              "before": [],
+              "after": [
+                "9,975 Infantry",
+                "19,950 Cavalry",
+                "69,825 Archers"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Avatar → Squad → Formations → tab 7.",
+        "Add Zoe, Jabel and Quinn; set 9,975 Infantry, 19,950 Cavalry and 69,825 Archers (99,750).",
+        "Save. To join another rally, put Jabel first and send 19,950 Cavalry and 79,800 Archers."
+      ],
+      "evidence": [
+        "troops.md, 17 Dec: tab 7 empty; 93,459 Archers; base 60,100",
+        "kingshotguide.org Bear event guide (1 Mar 2026): 10 / 20 / 70, Zoe, Jabel, Merlin or Quinn; joiners 0 / 20 / 80",
+        "kingshotguides.com troop setup guide (Aug 2025): 10 / 10 / 80"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Zoe",
+        "Jabel",
+        "Quinn"
+      ],
+      "note": "Verified: troops and the empty tab. Inferred: the capacity. Unverified: the ratios and the joining rule. Your alliance's Bear Hunt times are not recorded."
+    },
+    {
       "id": "iro-quinn-to-amane",
-      "priority": 3,
+      "priority": 6,
       "type": "Formations",
       "what": "Iron preset: Amane instead of Quinn, to free Att",
       "summary": "Quinn is in Iro and Att, so Att is short of Quinn while Iron is gathering. Amane is in no preset and brings almost the same capacity: Iron still sends about 54,800 Infantry.",
@@ -286,8 +416,55 @@
       "note": "Verified: the presets, troop capacities and powers. Inferred: the 99,670 capacity (60,100 plus the three heroes). Unverified: the one-march-per-hero rule (community)."
     },
     {
+      "id": "drill-slot10-edwin",
+      "priority": 7,
+      "type": "Heroes",
+      "ready": false,
+      "waitingFor": "Town Center 25 (3 days 9 min left on 17 Dec, 08:21 UTC), which opens Drill Camp slot 10.",
+      "what": "Drill Camp slot 10: Edwin",
+      "summary": "Edwin leads Stone gathering at Lv 1 and brings 65 troops. In slot 10 he rises to Lv 73 for free, and Sto sends about 54,800 Cavalry instead of 47,599.",
+      "why": "Edwin and Fahd are Lv 1, which shrinks Sto and Bre. A hero in a Drill slot takes the Level Minimum (73 now) and brings 13,190 troops, so Sto's capacity would go from 86,545 to 99,670, and 55% of that is 54,818. Fahd would give Bre a similar gain, but you have 1.28B bread in stock against 259.76M stone, so stone gathering is the better use.",
+      "changes": [
+        {
+          "where": "Drill Camp slot 10",
+          "before": [],
+          "after": [
+            "Edwin"
+          ]
+        },
+        {
+          "where": "Sto (Stone Gathering) troops",
+          "before": [
+            "47,599 Cavalry"
+          ],
+          "after": [
+            "54,818 Cavalry"
+          ]
+        }
+      ],
+      "steps": [
+        "When Town Center 25 is done: Heroes → Drill Camp → slot 10 → Edwin.",
+        "Formations → Sto: raise Cavalry to 54,818 and Save."
+      ],
+      "evidence": [
+        "data/manual.json Drill Camp, 17 Dec: slot 10 needs Town Center 25, Level Minimum 73",
+        "troops.md, 17 Dec: Sto 47,599 / 86,545; Edwin Lv 1, +65 troops",
+        "profile.md Backpack, 17 Dec: bread 1.28B, stone 259.76M"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred"
+      ],
+      "heroes": [
+        "Edwin",
+        "Fahd"
+      ],
+      "note": "Verified: the slot, levels and stocks. Inferred: the new capacity (60,100 + 3 × 13,190)."
+    },
+    {
       "id": "drill-xp-chenko-olive-74",
-      "priority": 6,
+      "priority": 8,
       "type": "Heroes",
       "ready": false,
       "waitingFor": "About 2.2M Hero XP for Chenko and Olive; 190.23K in stock (17 Dec).",
@@ -312,6 +489,58 @@
         "Olive"
       ],
       "note": "Verified: instructor levels, level cost and XP stock."
+    },
+    {
+      "id": "gems-gen3",
+      "priority": 9,
+      "type": "Events",
+      "ready": false,
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker; 10,389 gems now (17 Dec).",
+      "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
+      "summary": "A guide calls Petra the hero to save for. A Roulette spin costs 1,500 gems, so 10,389 buys only 6 spins now; 15 spins, the least it advises, cost 22,500.",
+      "why": "The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
+      "steps": [
+        "Do not spin the Roulette with the 10,389 gems.",
+        "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: 10,389 gems; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
+        "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120"
+      ],
+      "cost": "None (saving)",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: your gems. Unverified: the date, the prices and Petra's value (guides). The other view: Roulette shards for Zoe, whom a guide wants at 4 stars."
+    },
+    {
+      "id": "charms-tc25",
+      "priority": 10,
+      "type": "Gear",
+      "ready": false,
+      "waitingFor": "Town Center 25, which unlocks Governor Charms by guides.",
+      "what": "Governor Charms: Infantry first, all kept even",
+      "summary": "Charms unlock at Town Center 25 and add Lethality and Health. Guides say Infantry, then Archers, then Cavalry, raising all 18 evenly.",
+      "why": "The charms guide says they unlock at Town Center 25, six for each troop type, and to keep their levels even rather than push a few. Strongest Governor's list on 17 Dec shows 70 points for each point of charm score in Combat Training, so upgrades made during such a stage also score.",
+      "steps": [
+        "After Town Center 25, open a Governor Gear piece and look for the charm slots.",
+        "Raise the Infantry charms first, then Archers, then Cavalry, one level at a time.",
+        "If a Strongest Governor stage that lists charms is near, wait for it."
+      ],
+      "evidence": [
+        "kingshotguides.com Governor Charms guide (Jun 2025)",
+        "profile.md Events, 17 Dec: 70 points for each point of Governor Charm score in stage 4"
+      ],
+      "cost": "Charm Designs and Charm Guides (your stock was not read)",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the event points. Unverified: the unlock level and the order (guide)."
     }
   ],
   "features": [
