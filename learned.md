@@ -114,11 +114,12 @@ Ascension calculator.
   5%. troops.md marks `Att` "Alternative to: `Ter`", so the dashboard shows a note, not a conflict. When both go
   out, Jabel and Howard can be in only one of them. With 47,795 Infantry each and 69,530 in total, they cannot both
   go out full anyway. Quinn in
-  `Iro` and `Att` is a real clash; the card "Gathering: one hero for each resource" fixes it.
+  `Iro` and `Att` is a real clash; the six-squads card ends it by dropping the gathering presets.
 
 - **Squads in pairs** (owner, 17 Dec): the owner wants Terror 1 and 2, Beast 1 and 2 and Governor 1 and 2, to send in parallel.
   Two full marches use almost all the Infantry (99,710 of 105,861), so Beast marches are mostly Cavalry and Archers.
 - **Gathering needs one hero:** only the matching hero's skill speeds it up; the others add unused capacity (inferred, 17 Dec).
+  The owner does not want iron and stone squads (17 Dec).
 
 ### Arena, Barricades and Guard Station
 

@@ -198,12 +198,12 @@
       "id": "squads-in-pairs",
       "priority": 3,
       "type": "Formations",
-      "what": "Squads in pairs: Terror 1 and 2, Beast 1 and 2, Governor",
-      "summary": "Five squads with no shared hero. Two full marches and both Beast marches can be out together. Governor 2 is the Terror 1 squad: you do not have enough strong heroes for a sixth.",
-      "why": "You asked for pairs that can go out in parallel. Now Ter and Att share Jabel and Howard. In this plan each hero is in one squad only. Governor: Jabel, Zoe and Quinn, your strongest attackers; Zoe gives Infantry Attack and Defense +129.37% against +116.09% with Howard. Terror: Chenko and Yeonwoo go first because guides say a joiner brings only the first hero's top skill, and theirs is Lethality +20% for all squads; Diana's, first in Ter today, only cuts stamina. Beast: Diana (stamina -20%) and Fahd (solo hunting speed +80%) lead. Beasts are far weaker than your marches (the Lv 21 Lion recommended 3.0M on 25 Oct), so 45,000 troops are enough, mostly Cavalry and Archers, because two full marches leave only about 6,000 Infantry. You have 4 march queues.",
+      "what": "Six squads: Terror 1 and 2, Beast 1 and 2, Governor 1 and 2",
+      "summary": "Three heroes in each squad and no gathering tabs. Two full marches and both Beast marches can be out together. Governor 2 has the same heroes as Terror 1, so send only one of those two.",
+      "why": "You asked for pairs that can go out in parallel. Now Ter and Att share Jabel and Howard. In this plan each hero is in one squad only, except that Governor 2 repeats Terror 1: you do not have enough strong heroes for a sixth separate squad. Governor: Jabel, Zoe and Quinn, your strongest attackers; Zoe gives Infantry Attack and Defense +129.37% against +116.09% with Howard. Terror: Chenko and Yeonwoo go first because guides say a joiner brings only the first hero's top skill, and theirs is Lethality +20% for all squads; Diana's, first in Ter today, only cuts stamina. Beast: Diana (stamina -20%) and Fahd (solo hunting speed +80%) lead. Edwin joins Beast 1 for the Cavalry bonus (+62.44%, read 17 Nov) and Seth joins Beast 2 for the Infantry bonus. Beasts are far weaker than your marches (the Lv 21 Lion recommended 3.0M on 25 Oct), so 45,000 troops are enough, mostly Cavalry and Archers, because two full marches leave only about 6,000 Infantry. You have 4 march queues. You asked to remove the iron and stone squads, so the gathering presets go; Forrest is the only hero left free.",
       "changes": [
         {
-          "where": "Tab 1: Terror 1 (also Governor 2)",
+          "where": "Tab 1: Terror 1",
           "rows": [
             {
               "label": "Heroes",
@@ -274,6 +274,7 @@
               ],
               "after": [
                 "Diana",
+                "Edwin",
                 "Amane"
               ]
             },
@@ -302,7 +303,8 @@
               ],
               "after": [
                 "Fahd",
-                "Olive"
+                "Olive",
+                "Seth"
               ]
             },
             {
@@ -345,12 +347,43 @@
               ]
             }
           ]
+        },
+        {
+          "where": "Tab 6: Governor 2 (Terror 1 heroes)",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [
+                "Jabel",
+                "Howard",
+                "Quinn"
+              ],
+              "after": [
+                "Chenko",
+                "Howard",
+                "Saul"
+              ]
+            },
+            {
+              "label": "Troops",
+              "before": [
+                "49,875 Infantry",
+                "19,950 Cavalry",
+                "29,925 Archers"
+              ],
+              "after": [
+                "49,835 Infantry",
+                "19,934 Cavalry",
+                "29,901 Archers"
+              ]
+            }
+          ]
         }
       ],
       "steps": [
         "Avatar → Squad → Formations → tab 1.",
         "Set the heroes in the order shown (the first one leads), then the troops, then Save.",
-        "Repeat for tabs 2 to 5 and rename them.",
+        "Repeat for tabs 2 to 6 and rename them.",
         "Send one Beast march first and check the injured count before using both."
       ],
       "evidence": [
@@ -378,88 +411,11 @@
         "Olive",
         "Jabel",
         "Zoe",
-        "Quinn"
-      ],
-      "note": "Verified: heroes, skills, troops. Inferred: capacities, and that 45,000 troops beat the beasts you hunt now. Unverified: the one-skill rule for joiners. If joining a Terror rally costs more stamina without Diana, swap Diana with Saul."
-    },
-    {
-      "id": "gathering-one-hero",
-      "priority": 4,
-      "type": "Formations",
-      "what": "Gathering: one hero for each resource, not three",
-      "summary": "Only the gathering hero speeds up the march. The other two add room you do not use: one Lv 73 hero holds 73,290 troops and you send about 54,800. It frees six heroes.",
-      "why": "Seth, Edwin, Forrest and Olive each speed up only their own resource, by 20 to 25%. Your research already gives about +135%, so the right hero makes gathering about 8 to 11% faster (inferred: the bonuses are added). That is worth one hero, not a full squad. Gordon, Quinn, Helga, Saul, Chenko and Yeonwoo have no gathering skill. Keep tabs for iron and stone, your two lowest stocks (79.85M and 259.76M); wood (1.29B) and bread (1.28B) can be sent by hand with Forrest, or with Olive when Beast 2 is home.",
-      "changes": [
-        {
-          "where": "Tab 6: Iron",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Jabel",
-                "Howard",
-                "Quinn"
-              ],
-              "after": [
-                "Seth"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "49,875 Infantry",
-                "19,950 Cavalry",
-                "29,925 Archers"
-              ],
-              "after": [
-                "54,840 Infantry"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 7: Stone",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [],
-              "after": [
-                "Edwin"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [],
-              "after": [
-                "47,599 Cavalry"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Do the five squads first: tabs 2 to 5 hold the gathering presets today.",
-        "Formations → tab 6: only Seth, 54,840 Infantry, Save.",
-        "Tab 7: only Edwin, 47,599 Cavalry, Save.",
-        "With one full march out, both still have enough troops."
-      ],
-      "evidence": [
-        "hero.md, 17 Dec: gathering skills of Seth, Edwin, Forrest and Olive",
-        "profile.md, 17 Dec: gathering speed +135%, stocks",
-        "troops.md, 17 Dec: the gathering presets send 44,746 to 54,840 troops; base 60,100"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred"
-      ],
-      "heroes": [
-        "Seth",
+        "Quinn",
         "Edwin",
-        "Forrest",
-        "Olive"
+        "Seth"
       ],
-      "note": "Verified: skills, stocks and troop counts. Inferred: the speed gain and the one-hero capacity (60,100 + 13,190; 60,165 with Edwin at Lv 1). A one-hero march is weaker if another player attacks it."
+      "note": "Verified: heroes, skills, troops. Inferred: capacities, and that 45,000 troops beat the beasts you hunt now. Unverified: the one-skill rule for joiners. If Terror 1 is out, use Terror 2 as Governor 2. If joining a Terror rally costs more stamina without Diana, swap Diana with Saul."
     },
     {
       "id": "quinn-5-star",
@@ -491,15 +447,15 @@
       "note": "Verified: the shards and stars. Inferred: 100 shards for the last step, and that one general shard counts as one. Unverified: the points."
     },
     {
-      "id": "bear-preset-tab8",
+      "id": "bear-preset-tab7",
       "priority": 5,
       "type": "Formations",
-      "what": "Save a Bear Hunt march in the empty tab 8",
+      "what": "Save a Bear Hunt march in the empty tab 7",
       "summary": "Guides want mostly Archers against the bear: 10 / 20 / 70 for Generation 2. Your marches are 50 / 20 / 30. Zoe, Jabel and Quinn can take 69,825 Archers; you have 93,459.",
       "why": "No preset fits Bear Hunt. The Bear event guide gives 10% Infantry, 20% Cavalry, 70% Archers for Generation 2 rallies you lead, with Zoe, Jabel and Merlin, or Quinn in Merlin's place. An older guide says 10 / 10 / 80, so both want Archers. Capacity is 60,100 + 13,190 + 13,230 + 13,230 = 99,750. When you join someone else's rally, the guide says only your first hero's top-right skill counts, so put Jabel first, and send no Infantry.",
       "changes": [
         {
-          "where": "Tab 8 (Bear Hunt, when you lead)",
+          "where": "Tab 7 (Bear Hunt, when you lead)",
           "rows": [
             {
               "label": "Heroes",
@@ -523,12 +479,12 @@
         }
       ],
       "steps": [
-        "Avatar → Squad → Formations → tab 8.",
+        "Avatar → Squad → Formations → tab 7.",
         "Add Zoe, Jabel and Quinn; set 9,975 Infantry, 19,950 Cavalry and 69,825 Archers (99,750).",
         "Save. To join another rally, put Jabel first and send 19,950 Cavalry and 79,800 Archers."
       ],
       "evidence": [
-        "troops.md, 17 Dec: tab 8 empty; 93,459 Archers; base 60,100",
+        "troops.md, 17 Dec: tab 7 empty; 93,459 Archers; base 60,100",
         "kingshotguide.org Bear event guide (1 Mar 2026): 10 / 20 / 70, Zoe, Jabel, Merlin or Quinn; joiners 0 / 20 / 80",
         "kingshotguides.com troop setup guide (Aug 2025): 10 / 10 / 80"
       ],
@@ -602,8 +558,8 @@
       "ready": false,
       "waitingFor": "Town Center 25 (3 days 9 min left on 17 Dec, 08:21 UTC), which opens Drill Camp slot 10.",
       "what": "Drill Camp slot 10: Fahd",
-      "summary": "Fahd leads the planned Beast 2 squad at Lv 1. In slot 10 he rises to Lv 73 for free. Edwin can stay at Lv 1: alone he already holds the 47,599 troops that Stone sends.",
-      "why": "A hero in a Drill slot takes the Level Minimum (73 now). Fahd (Epic Cavalry) leads Beast 2 in the squads plan, so his level makes that march stronger. Edwin only gathers: 60,100 + 65 = 60,165 troops, more than the 47,599 Cavalry he takes. This replaces the earlier advice to put Edwin in.",
+      "summary": "Fahd leads the planned Beast 2 squad at Lv 1. In slot 10 he rises to Lv 73 for free.",
+      "why": "A hero in a Drill slot takes the Level Minimum (73 now). Fahd (Epic Cavalry) leads Beast 2 in the squads plan, so his level makes that march stronger. Edwin, also Lv 1, is only the second hero of Beast 1 and has no battle skill.",
       "changes": [
         {
           "where": "Drill Camp slot 10",
@@ -629,7 +585,7 @@
         "Fahd",
         "Edwin"
       ],
-      "note": "Verified: the slot and levels. Inferred: Edwin's capacity alone."
+      "note": "Verified: the slot and levels. Inferred: that Fahd gains more from it than Edwin."
     },
     {
       "id": "drill-xp-chenko-olive-74",
