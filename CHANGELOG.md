@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Second KvK: preparation 28 Dec – 1 Jan, battle 2 Jan (an experienced player in the kingdom and the event calendar, 17 Dec,
+  Unverified). `profile.md`: server timeline read again (Day 89), passed November rows removed. `learned.md`: section 2c, that
+  player's advice and what scores on each preparation day. `play_tasks.md` and `CLAUDE.md`: the save list applies again.
 - `profile.md`: Town Center level and stamina dated from the 17 Dec Governor Profile.
 - `docs/index.html`: Data age has separate rows for marches, Arena attack, Arena defense, and Barricades with the Guard Station,
   so one old Arena reading no longer makes new squads look stale. A stale lineup is no longer also counted as a data conflict.
