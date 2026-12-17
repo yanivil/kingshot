@@ -62,48 +62,48 @@
   },
   "heroes": {
     "Jabel": {
-      "gearNote": "Gear power includes widget Banner of Faith +1.",
+      "gearNote": "The power of two pieces (Mythic +30, Epic +32) and of the widget Banner of Faith +1 was not read on 17 Dec.",
       "notes": [
-        "Lv 64 is her cap at Town Center 22: the game shows “Requirement: Town Center Lv. 23” (27 Oct). This matches the community cap rule for TC 22.",
-        "Mythic Judicator's Armet +23 (97,580 power, +32.27% Cavalry Lethality; the icon shows Mastery Lv. 4); Gauntlets +25 (Epic, 43,875 power, +14.25% Cavalry Health); Breastplate and Boots +30 (Rare) (5 Nov)."
+        "Lv 74 is her cap at Town Center 24: the game shows “Requirement: Town Center Lv. 25” (17 Dec). This confirms the community cap for TC 24.",
+        "All six skills are at Lv 5, the highest level (17 Dec).",
+        "Mythic Judicator's Armet +32 (Mastery Lv. 4) and Mythic breastplate +30 (Mastery Lv. 3); Epic gauntlets +30 and boots +32 (17 Dec)."
       ]
     },
     "Chenko": {
-      "gearNote": "Mythic Judicator's Armet +22; the other three pieces are Rare +20 (5 Nov)."
+      "gearNote": "Mythic Judicator's Armet +30 (Mastery Lv. 3); Epic breastplate and boots +30; Rare gauntlets +30 (17 Dec)."
     },
     "Seth": {
-      "gearNote": "Epic Praetorian's Helm, Gloves and Shroud +20; Rare Stonewall Greaves +24 (from Howard, 5 Nov)."
+      "gearNote": "All four pieces Epic Praetorian's +30 (17 Dec)."
     },
     "Saul": {
       "notes": [
-        "Skill effects recorded: construction speed +9%, construction cost −9% (Resourceful Lv 3, old preview; 27 Oct).",
-        "Skill effects recorded: squads DEF +6% / HP +9% (Taskforce Training Lv 3), squads Lethality +15% (Positional Battler Lv 3, old preview; 5 Nov).",
+        "All six skills are at Lv 4, the cap until 4-Star (17 Dec).",
         "Skill book names are inferred from the icons; the screens show only the counts."
       ]
     }
   },
   "drillCamp": {
-    "asOf": "2026-11-20",
+    "asOf": "2026-12-17",
     "instructors": [
       {
         "hero": "Jabel",
-        "level": 69
-      },
-      {
-        "hero": "Chenko",
-        "level": 68
-      },
-      {
-        "hero": "Olive",
-        "level": 68
+        "level": 74
       },
       {
         "hero": "Quinn",
-        "level": 68
+        "level": 74
+      },
+      {
+        "hero": "Olive",
+        "level": 73
+      },
+      {
+        "hero": "Chenko",
+        "level": 73
       },
       {
         "hero": "Diana",
-        "level": 68
+        "level": 74
       }
     ],
     "slotsTotal": 15,
@@ -114,7 +114,7 @@
       "Howard",
       "Gordon",
       "Yeonwoo",
-      "Fahd",
+      "Zoe",
       "Forrest",
       "Saul",
       "Seth"
@@ -128,7 +128,7 @@
       }
     ],
     "testHero": "Edwin",
-    "_instructorNote": "From the Drill Camp screen of 20 Nov: the five instructors show Lv 69, 68, 68, 68 and 68 left to right, so the Level Minimum is now 68 (67 on 18 Nov, when Olive and Quinn were Lv 67). The screen shows no names; by portrait they are Jabel 69, Chenko 68, Olive 68, Quinn 68 and Diana 68 (their own hero screens on 20 Nov agree). How Olive and Quinn went from Lv 67 to 68 is not shown on the screens read. The 9 open slots hold, by portrait and class icon, Amane, Helga, Howard, Gordon, Yeonwoo, Fahd, Forrest, Saul and Seth, as on 18 Nov, now all Lv 68, the Level Minimum (\"Heroes within a Drill Slot will auto-level to the Level Minimum of the 5 instructors\"); Howard's slot showed \"Deployed\" because he was in a rally march. Slot 10 needs Town Center 25 and slots 11-15 are locked. Edwin (Lv 67) is in neither list. On 18 Nov the slotted heroes were Lv 67; on 5 Nov the instructors were all Lv 64."
+    "_instructorNote": "From the Drill Camp screen of 17 Dec: the instructors show Lv 74, 74, 73, 73 and 74 left to right (Jabel, Quinn, Olive, Chenko, Diana by portrait), so the Level Minimum is 73. The 9 open slots hold Amane, Helga, Howard, Gordon, Yeonwoo, Zoe, Forrest, Saul and Seth, all Lv 73; Zoe took Fahd's place, and Fahd is back at his own Lv 1. Slot 10 shows Town Center Lv. 25 and slots 11-15 are locked. Edwin (Lv 1) is in neither list. On 20 Nov the Level Minimum was 68."
   },
   "recommendations": [
     {

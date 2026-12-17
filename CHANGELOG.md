@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `hero.md`, `data/manual.json`: 17 Dec hero screens: **Zoe** recruited (Lv. 73, 3-Star); Jabel, Diana and Quinn Lv. 74, the
+  cap of Town Center 24 (now seen on screen); Diana 5-Star; 33 skill levels gained; most gear at +30. Edwin and Fahd are Lv. 1.
+  Drill Camp: Level Minimum 73, Zoe in Fahd's slot.
 - `troops.md`, `lineups.md`, `profile.md`: 17 Dec march presets (`Ter` 33,616,466 and `Att` 34,098,617, 99,750 troops;
   Edwin and Fahd at Lv. 1 shrink `Sto` and `Bre`), Backpack overview, research totals (tier V; Picket Lines V running),
   Town Center 25 upgrading, Conquest stage 350 and the events of 14–20 Dec.
