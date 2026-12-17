@@ -283,8 +283,9 @@ def section_date(sec: Optional[Section], fallback: Optional[str]) -> Optional[st
 def oldest_part_date(parts: Iterable[Optional[Dict[str, Any]]]) -> Optional[str]:
     """Return the oldest ``asOf`` among dated parts.
 
-    Why: the "Lineups & marches" row of Data age should say how old the
-    stalest lineup is, so one fresh Arena screen does not hide an old march.
+    Why: the lineups section date should say how old the stalest lineup is, so
+    one fresh Arena screen does not hide an old march. The page's Data age
+    shows the marches, Arena and defense parts in rows of their own.
 
     Args:
         parts: Marches, Arena squads and barricades (``None`` entries and
@@ -1683,8 +1684,8 @@ def build_ks_data(root: Path, log: BuildLog) -> Tuple[Dict[str, Any], Optional[s
 
     known_dates = [d for d in dates.values() if d]
     # Every march, Arena squad, barricade and the Guard Station carries its own
-    # date; the section date is the stalest of them, so Data age shows the
-    # oldest lineup. A missing Guard Station (None) is skipped by oldest_part_date.
+    # date; the section date is the stalest of them (the page's fallback for
+    # undated parts). A missing Guard Station (None) is skipped by oldest_part_date.
     lineup_parts = (list(troops["marches"]) + list(lineups["arena"].values()) + list(lineups["barricades"])
                     + [lineups["guardStation"]])
     ks: Dict[str, Any] = {key: None for key in TOP_LEVEL_KEYS}
