@@ -10,23 +10,23 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 ## Current Troop Inventory
 
-Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-12-17 at about 10:30 UTC: 107,728 + 93,265 + 93,559 = 294,552, with **0 / 79,300 injured** and "176.6K/294.5K" in the header (four marches out). That morning it was 105,861 / 93,165 / 93,459 plus 225 Hardy troops (292,710); the rise is training, and the Hardy troops are no longer listed, presumably promoted (inferred). Net Change is against the 21 Nov counts (30,962 / 48,786 / 39,348, with 75,800 injured after the King's Castle rallies); the rise is healed and newly trained troops (inferred). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965). _(2026-12-17)_
+Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-12-17 at about 20:58 UTC: 108,218 + 93,854 + 94,119 = 296,191, with **128 / 79,300 injured** and no march out. At 10:30 UTC it was 107,728 / 93,265 / 93,559 (294,552), and that morning 105,861 / 93,165 / 93,459 plus 225 Hardy troops (292,710); the rise is training, and the Hardy troops are no longer listed, presumably promoted (inferred). Net Change is against the 21 Nov counts (30,962 / 48,786 / 39,348, with 75,800 injured after the King's Castle rallies); the rise is healed and newly trained troops (inferred). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965). _(2026-12-17)_
 
 | Branch | Tier | Unit Name | Headcount | Distribution % | Status | Net Change | Updated |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **Infantry** | VIII | Elite Infantry | 107,728 | 36.6% | Troops Preview, 17 Dec (30,962 on 21 Nov) | +76,766 | 2026-12-17 |
-| **Cavalry** | VIII | Elite Cavalry | 93,265 | 31.7% | Troops Preview, 17 Dec (48,786 on 21 Nov) | +44,479 | 2026-12-17 |
-| **Marksmen** | VIII | Elite Archer | 93,559 | 31.8% | Troops Preview, 17 Dec (39,348 on 21 Nov) | +54,211 | 2026-12-17 |
-| **Total Military Force** | **VIII** | — | **294,552** | **100%** | **0 Injured** (Troops Preview: Injured 0 / 79,300) | +175,456 | 2026-12-17 |
+| **Infantry** | VIII | Elite Infantry | 108,218 | 36.5% | Troops Preview, 17 Dec (30,962 on 21 Nov) | +77,256 | 2026-12-17 |
+| **Cavalry** | VIII | Elite Cavalry | 93,854 | 31.7% | Troops Preview, 17 Dec (48,786 on 21 Nov) | +45,068 | 2026-12-17 |
+| **Marksmen** | VIII | Elite Archer | 94,119 | 31.8% | Troops Preview, 17 Dec (39,348 on 21 Nov) | +54,771 | 2026-12-17 |
+| **Total Military Force** | **VIII** | — | **296,191** | **100%** | **128 Injured** (Troops Preview: Injured 128 / 79,300) | +177,095 | 2026-12-17 |
 
 ## Army Statistics & Facility Caps
 
 | Attribute | Value | Status / Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Total Standing Troops** | 294,552 | Troops Preview, "All" tab, 17 Dec, about 10:30 UTC (292,710 that morning, 119.0K on 21 Nov, 197.9K on 20 Nov, 194.4K on 18 Nov, 134.9K on 5 Nov) | 2026-12-17 |
+| **Total Standing Troops** | 296,191 | Troops Preview, "All" tab, 17 Dec, about 20:58 UTC (294,552 at 10:30 UTC, 292,710 that morning, 119.0K on 21 Nov, 197.9K on 20 Nov, 194.4K on 18 Nov, 134.9K on 5 Nov) | 2026-12-17 |
 | **Single March Capacity** | 99,750 | Largest preset on the Deploy screen, 17 Dec (`Go1`). Every preset is 60,100 plus its heroes' Troop Capacity exactly (`Te1`, `Te2`, `Go2` 99,670; `Be1` 86,585 and `Be2` 86,545, because Edwin and Fahd are Lv. 1 and bring 65 each). The base was 56,600 on 20 Nov. 95,590 on 20 Nov, 94,540 on 18 Nov, 88,880 on 5 Nov | 2026-12-17 |
 | **Available March Queues** | 4 / 4 | "March Queue 4/4" on the Troops Preview screen (17 Dec, as on every reading since 24 Oct; 2/4 on 22 Oct with most troops out, so the first number is free queues, inferred) | 2026-12-17 |
-| **Infirmary Hospital Capacity** | 79,300 | 0 / 79,300 injured (Troops Preview, 17 Dec; 75,800 / 75,800, full, on 21 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-12-17 |
+| **Infirmary Hospital Capacity** | 79,300 | 128 / 79,300 injured (Troops Preview, 17 Dec, 20:58 UTC; 0 at 10:30 UTC; 75,800 / 75,800, full, on 21 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-12-17 |
 | **Overall Account Power** | Not recorded (kept in profile.md only, so this copy cannot fall behind) | See profile.md | 2026-10-22 |
 | **Town Center Level** | Level 24 | Governor Profile, 17 Dec ("Lv. 24", as on 30 Nov; Level 23 on 18 Nov, Level 22 on 5 Nov) | 2026-12-17 |
 
@@ -40,9 +40,9 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,835 | 108,218 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,854 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 2: Terror 2 (`Te2`) — Rally Preset
 * **Formation Power:** 28,919,794 (Deploy screen, 17 Dec) _(2026-12-17)_
@@ -52,9 +52,9 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,835 | 108,218 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,854 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 3: Beast 1 (`Be1`) — PvE Preset
 * **Formation Power:** 25,880,043 (Deploy screen, 17 Dec) _(2026-12-17)_
@@ -64,9 +64,9 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 25,975 | 107,728 | 30% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 34,634 | 93,265 | 40% | 2026-12-17 |
-| **Elite Archer** | VIII | 25,976 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 25,975 | 108,218 | 30% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 34,634 | 93,854 | 40% | 2026-12-17 |
+| **Elite Archer** | VIII | 25,976 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 4: Beast 2 (`Be2`) — PvE Preset
 * **Formation Power:** 25,089,073 (Deploy screen, 17 Dec) _(2026-12-17)_
@@ -76,21 +76,21 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 25,963 | 107,728 | 30% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 34,618 | 93,265 | 40% | 2026-12-17 |
-| **Elite Archer** | VIII | 25,964 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 25,963 | 108,218 | 30% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 34,618 | 93,854 | 40% | 2026-12-17 |
+| **Elite Archer** | VIII | 25,964 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 5: Governor 1 (`Go1`) — PvP Preset
-* **Formation Power:** 34,721,548 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Formation Power:** 35,053,908 (Deploy screen, 17 Dec, 20:57 UTC; 34,721,548 when it was saved, which the screen does not explain) _(2026-12-17)_
 * **Total Troops:** 99,750 / 99,750 (Full March) _(2026-12-17)_
 * **Assigned Heroes:** Jabel (Lv. 74, Cavalry Lead), Zoe (Lv. 73, Infantry), Quinn (Lv. 74, Archer) _(2026-12-17)_
 * **Tactical Objective:** Attacking a governor with the strongest squad. Tab 5, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,875 | 107,728 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,950 | 93,265 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,925 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,875 | 108,218 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,950 | 93,854 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,925 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 6: Governor 2 (`Go2`) — PvP Preset
 * **Formation Power:** 32,364,716 (Deploy screen, 17 Dec) _(2026-12-17)_
@@ -101,24 +101,24 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,835 | 108,218 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,854 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 94,119 | 30% | 2026-12-17 |
 
 ### Formation 7: Bear Hunt (`Bea`) — Event Preset
-* **Formation Power:** 34,747,172 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Formation Power:** 34,282,669 (Deploy screen, 17 Dec, 20:57 UTC; 35,079,505 with the old troops just before) _(2026-12-17)_
 * **Total Troops:** 99,750 / 99,750 (Full March) _(2026-12-17)_
 * **Assigned Heroes:** Jabel (Lv. 74, Cavalry Lead), Zoe (Lv. 73, Infantry), Quinn (Lv. 74, Archer) _(2026-12-17)_
-* **Tactical Objective:** Bear Hunt, mostly Archers (10 / 20 / 70 by a guide, Unverified). Tab 7, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+* **Tactical Objective:** Bear Hunt, almost only Archers, as an experienced player does (Unverified); for your own rally. In someone else's rally put Chenko first (`Te1`). Tab 7, saved by quantity on 17 Dec at the account owner's request (10 / 20 / 70 until then). _(2026-12-17)_
 * **Alternative to:** `Go1`: the same three heroes, so only one of the two can go out at a time _(2026-12-17)_
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 9,975 | 107,728 | 10% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,950 | 93,265 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 69,825 | 93,559 | 70% | 2026-12-17 |
+| **Elite Infantry** | VIII | 1,000 | 108,218 | 1% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 5,000 | 93,854 | 5% | 2026-12-17 |
+| **Elite Archer** | VIII | 93,750 | 94,119 | 94% | 2026-12-17 |
 
-The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1`, `Go2` and `Bea`, then tab 8, unlocked but empty, and a locked tab (17 Dec). The first six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
+The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1`, `Go2` and `Bea`, then locked tabs (17 Dec, 20:57 UTC). Tab 8 was unlocked and empty that morning; the VIP badge is grey now, so VIP time may have run out (inferred). The first six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
 
 ## Beast & Terror Hunting
 

@@ -12,21 +12,23 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 Your Arena configurations feature a dedicated setup for **Offensive Attacks** and **Defensive Stalls**:
 
-* **Arena Standing:** Rank 687 with 1,111 Arena Points; the season ends in 3d 15:54:48 (Arena of Glory screen, 17 Dec; your own row shows 4.5M). Rank 1,012 with 1,136 points on 20 Nov _(2026-12-17)_
+* **Arena Standing:** Rank 1,184 with 1,089 Arena Points; the season ends in 3d 03:01 (Arena of Glory screen, 17 Dec, 20:59 UTC; your own row shows 4.5M). Five defenses lost that day cost 22 points. Rank 687 with 1,111 points that morning. Rank 1,012 with 1,136 points on 20 Nov _(2026-12-17)_
 
 ### 1. Arena Offensive Squad (Attack Lineup)
-* **Offensive Squad Power:** **3,682,672** (Squad Settings screen, 21 Nov, sent by the owner: exactly the sum of the five heroes' 20 Nov powers, as worked out on 20 Nov. 3.6M in the replay of 20 Nov, 2,502,855 on 23 Oct) _(2026-11-21)_
-* **How it was read:** on 21 Nov the owner opened Challenge → Squad Settings and sent the screen; no battle was started from it. On 20 Nov, with "Daily challenges: 0", the Challenge List's swords buttons were grey, so the squad was read from the replay of that morning's attack in Arena → History ("Challenge History") _(2026-11-21)_
+* **Offensive Squad Power:** **4,512,072** (17 Dec: the sum of the five heroes' powers, 1,181,157 + 899,506 + 840,875 + 814,034 + 776,500, inferred; the replay shows 4.5M. 3,682,672 on 21 Nov, 2,502,855 on 23 Oct) _(2026-12-17)_
+* **How it was read:** on 17 Dec at 21:00 UTC from the replay of that morning's attack (07:14 UTC) in Arena → History; "Daily challenges: 0". The heroes were told apart by their figures and the named list on the Defensive Squad Lineup screen. On 21 Nov the owner sent the Squad Settings screen _(2026-12-17)_
 * **Formation Archetype:** Dual-Frontline Tank & Aggressive Flanker with Triple-Backline DPS _(2026-10-21)_
-* **Positions:** on the 21 Nov Squad Settings screen, Jabel and Howard stand in front and Chenko, Diana and Quinn behind, as in the 20 Nov replay; the five are ticked in the hero list below the field. On 23 Oct Howard and Chenko were in front and Jabel behind, so Jabel and Chenko have swapped rows since. On 21 Oct Chenko had replaced Fahd _(2026-11-21)_
+* **Positions:** in the 17 Dec replay Chenko and Howard stand in front and Jabel, Diana and Quinn behind. On 21 Nov Jabel was in front and Chenko behind, so the two have swapped rows again, back to the places of 23 Oct _(2026-12-17)_
 
 | Grid Position | Hero | Class | Rarity | Level | Stars | Combat Role & Tactical Function | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Frontline (Left)** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 69 | 4-Star (T0) | **Core Carry:** Cavalry burst damage at the front of the attack | 2026-11-21 |
-| **Frontline (Right)** | **Howard** | Infantry | Epic (Purple) | Lv. 68 | 4-Star (T1) | **Main Tank:** Absorbs primary frontline enemy bursts, AoE knockback (*Shielded Strike*) | 2026-11-21 |
-| **Backline (Left / Flank)** | **Chenko** | Cavalry | Epic (Purple) | Lv. 68 | 4-Star (T1) | **Offensive Bruiser:** Cavalry flanker, +20% squad lethality | 2026-11-21 |
-| **Backline (Center)** | **Diana** | Archer | Epic (Purple) | Lv. 68 | 4-Star (T4) | **AoE Ranged DPS:** Incendiary splash damage and critical strike pressure | 2026-11-21 |
-| **Backline (Right)** | **Quinn** | Archer | Epic (Purple) | Lv. 68 | 4-Star (T2) | **Heavy Sniper:** Headshot single-target burst (Attack * 480%) | 2026-11-21 |
+| **Frontline (Left)** | **Chenko** | Cavalry | Epic (Purple) | Lv. 73 | 4-Star (T3) | **Offensive Bruiser:** Cavalry at the front, +20% squad lethality | 2026-12-17 |
+| **Frontline (Right)** | **Howard** | Infantry | Epic (Purple) | Lv. 73 | 4-Star (T3) | **Main Tank:** Absorbs primary frontline enemy bursts, AoE knockback (*Shielded Strike*) | 2026-12-17 |
+| **Backline (Left / Flank)** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 74 | 4-Star (T4) | **Core Carry:** Cavalry burst damage | 2026-12-17 |
+| **Backline (Center)** | **Diana** | Archer | Epic (Purple) | Lv. 74 | 5-Star | **AoE Ranged DPS:** Incendiary splash damage and critical strike pressure | 2026-12-17 |
+| **Backline (Right)** | **Quinn** | Archer | Epic (Purple) | Lv. 74 | 4-Star (T5) | **Heavy Sniper:** Headshot single-target burst (Attack * 480%) | 2026-12-17 |
+
+Levels and stars are from the 17 Dec hero screens. _(2026-12-17)_
 
 ### 2. Arena Defensive Squad (Defense Lineup)
 * **Defensive Squad Power:** **4,569,945** (Defensive Squad Lineup screen, 17 Dec: exactly the sum of the five heroes' powers, 1,181,157 + 899,506 + 871,907 + 840,875 + 776,500. 3,586,116 on 20 Nov) _(2026-12-17)_
@@ -41,7 +43,7 @@ Your Arena configurations feature a dedicated setup for **Offensive Attacks** an
 | **Backline (Center)** | **Diana** | Archer | Epic (Purple) | Lv. 74 | 5-Star | **Ranged DPS:** Ranged area-of-effect damage | 2026-12-17 |
 | **Backline (Right)** | **Quinn** | Archer | Epic (Purple) | Lv. 74 | 4-Star (T5) | **Heavy Sniper:** Single-target burst damage | 2026-12-17 |
 
-The 17 Dec screen shows the same five heroes in the same places as on 20 Nov (Howard and Gordon in front, Jabel, Diana and Quinn behind); the five are ticked in the hero list below the field. The attack lineup above was not opened on 17 Dec: it is the Squad Settings screen of 21 Nov, so its power and levels are from then. _(2026-12-17)_
+The 17 Dec screen shows the same five heroes in the same places as on 20 Nov (Howard and Gordon in front, Jabel, Diana and Quinn behind); the five are ticked in the hero list below the field. Read again at 21:00 UTC: unchanged. _(2026-12-17)_
 
 ## Wall Guard (Barricades, Rebel Invasions)
 
@@ -107,6 +109,6 @@ the 20 Nov hero screens (884,890, 671,099 and 682,725). _(2026-11-20)_
 | **Terror 2** | `Te2` | Yeonwoo (Lv. 73) | Gordon (Lv. 73) | Helga (Lv. 73) | 50% Inf / 20% Cav / 30% Arc | 28,919,794 | 2026-12-17 |
 | **Beast 1** | `Be1` | Diana (Lv. 74) | Edwin (Lv. 1) | Forrest (Lv. 73) | 30% Inf / 40% Cav / 30% Arc | 25,880,043 | 2026-12-17 |
 | **Beast 2** | `Be2` | Fahd (Lv. 1) | Amane (Lv. 73) | Seth (Lv. 73) | 30% Inf / 40% Cav / 30% Arc | 25,089,073 | 2026-12-17 |
-| **Governor 1** | `Go1` | Jabel (Lv. 74) | Zoe (Lv. 73) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 34,721,548 | 2026-12-17 |
+| **Governor 1** | `Go1` | Jabel (Lv. 74) | Zoe (Lv. 73) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 35,053,908 | 2026-12-17 |
 | **Governor 2** | `Go2` | Chenko (Lv. 73) | Howard (Lv. 73) | Saul (Lv. 73) | 50% Inf / 20% Cav / 30% Arc | 32,364,716 | 2026-12-17 |
-| **Bear Hunt** | `Bea` | Jabel (Lv. 74) | Zoe (Lv. 73) | Quinn (Lv. 74) | 10% Inf / 20% Cav / 70% Arc | 34,747,172 | 2026-12-17 |
+| **Bear Hunt** | `Bea` | Jabel (Lv. 74) | Zoe (Lv. 73) | Quinn (Lv. 74) | 1% Inf / 5% Cav / 94% Arc | 34,282,669 | 2026-12-17 |

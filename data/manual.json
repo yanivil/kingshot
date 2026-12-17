@@ -146,6 +146,7 @@
       ],
       "evidence": [
         "profile.md, 17 Dec 10:25 UTC: construction speedups 2 days 2 h 8 min, general 1 h 40 min, training 5 h 10 min; Town Center 25 had 2 days 22 h 5 min left",
+        "Side panel, 17 Dec 21:01 UTC: Town Center 25 has 2 days 11 h 30 min left, on schedule",
         "profile.md Events, 17 Dec: stage 4 targets 9,500, 68,000, 100,000 and 190,000",
         "kingshotmastery.com (May 2026) and kingshotguide.org (Sep 2025) Strongest Governor guides: stage 5, 30 points a minute"
       ],
@@ -187,11 +188,11 @@
       "note": "Verified: troops, queue and stock. Inferred: that the Range follows the Barracks table. Unverified: the levels, costs and times. The Range's and Embassy's levels have not been read."
     },
     {
-      "id": "own-terror-rally-go1",
+      "id": "own-rally-go1-bea",
       "priority": 4,
       "type": "Formations",
-      "what": "Starting a Terror rally yourself: send Go1",
-      "summary": "Go1 (34.7M) is your strongest squad. In your own rally all three heroes count. Keep Te1 for joining, where only Chenko, in the first slot, counts.",
+      "what": "Your own rally: Go1 or Bea; joining others: Te1",
+      "summary": "In a rally you start, all three heroes count: send Go1 (35.1M) at a Terror and Bea at the Bear. When you join, only the first hero counts: Te1 has Chenko first.",
       "why": "Te1 shows less power than the old Ter squad (32,364,716 against 33,616,466 on the morning of 17 Dec) because Jabel and Diana went to other squads. For joining it is still the better one: Ter had Diana first, whose first skill only saves stamina, while Chenko gives all squads +20% Lethality. A rally you start is different: by a guide the leader's three heroes and all their skills count, so Jabel, Zoe and Quinn do more than Chenko, Howard and Saul.",
       "changes": [
         {
@@ -228,10 +229,12 @@
       ],
       "steps": [
         "Starting a Terror rally: choose Go1 (tab 5).",
-        "Joining one: choose Te1, then Te2 for a second."
+        "Starting a Bear rally: choose Bea (tab 7), 1,000 / 5,000 / 93,750.",
+        "Joining any rally: choose Te1 (Chenko first), then Te2 (Yeonwoo first) for a second. Never Jabel first: Rally Flag only cuts damage taken.",
+        "Bea takes almost all your Archers (93,750 of 94,119). To join other Bear rallies too, send it with fewer."
       ],
       "evidence": [
-        "troops.md, 17 Dec: Go1 34,721,548, Te1 32,364,716",
+        "troops.md, 17 Dec: Go1 35,053,908, Bea 34,282,669, Te1 32,364,716",
         "Deploy screen, 17 Dec, before the change: Ter (Diana, Howard, Jabel) 33,616,466, Att (Jabel, Howard, Quinn) 34,098,617",
         "hero.md, 17 Dec: march skills",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner): only the first hero counts when joining",
@@ -252,77 +255,10 @@
       "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes."
     },
     {
-      "id": "bear-hunt-archers",
-      "priority": 5,
-      "type": "Formations",
-      "what": "Bear Hunt: 1,000 / 5,000 and the rest Archers",
-      "summary": "An experienced player sends almost only Archers, and most guides give 80–94%. Use Bea for your own rally; in someone else's, put Chenko in the first slot, not Jabel.",
-      "why": "Bea has 10 / 20 / 70. The player uses 1,000 Infantry and 5,000 Cavalry and fills the rest with Archers; guides list 10 / 10 / 80, 5 / 5 / 90 and 1 / 10 / 89 (one calculator gives 3 / 27 / 70). Your 93,559 Archers nearly fill the 99,750 march. In your own rally all three heroes count, so Jabel, Zoe and Quinn stay. When you join a rally only the first hero's first skill counts: Jabel's is Rally Flag, which only cuts damage taken. Chenko (Lethality +20%), Yeonwoo (Lethality +20%) and Amane (Attack +20%) are on the player's list.",
-      "changes": [
-        {
-          "where": "Tab 7 (Bea)",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Jabel",
-                "Zoe",
-                "Quinn"
-              ],
-              "after": [
-                "Jabel",
-                "Zoe",
-                "Quinn"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "9,975 Infantry",
-                "19,950 Cavalry",
-                "69,825 Archers"
-              ],
-              "after": [
-                "1,000 Infantry",
-                "5,000 Cavalry",
-                "93,559 Archers"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Avatar → Squad → Formations → tab 7: 1,000 Infantry, 5,000 Cavalry, then all Archers. Save by quantity as Bea.",
-        "Joining another Bear rally: Chenko first; then Yeonwoo, then Amane, for a second and third one.",
-        "Bea takes all your Archers. To join others as well, send Bea with fewer, so each march has some."
-      ],
-      "evidence": [
-        "troops.md, 17 Dec: Bea 9,975 / 19,950 / 69,825; 93,559 Archers",
-        "hero.md, 17 Dec: first march skills of Jabel, Chenko, Yeonwoo and Amane",
-        "An experienced player in the kingdom, 17 Dec (asked by the account owner)",
-        "Bear Hunt guides of kingshotguide.org and kingshotmastery.com"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred",
-        "Unverified"
-      ],
-      "heroes": [
-        "Jabel",
-        "Zoe",
-        "Quinn",
-        "Chenko",
-        "Yeonwoo",
-        "Amane"
-      ],
-      "note": "Verified: the squad, troops and skills. Unverified: the ratio and the first-hero rule. Not tested in a Bear Hunt."
-    },
-    {
       "id": "defense-preset-tab8",
       "priority": 6,
       "type": "Formations",
-      "what": "Save a defense march in the empty tab 8",
+      "what": "Save a defense march in tab 8, once it is open",
       "summary": "For reinforcing an ally's city or holding a building: Howard, Gordon and Quinn cut the damage you take and add Health. Guides give 60 / 20 / 20 for defense; all your squads are for attack.",
       "why": "Your six squads attack or hunt. Howard (16% less damage taken, 16% less enemy Attack), Quinn (16% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 60,100 + 13,190 + 13,190 + 13,230 = 99,710. An experienced player names Howard, with Saul, Gordon and Hilde, for the first slot when you reinforce a building, where only that hero counts.",
       "changes": [
@@ -356,7 +292,7 @@
         "Save by ratio as Def."
       ],
       "evidence": [
-        "troops.md, 17 Dec: tab 8 empty; 107,728 Infantry",
+        "troops.md, 17 Dec: tab 8 locked in the evening; 108,218 Infantry",
         "hero.md, 17 Dec: march skills of Howard, Gordon and Quinn",
         "kingshotguides.com troop setup guide (Aug 2025): 60 / 20 / 20 for defense",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
@@ -372,7 +308,9 @@
         "Gordon",
         "Quinn"
       ],
-      "note": "Verified: skills and the empty tab. Inferred: the capacity. Unverified: the ratio. Its heroes are also in Te1, Te2, Go1 and Go2, so it goes out instead of them."
+      "note": "Verified: the skills and the lock. Inferred: why it is locked. Inferred: the capacity. Unverified: the ratio. Its heroes are also in Te1, Te2, Go1 and Go2, so it goes out instead of them.",
+      "ready": false,
+      "waitingFor": "Tab 8 shows a lock again (17 Dec, 20:57 UTC). It was open that morning; the VIP badge is grey, so VIP time may have run out."
     },
     {
       "id": "kvk-prep-plan",
@@ -446,7 +384,7 @@
       "type": "Heroes",
       "what": "29 Dec: Quinn to 5-Star with 28 general shards",
       "summary": "Quinn needs 28 general shards beside the 72 owned; you have 31. By a guide the 72 score 87,840 KvK points on 29 Dec; the general ones do not count.",
-      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, and is your Archer in Governor 1, Bear Hunt and both Arena squads (the attack squad as of 21 Nov). The experienced player puts Archers first. 72 of Quinn's shards and 28 general Epic shards make 100. Howard (85 / 100) gives one tier, not a full star. This card said 20 Dec and 122,000 points before; the newer guide counts only the hero's own shards, 72 × 1,220 = 87,840.",
+      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, and is your Archer in Governor 1, Bear Hunt and both Arena squads. The experienced player puts Archers first. 72 of Quinn's shards and 28 general Epic shards make 100. Howard (85 / 100) gives one tier, not a full star. This card said 20 Dec and 122,000 points before; the newer guide counts only the hero's own shards, 72 × 1,220 = 87,840.",
       "steps": [
         "29 Dec, from 02:00 Israel time: check in the event that Epic shards score.",
         "Heroes → Quinn → the arrow beside the stars: check that 28 general shards fill the bar to 100 / 100.",
@@ -649,16 +587,16 @@
       "priority": 15,
       "type": "Events",
       "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 11,829 (4,629 and 7,200 in items, 17 Dec).",
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 49 (17 Dec, evening) and 7,200 in items (that morning).",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "A guide calls Petra the hero to save for. You have 11,829 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 10,671 more are needed.",
-      "why": "You have 4,629 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
+      "summary": "Two sources name Petra as the hero to save for. 15 Roulette spins, the least a guide advises, cost 22,500 gems. You have 7,249 with the items in your Backpack: 15,251 more are needed.",
+      "why": "You have 49 gems (4,629 at 10:25 UTC on 17 Dec) and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
       "steps": [
         "Do not spin the Roulette now; leave the gem items in the Backpack.",
         "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
       ],
       "evidence": [
-        "profile.md, 17 Dec: 4,629 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "profile.md, 17 Dec: 49 gems in the evening, 7,200 in items that morning; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
         "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
         "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)",
