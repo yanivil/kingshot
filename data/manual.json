@@ -187,61 +187,6 @@
       "note": "Verified: the shards and stars. Inferred: 100 shards for the last step, and that one general shard counts as one. Unverified: the points."
     },
     {
-      "id": "bear-preset-tab7",
-      "priority": 5,
-      "type": "Formations",
-      "what": "Save a Bear Hunt march in the empty tab 7",
-      "summary": "Guides want mostly Archers against the bear: 10 / 20 / 70 for Generation 2. Your squads are 50 / 20 / 30 or 30 / 40 / 30. Zoe, Jabel and Quinn can take 69,825 Archers; you have 93,559.",
-      "why": "No preset fits Bear Hunt. The Bear event guide gives 10% Infantry, 20% Cavalry, 70% Archers for Generation 2 rallies you lead, with Zoe, Jabel and Merlin, or Quinn in Merlin's place. An older guide says 10 / 10 / 80, so both want Archers. Capacity is 60,100 + 13,190 + 13,230 + 13,230 = 99,750. When you join someone else's rally, the guide says only your first hero's top-right skill counts, so put Jabel first, and send no Infantry.",
-      "changes": [
-        {
-          "where": "Tab 7 (Bear Hunt, when you lead)",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [],
-              "after": [
-                "Zoe",
-                "Jabel",
-                "Quinn"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [],
-              "after": [
-                "9,975 Infantry",
-                "19,950 Cavalry",
-                "69,825 Archers"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Avatar → Squad → Formations → tab 7.",
-        "Add Zoe, Jabel and Quinn; set 9,975 Infantry, 19,950 Cavalry and 69,825 Archers (99,750).",
-        "Save it as Bea. To join another rally, put Jabel first and send 19,950 Cavalry and 79,800 Archers."
-      ],
-      "evidence": [
-        "troops.md, 17 Dec: tab 7 empty; 93,559 Archers; base 60,100",
-        "kingshotguide.org Bear event guide (1 Mar 2026): 10 / 20 / 70, Zoe, Jabel, Merlin or Quinn; joiners 0 / 20 / 80",
-        "kingshotguides.com troop setup guide (Aug 2025): 10 / 10 / 80"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred",
-        "Unverified"
-      ],
-      "heroes": [
-        "Zoe",
-        "Jabel",
-        "Quinn"
-      ],
-      "note": "Verified: troops and the empty tab. Inferred: the capacity. Unverified: the ratios and the joining rule. Your alliance's Bear Hunt times are not recorded. It uses the Governor 1 (Go1) heroes, so only one of the two can go out."
-    },
-    {
       "id": "defense-preset-tab8",
       "priority": 5,
       "type": "Formations",

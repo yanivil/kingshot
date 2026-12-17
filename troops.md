@@ -105,7 +105,20 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 | **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
 | **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
 
-The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1` and `Go2`, then tabs 7 and 8, unlocked but empty, and a locked tab (17 Dec). These six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
+### Formation 7: Bear Hunt (`Bea`) — Event Preset
+* **Formation Power:** 34,747,172 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 99,750 / 99,750 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Jabel (Lv. 74, Cavalry Lead), Zoe (Lv. 73, Infantry), Quinn (Lv. 74, Archer) _(2026-12-17)_
+* **Tactical Objective:** Bear Hunt, mostly Archers (10 / 20 / 70 by a guide, Unverified). Tab 7, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+* **Alternative to:** `Go1`: the same three heroes, so only one of the two can go out at a time _(2026-12-17)_
+
+| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Elite Infantry** | VIII | 9,975 | 107,728 | 10% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,950 | 93,265 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 69,825 | 93,559 | 70% | 2026-12-17 |
+
+The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1`, `Go2` and `Bea`, then tab 8, unlocked but empty, and a locked tab (17 Dec). The first six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
 
 ## Beast & Terror Hunting
 

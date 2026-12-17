@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `troops.md`, `lineups.md`, `hero.md`: Bear Hunt squad `Bea` saved in tab 7 (17 Dec); its card removed.
 - `troops.md`, `lineups.md`, `hero.md`: the six squads `Te1`, `Te2`, `Be1`, `Be2`, `Go1` and `Go2`, saved in the game on 17 Dec at the
   owner's request, replace the old presets; 294,552 troops. `play_tasks.md`: rallies use `Te1`.
 - `profile.md`: speedups, resources, gems, power and queues read again on 17 Dec at 10:25 UTC. Cards: speedups card
