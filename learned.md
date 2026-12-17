@@ -164,6 +164,22 @@ Ascension calculator.
     the check runs twice a day and merges its own pull request, and task 15 tries codes without asking.
 - **Quit game:** Back on the city screen opens "Quit game?". Press **Cancel**.
 
+## 2b. What guides advise (read 17 Dec 2026, Unverified)
+
+- **March ratios** (Infantry / Cavalry / Archers): 50 / 20 / 30 for attacks on players and Terror rallies, 60 / 20 / 20 for
+  defense ([troop setup](https://kingshotguides.com/guide/kingshot-troop-setup-guide-best-formations-for-every-event/), Aug 2025);
+  Bear Hunt 10 / 20 / 70 in Generation 2, 0 / 20 / 80 when joining
+  ([Bear guide](https://kingshotguide.org/guide/kingshot-bear-event-guide-2026), Mar 2026).
+- **Joining a rally:** only the first hero's top-right skill counts, so a damage hero goes first; Jabel is top tier, Helga and
+  Diana are not for it (same Bear guide).
+- **Zoe:** Charisma, then Infinite Arsenal for marches; Agony Rush first for the Arena; front row; 4 stars is the goal
+  ([Zoe guide](https://heaven-guardian.com/kingshot-zoe-guide-skills-gear-strategies/), Dec 2026).
+- **Governor Gear:** Infantry, Archers, Cavalry, kept even; three pieces of a tier give a Defense bonus, six an Attack bonus
+  ([gear guide](https://heaven-guardian.com/kingshot-governor-gear-guide-crafting-upgrading/), Dec 2026). Charms unlock at Town Center 25.
+- **Gems:** Roulette (1,500 a spin) and VIP time only; save for Petra in Generation 3
+  ([low-spender guide](https://kingshotguides.com/guide/complete-f2p-and-low-spender-guide-for-kingshot/), Oct 2025).
+- **Pets:** guides disagree on the order; one raises the Cheetah until the Lion unlocks. The account's pets were not read.
+
 ## 3. Playing on the phone
 
 Taps are in the 1000-px-high preview frame used by `scripts/phone.sh` (multiply by 3.12 for the 1440 × 3120 screen).
