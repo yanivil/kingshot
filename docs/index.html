@@ -742,6 +742,10 @@ class Dashboard extends StateHost {
       var ds = (parts || []).map(function (p) { return p && p.asOf; }).filter(Boolean).sort();
       return ds.length ? ds[ds.length - 1] : fallback;
     };
+    // Data age uses the oldest part of a group, so one fresh card does not hide an old one.
+    var oldestPart = function (parts) {
+      return (parts || []).map(function (p) { return p && p.asOf; }).filter(Boolean).sort()[0] || null;
+    };
     // A card older than its panel's date says so; cards as new as the panel stay quiet.
     var olderNote = function (part, panelIso) {
       return part && part.asOf && panelIso && part.asOf < panelIso ? ' · ' + self.asOf(part.asOf) : '';
@@ -1309,7 +1313,12 @@ class Dashboard extends StateHost {
       { label: 'Army', asOf: army.asOf },
       { label: 'Heroes', asOf: heroOldest },
       { label: 'Drill Camp', asOf: DC ? DC.asOf : null },
-      { label: 'Lineups & marches', asOf: L.asOf },
+      // One row per screen, because each is read separately: as a single row, an old
+      // Arena attack reading made marches saved the same day look 26 days old (17 Dec 2026).
+      { label: 'Marches', asOf: oldestPart(L.marches) },
+      { label: 'Arena attack', asOf: oldestPart([arena.attack]) },
+      { label: 'Arena defense', asOf: oldestPart([arena.defense]) },
+      { label: 'Barricades & Guard Station', asOf: oldestPart((L.barricades || []).concat([L.guardStation])) },
       { label: 'Gift codes', asOf: codesD ? codesD.asOf : null }
     ];
     // A section is flagged only when undated or older than staleAfterDays,
@@ -1333,6 +1342,9 @@ class Dashboard extends StateHost {
     var conflicts = (dh.conflicts || []).map(function (c) { return { title: c.title || NR, area: c.area || '', detail: c.detail || '' }; });
     teams.forEach(function (t) {
       var a = arena[t.key]; var c = powerCheck(a.power, (a.front || []).concat(a.back || []), false);
+      // A stale lineup is expected to differ from newer hero powers. Data age and "Stale or
+      // undated" already list it, so it is not counted a second time as a conflict.
+      if (staleOf(a) === 'stale') return;
       if (c.flagged) conflicts.push({ title: t.name + ': stated power ≠ sum of hero powers', area: 'Defense & Arena', detail: 'Heroes add up to ' + c.sumText + ' vs. ' + c.statedText + ' stated. The lineup power looks older than the hero data.' });
     });
     (L.barricades || []).forEach(function (b) {

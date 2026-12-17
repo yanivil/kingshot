@@ -390,7 +390,7 @@ class MergeAndOutputTests(unittest.TestCase):
         self.assertEqual(lineups["barricades"][0]["asOf"], "2026-10-21")
 
     def test_lineups_date_is_the_oldest_part(self) -> None:
-        """The Lineups & marches date is the stalest dated part; no dated part gives null."""
+        """The lineups section date is the stalest dated part; no dated part gives null."""
         parts = [{"asOf": "2026-10-23"}, None, {"asOf": None}, {"asOf": "2026-10-22"}]
         self.assertEqual(bd.oldest_part_date(parts), "2026-10-22")
         self.assertIsNone(bd.oldest_part_date([None, {"asOf": None}]))

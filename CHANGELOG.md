@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`: Town Center level and stamina dated from the 17 Dec Governor Profile.
+- `docs/index.html`: Data age has separate rows for marches, Arena attack, Arena defense, and Barricades with the Guard Station,
+  so one old Arena reading no longer makes new squads look stale. A stale lineup is no longer also counted as a data conflict.
 - `troops.md`, `lineups.md`, `hero.md`: Bear Hunt squad `Bea` saved in tab 7 (17 Dec); its card removed.
 - `troops.md`, `lineups.md`, `hero.md`: the six squads `Te1`, `Te2`, `Be1`, `Be2`, `Go1` and `Go2`, saved in the game on 17 Dec at the
   owner's request, replace the old presets; 294,552 troops. `play_tasks.md`: rallies use `Te1`.

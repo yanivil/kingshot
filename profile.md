@@ -18,7 +18,7 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 | **Alliance** | **SPQ** | Primary allied faction (Governor Profile) | 2026-11-18 |
 | **Total Combat Kills** | **777,624** | Total enemy unit casualties inflicted (Governor Profile "Kills", 17 Dec; 739,706 on 30 Nov, 736,458 on 21 Nov, 729,510 on 20 Nov, 700,694 on 18 Nov, 658,745 on 5 Nov, 592,690 on 27 Oct, 443,382 on 23 Oct) | 2026-12-17 |
 | **VIP Level** | **VIP 5** | City top bar, 17 Dec. Earlier, VIP 4: Active Governor concierge tier (city top bar, 20 Nov; VIP 3 on 27 Oct) | 2026-12-17 |
-| **Stamina** | **129 / 200** | The bar under the portrait on the Governor Profile, 17 Dec. Earlier, 59 / 200 on 30 Nov: Governor hunting and expedition energy (the bar under the portrait on the Governor Profile, 30 Nov; 127 / 200 on 21 Nov, 20 / 200 on 20 Nov, 79 on the Backpack overview on the morning of 18 Nov, 103 / 200 the night before, 124 / 200 on 5 Nov) | 2026-12-17 |
+| **Stamina** | **14 / 200** | The bar under the portrait on the Governor Profile, 17 Dec, 10:30 UTC (129 / 200 that morning). Earlier, 59 / 200 on 30 Nov: Governor hunting and expedition energy (the bar under the portrait on the Governor Profile, 30 Nov; 127 / 200 on 21 Nov, 20 / 200 on 20 Nov, 79 on the Backpack overview on the morning of 18 Nov, 103 / 200 the night before, 124 / 200 on 5 Nov) | 2026-12-17 |
 | **Display Avatar / Skin** | **Saul** | Featured character model | 2026-10-23 |
 | **Governor Gear** | **6 / 6 Equipped** | 17 Dec: 4 Rare and 2 Uncommon (1-Star) pieces worn (see "Governor Gear" below). On 18 Nov: 6 Uncommon pieces worn, four of them 1-Star (see "Governor Gear" below; one was 1-Star on 5 Nov); 3 / 6 on 27 Oct | 2026-12-17 |
 | **Conquest Stage** | **350** | Current stage on the Conquest screen, 17 Dec (349 cleared; 350 is a boss stage). 339 on 18 and 20 Nov, 306 on 5 Nov | 2026-12-17 |
@@ -46,7 +46,7 @@ The Town Center represents the administrative heart of the settlement, governing
 
 ### 1. Structure Specifications & Fortification Stats
 
-* **Current Level:** **Level 24** (Governor Profile, 30 Nov: the building icon beside the power reads "Lv. 24", "Lv. 23" on 21 Nov; the quest bar now says "Upgrade Mill to Lv. 24 (23 / 24)" instead of "Upgrade Town Center to Lv. 24". When the upgrade finished was not seen. Level 23 on 18 Nov (Town Center screen), Level 22 on 27 Oct and 5 Nov). The Attack, Defense and Health below are the Level 23 values _(2026-11-30)_
+* **Current Level:** **Level 24** (Governor Profile, 17 Dec, with the upgrade to Level 25 running; also 30 Nov: the building icon beside the power reads "Lv. 24", "Lv. 23" on 21 Nov; the quest bar now says "Upgrade Mill to Lv. 24 (23 / 24)" instead of "Upgrade Town Center to Lv. 24". When the upgrade finished was not seen. Level 23 on 18 Nov (Town Center screen), Level 22 on 27 Oct and 5 Nov). The Attack, Defense and Health below are the Level 23 values _(2026-12-17)_
 * **Upgrades:** Lv 20 → 21 (in progress on 23 Oct) and Lv 21 → 22 were both done by the 27 Oct screens; their finish dates were not shown _(2026-10-27)_
 * **Building Power:** **431,800** at Lv 20; Lv 21 adds +57,400 (Upgrade Bonus); the Lv 22 figure was not shown _(2026-10-23)_
 * **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-12-17)_

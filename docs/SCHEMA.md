@@ -117,7 +117,7 @@ slots = `slotsTotal` − `slotsOpen` (never counting fewer unlocked slots than f
 | `arena.attack`, `arena.defense` | `{power, front: string[], back: string[], asOf}` |
 | `guardStation` | `{heroes: string[], power, powerRounded, status, defense, defenseMax, heroesLocked, asOf}` \| null. `heroesLocked`: `true` when "Garrisoned heroes cannot be deployed" is ticked, `false` when unticked (the guards can leave on marches), `null` when not recorded |
 | `barricades[]` | `{name, level, maxed, power, powerRounded, heroes: string[], asOf}` |
-| `asOf` | Date: the oldest of the parts' dates (Data age shows the stalest lineup) |
+| `asOf` | Date: the oldest of the parts' dates. Data age does not use it: it has one row each for marches, Arena attack, Arena defense, and Barricades with the Guard Station |
 
 Each part's `asOf` is the newest upload date in its own section. The page dates each Arena panel by its squad,
 the March presets and Barricades panels by their newest part, and marks a card that is older than its panel
@@ -154,7 +154,7 @@ days; a pattern that matches no heading keeps the file date and the generator wa
 
 ### `dataHealth`
 `conflicts[{area, title, detail}]` and `missing[{area, title}]`. The page adds computed items:
-lineup power vs. sum of hero powers (>1% difference; a short figure such as "1.3M" is cut to one decimal, not rounded, so it means 1,300,000 up to but not including 1,400,000 and only a sum outside that range is flagged; seen on 22 Oct, when Barricade 2 showed 1.3M for heroes adding up to 1,358,960), Drill Camp level vs. hero level, per-field gaps
+lineup power vs. sum of hero powers (>1% difference; a short figure such as "1.3M" is cut to one decimal, not rounded, so it means 1,300,000 up to but not including 1,400,000 and only a sum outside that range is flagged; seen on 22 Oct, when Barricade 2 showed 1.3M for heroes adding up to 1,358,960; an Arena lineup that is already stale is only listed as stale, not as a conflict), Drill Camp level vs. hero level, per-field gaps
 across the roster, and stale or undated sections.
 
 ### `codes`
