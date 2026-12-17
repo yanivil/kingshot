@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `codes.md`: five codes tried in the game on 17 Dec: `OFFICIAL12STORE10` and `Bw8J2DVqe` already used on this account,
+  `HUGITOUT` and `SAUL1130` expired; `OFFICIAL` is not a code and went to the baseline.
 - `data/manual.json` cards, 17 Dec: new "train 3,800 Infantry" (Strongest Governor stage 4, today), "Att: Zoe in place of
   Howard" and "Chenko and Olive to Lv 74"; the Iron preset card has the new numbers. Removed: KvK (over by the tracker),
   Infantry, Lv 69, and both skill-book cards (done). Feature notes and `learned.md` updated.
