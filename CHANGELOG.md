@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards: the 18 Dec speedup card now covers general speedups and the idle building queue; the Infantry
+  training card no longer mentions the removed gathering squads.
 - `data/manual.json` cards: six squads (Terror, Beast and Governor, 1 and 2) replace the Att and Iron cards and the gathering
   presets (owner, 17 Dec), named Te1 to Go2; Drill Camp slot 10 goes to Fahd. `learned.md`: why.
 - `hero.md`: Hero Stats panels of Zoe and Howard (17 Dec); the Att card now compares their march stats.

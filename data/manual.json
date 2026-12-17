@@ -136,8 +136,8 @@
       "priority": 1,
       "type": "Events",
       "what": "Today: train 3,800 Infantry (Strongest Governor)",
-      "summary": "All three training queues are idle. 3,800 Elite Infantry score 87,400 points: past the 190,000 target, and enough to send Iron and Wood together. The stage ends 00:00 UTC.",
-      "why": "Strongest Governor stage 4, Combat Training, ends at 00:00 UTC on 18 Dec (02:00 Israel time). You have 120,000 points and the next target is 190,000. Each Lv. 8 (Elite) troop trained scores 23 points, so 3,044 troops reach it; its reward shows 11 gold-bordered books, a medal, 40 stone and 9 iron packs of 10K. Infantry is the best choice: Iron (54,840) and Wood (54,818) together need 109,658 and you have 105,861, so 3,797 more lets both go out at once. Infantry, Cavalry and Archer training were all idle at 10:00 Israel time.",
+      "summary": "All three training queues were idle. 3,800 Elite Infantry score 87,400 points: past the 190,000 target, and Infantry limits your full marches. The stage ends 00:00 UTC.",
+      "why": "Strongest Governor stage 4, Combat Training, ends at 00:00 UTC on 18 Dec (02:00 Israel time). You have 120,000 points and the next target is 190,000. Each Lv. 8 (Elite) troop trained scores 23 points, so 3,044 troops reach it; its reward shows 11 gold-bordered books, a medal, 40 stone and 9 iron packs of 10K. Infantry is the best choice: two full marches take 99,710 of your 105,861, so it is what limits a third. Infantry, Cavalry and Archer training were all idle at 10:00 Israel time.",
       "changes": [
         {
           "where": "Elite Infantry",
@@ -147,7 +147,7 @@
           "after": [
             "about 109,700"
           ],
-          "note": "Enough for Iron and Wood together (54,840 + 54,818)"
+          "note": "More for parallel marches"
         }
       ],
       "steps": [
@@ -159,7 +159,7 @@
       "evidence": [
         "profile.md Events, 17 Dec: stage 4, 120,000 points, next target 190,000, 23 points for each Lv. 8 troop",
         "profile.md side panel, 17 Dec: all three training queues idle",
-        "troops.md, 17 Dec: 105,861 Infantry; Iro 54,840, Woo 54,818",
+        "troops.md, 17 Dec: 105,861 Infantry; the squads plan takes about 49,900 for each full march",
         "kingshotguide.org Strongest Governor guide (Sep 2025): stage 6 scores the same 23 points for each Lv. 8 troop"
       ],
       "cost": "Training resources and time (not recorded)",
@@ -174,25 +174,28 @@
       "id": "sg-stage5-construction-speedups",
       "priority": 2,
       "type": "Events",
-      "what": "18 Dec: construction speedups on Town Center 25",
-      "summary": "By the guide, stage 5 gives 30 points per speedup minute. Your 2 days 7 min of construction speedups would score about 86,600 and finish Town Center 25 about 2 days sooner.",
-      "why": "Strongest Governor stage 5 runs on 18 Dec (UTC). A guide lists 30 points for each 1-minute construction, research or training speedup used that day. You have 2 days 7 min of construction speedups (2,887 minutes, 86,610 points), and Town Center 25 had 3 days 9 min left on 17 Dec at 08:21 UTC, so about 2 days 8 h will be left when stage 5 starts: all of them fit. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
+      "what": "18 Dec: use the construction speedups on Town Center 25",
+      "summary": "By a guide, stage 5 gives 30 points per speedup minute. Construction speedups plus about 8 h 23 min of general ones finish Town Center 25. Put the last 12 h 22 min on a second building.",
+      "why": "You want to use all your speedups on construction (17 Dec). Strongest Governor stage 5 runs on 18 Dec (UTC); a guide lists 30 points for each speedup minute used that day. Town Center 25 had 3 days 9 min left on 17 Dec at 08:21 UTC, so about 56 h 30 min will be left at 00:00 UTC if nothing else shortens it. You have 48 h 7 min of construction speedups and 20 h 45 min of general ones, 68 h 52 min in all: up to 123,960 points. Building Queue 1 was idle on 17 Dec, so a second upgrade can take the rest. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
       "steps": [
+        "Today: start an upgrade longer than 13 hours in Building Queue 1.",
         "After 00:00 UTC on 18 Dec (02:00 Israel time), open Events → Strongest Governor and check the list icon: speedups should score in stage 5.",
-        "If they do, use the construction speedups on the Town Center, and no gems.",
+        "If they do, use the construction speedups on the Town Center first, then general ones until it is done. No gems.",
+        "Use the last general speedups on the Building Queue 1 upgrade.",
         "If they do not, keep them for a stage that lists them."
       ],
       "evidence": [
-        "profile.md, 17 Dec: 2 days 7 min of construction speedups; Town Center 25 upgrading",
+        "profile.md, 17 Dec: construction speedups 2 days 7 min, general 20 h 45 min; Town Center 25 upgrading; Building Queue 1 idle",
         "kingshotguide.org Strongest Governor guide (Sep 2025): stage 5, 30 points per minute of construction, research or training speedup"
       ],
-      "cost": "2 days 7 min of construction speedups",
+      "cost": "All construction (2 days 7 min) and general (20 h 45 min) speedups",
       "confidence": [
         "Verified",
+        "Inferred",
         "Unverified"
       ],
       "heroes": [],
-      "note": "Verified: the speedups and the upgrade. Unverified: the stage 5 scoring (a 2025 guide). Keep the speedups if the alliance is already saving for another KvK."
+      "note": "Verified: the speedups, the upgrade and the idle queue. Inferred: the time left on 18 Dec. Unverified: the stage 5 scoring (a 2025 guide), and that general speedups score too. Keep the speedups if the alliance is already saving for another KvK."
     },
     {
       "id": "squads-in-pairs",
