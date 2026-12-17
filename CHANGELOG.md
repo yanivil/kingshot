@@ -7,7 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - `data/manual.json` cards: six squads (Terror, Beast and Governor, 1 and 2) replace the Att and Iron cards and the gathering
-  presets (owner, 17 Dec); Drill Camp slot 10 goes to Fahd. `learned.md`: why.
+  presets (owner, 17 Dec), named Te1 to Go2; Drill Camp slot 10 goes to Fahd. `learned.md`: why.
 - `hero.md`: Hero Stats panels of Zoe and Howard (17 Dec); the Att card now compares their march stats.
 - `profile.md`: new Pets section (five pets, 17 Dec) and upgrade materials from the Backpack; `hero.md`: shards and book counts.
   Cards: Quinn to 5-Star, Cheetah advance, Taming Marks; the gear card now waits for materials. `CLAUDE.md` and

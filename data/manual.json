@@ -203,7 +203,7 @@
       "why": "You asked for pairs that can go out in parallel. Now Ter and Att share Jabel and Howard. In this plan each hero is in one squad only, except that Governor 2 repeats Terror 1: you do not have enough strong heroes for a sixth separate squad. Governor: Jabel, Zoe and Quinn, your strongest attackers; Zoe gives Infantry Attack and Defense +129.37% against +116.09% with Howard. Terror: Chenko and Yeonwoo go first because guides say a joiner brings only the first hero's top skill, and theirs is Lethality +20% for all squads; Diana's, first in Ter today, only cuts stamina. Beast: Diana (stamina -20%) and Fahd (solo hunting speed +80%) lead. Edwin joins Beast 1 for the Cavalry bonus (+62.44%, read 17 Nov) and Seth joins Beast 2 for the Infantry bonus. Beasts are far weaker than your marches (the Lv 21 Lion recommended 3.0M on 25 Oct), so 45,000 troops are enough, mostly Cavalry and Archers, because two full marches leave only about 6,000 Infantry. You have 4 march queues. You asked to remove the iron and stone squads, so the gathering presets go; Forrest is the only hero left free.",
       "changes": [
         {
-          "where": "Tab 1: Terror 1",
+          "where": "Tab 1 Te1: Terror 1",
           "rows": [
             {
               "label": "Heroes",
@@ -234,7 +234,7 @@
           ]
         },
         {
-          "where": "Tab 2: Terror 2",
+          "where": "Tab 2 Te2: Terror 2",
           "rows": [
             {
               "label": "Heroes",
@@ -263,7 +263,7 @@
           ]
         },
         {
-          "where": "Tab 3: Beast 1",
+          "where": "Tab 3 Be1: Beast 1",
           "rows": [
             {
               "label": "Heroes",
@@ -292,7 +292,7 @@
           ]
         },
         {
-          "where": "Tab 4: Beast 2",
+          "where": "Tab 4 Be2: Beast 2",
           "rows": [
             {
               "label": "Heroes",
@@ -321,7 +321,7 @@
           ]
         },
         {
-          "where": "Tab 5: Governor 1",
+          "where": "Tab 5 Go1: Governor 1",
           "rows": [
             {
               "label": "Heroes",
@@ -349,7 +349,7 @@
           ]
         },
         {
-          "where": "Tab 6: Governor 2 (Terror 1 heroes)",
+          "where": "Tab 6 Go2: Governor 2 (Terror 1 heroes)",
           "rows": [
             {
               "label": "Heroes",
@@ -383,7 +383,7 @@
       "steps": [
         "Avatar → Squad → Formations → tab 1.",
         "Set the heroes in the order shown (the first one leads), then the troops, then Save.",
-        "Repeat for tabs 2 to 6 and rename them.",
+        "Repeat for tabs 2 to 6. Name them Te1, Te2, Be1, Be2, Go1 and Go2 (a name has 3 characters).",
         "Send one Beast march first and check the injured count before using both."
       ],
       "evidence": [
