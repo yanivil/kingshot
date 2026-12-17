@@ -13,7 +13,7 @@ Book counts in skill rows ("a/b … Books") are the shared stock of that book ty
 The **Redeem** count on a promotion screen is likewise a shared stock of shards per rarity: shards redeemed for one hero are gone for the others of the same rarity (confirmed by the account owner, 2026-10-27). How many hero shards one Redeem shard gives is not recorded.
 
 **17 Dec reading.** Levels, stars (counted from the lit petals), power, capacity, escorts, gear levels and skill levels are from
-the hero screens of 2026-12-17. Shard counts, the Hero Stats panels and single gear pieces were not opened, so the "Overall
+the hero screens of 2026-12-17. Shards and skill books are from the Backpack's Other tab of the same day. The Hero Stats panels and single gear pieces were not opened, so the "Overall
 Combat Attributes", promotion previews and gear stat sums below keep their 17 Nov dates. Names of gear pieces new since
 then are inferred from their class and rarity, and powers marked "inferred" are those read before for the same rarity and level. _(2026-12-17)_
 
@@ -54,7 +54,7 @@ Heroes shown in the hero list but not recruited. They are not in the roster abov
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Cavalry Combat Specialist (Crossed Swords) _(2026-10-27)_
 * **Current Level:** **Lv. 74** (hero screen, 17 Dec; next level needs **Town Center Lv. 25**; Lv. 69 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 4)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 4)** (Shards: 9 / 100 to Tier 5 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **1,181,157** (hero screen, 17 Dec; +296,267 since the 884,890 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 17 Dec, at Lv. 74) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -130,7 +130,7 @@ Post-promotion values below are the current value plus the increase the game sho
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords / Shield) _(2026-10-25)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 3)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 85 / 100 to Tier 4 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **776,500** (hero screen, 17 Dec; +93,775 since the 682,725 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -196,16 +196,16 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Shielded Strike** | Active (Top) | **Lv. 4** | A heavy shield whack knocks the target back, dealing **Attack * 260% AoE damage** (levels: 200% / 220% / 240% / 260% / 280%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
-| **Joint Defense** | Passive (Mid) | **Lv. 4** | Fortifies defenses, increasing **Defense by 12.5% for all heroes** (levels: 5% / 7.5% / 10% / 12.5% / 15%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
-| **Shield Block** | Passive (Bot) | **Lv. 4** | An upgraded shield **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
+| **Shielded Strike** | Active (Top) | **Lv. 4** | A heavy shield whack knocks the target back, dealing **Attack * 260% AoE damage** (levels: 200% / 220% / 240% / 260% / 280%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
+| **Joint Defense** | Passive (Mid) | **Lv. 4** | Fortifies defenses, increasing **Defense by 12.5% for all heroes** (levels: 5% / 7.5% / 10% / 12.5% / 15%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
+| **Shield Block** | Passive (Bot) | **Lv. 4** | An upgraded shield **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Garrison)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Defenders' Edge** | Top | **Lv. 4** | Guards the troops with his shield, **reducing damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec) | 2026-12-17 |
-| **Weaken** | Bot | **Lv. 4** | His intimidating presence **reduces total Enemy Squads' Attack by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec) | 2026-12-17 |
+| **Defenders' Edge** | Top | **Lv. 4** | Guards the troops with his shield, **reducing damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals) | 2026-12-17 |
+| **Weaken** | Bot | **Lv. 4** | His intimidating presence **reduces total Enemy Squads' Attack by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Chenko
 
@@ -213,7 +213,7 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Offensive Bruiser (Crossed Swords / Horse) _(2026-10-25)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; Upgrade button 130,234 / 1.1M Hero XP to Lv. 74; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 3)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 70 / 100 to Tier 4 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **814,034** (hero screen, 17 Dec; +134,198 since the 679,836 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -279,16 +279,16 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Burst Fire** | Active (Top) | **Lv. 4** | Unleashes a rapid barrage dealing **Attack * 70% damage** to enemies in front every 0.5s for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Defense Upgrade** | Passive (Mid) | **Lv. 4** | Upgrades her armor, increasing personal **Defense by +62.5%** (levels: 25% / 37.5% / 50% / 62.5% / 70%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Weapon Upgrade** | Passive (Bot) | **Lv. 3** | Her upgraded weapon boosts personal **Attack by +16%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Burst Fire** | Active (Top) | **Lv. 4** | Unleashes a rapid barrage dealing **Attack * 70% damage** to enemies in front every 0.5s for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Defense Upgrade** | Passive (Mid) | **Lv. 4** | Upgrades her armor, increasing personal **Defense by +62.5%** (levels: 25% / 37.5% / 50% / 62.5% / 70%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Weapon Upgrade** | Passive (Bot) | **Lv. 3** | Her upgraded weapon boosts personal **Attack by +16%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Stand of Arms** | Top | **Lv. 4** | Advanced weaponry increases **total Squads' Lethality by +20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec) | 2026-12-17 |
-| **Shield Wall** | Bot | **Lv. 4** | Enhanced troop armor **reduces damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec) | 2026-12-17 |
+| **Stand of Arms** | Top | **Lv. 4** | Advanced weaponry increases **total Squads' Lethality by +20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals) | 2026-12-17 |
+| **Shield Wall** | Bot | **Lv. 4** | Enhanced troop armor **reduces damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Gordon
 
@@ -296,7 +296,7 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Support Bruiser (Crossed Swords / Horse) _(2026-10-25)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 4)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 4)** (Shards: 34 / 100 to Tier 5 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 1) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **871,907** (hero screen, 17 Dec; +288,627 since the 583,280 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -362,16 +362,16 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **BBQ Feast** | Active (Top) | **Lv. 4** | A lavish feast **restores Health by Attack * 260%** to all troops and **raises their Attack by 6.5%** for 4s (heal levels: 200% / 220% / 240% / 260% / 280%; Attack: 5% / 5.5% / 6% / 6.5% / 7%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Culinary Chaos** | Passive (Mid) | **Lv. 4** | Life in a chaotic kitchen **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Emergency Snack** | Passive (Bot) | **Lv. 4** | Regular snacking **restores Health equal to Attack * 65%** every 5s (levels: 50% / 55% / 60% / 65% / 70%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **BBQ Feast** | Active (Top) | **Lv. 4** | A lavish feast **restores Health by Attack * 260%** to all troops and **raises their Attack by 6.5%** for 4s (heal levels: 200% / 220% / 240% / 260% / 280%; Attack: 5% / 5.5% / 6% / 6.5% / 7%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Culinary Chaos** | Passive (Mid) | **Lv. 4** | Life in a chaotic kitchen **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Emergency Snack** | Passive (Bot) | **Lv. 4** | Regular snacking **restores Health equal to Attack * 65%** every 5s (levels: 50% / 55% / 60% / 65% / 70%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Super Nutrients** | Top | **Lv. 4** | His culinary masterpieces increase **total Squads' Health by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Trash Talk** | Bot | **Lv. 4** | His trash talk increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Super Nutrients** | Top | **Lv. 4** | His culinary masterpieces increase **total Squads' Health by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Trash Talk** | Bot | **Lv. 4** | His trash talk increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Diana
 
@@ -379,7 +379,7 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-25)_
 * **Current Level:** **Lv. 74** (hero screen, 17 Dec; next level needs **Town Center Lv. 25**; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **5-Star** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 4) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **5-Star** (hero screen, 17 Dec, counted from the lit petals; 198 spare shards in the Backpack. 4-Star (Tier 4) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **899,506** (hero screen, 17 Dec; +135,384 since the 764,122 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 17 Dec, at Lv. 74) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -435,9 +435,9 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Incendiary Arrows** | Active (Top) | **Lv. 4** | Fires an Incendiary Shot dealing **Attack * 270% damage** to the target and **Attack * 91%** to nearby enemies (levels: 210% / 230% / 250% / 270% / 290%; area 70% / 77% / 84% / 91% / 98%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
-| **Sharpshooter** | Passive (Mid) | **Lv. 4** | Increases Diana's **Attack Speed by 25%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Deadly Strike** | Passive (Bot) | **Lv. 4** | Increases Diana's **Crit Rate by 16%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Incendiary Arrows** | Active (Top) | **Lv. 4** | Fires an Incendiary Shot dealing **Attack * 270% damage** to the target and **Attack * 91%** to nearby enemies (levels: 210% / 230% / 250% / 270% / 290%; area 70% / 77% / 84% / 91% / 98%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
+| **Sharpshooter** | Passive (Mid) | **Lv. 4** | Increases Diana's **Attack Speed by 25%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Deadly Strike** | Passive (Bot) | **Lv. 4** | Increases Diana's **Crit Rate by 16%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Beast Hunting)
 
@@ -452,7 +452,7 @@ All 4 pieces match the native **Archer** troop class synergy:
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-27)_
 * **Current Level:** **Lv. 74** (hero screen, 17 Dec; next level needs **Town Center Lv. 25**; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 5)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 2) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 72 / 100 to 5-Star promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 2) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **840,875** (hero screen, 17 Dec; +169,776 since the 671,099 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 17 Dec, at Lv. 74) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -518,16 +518,16 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Headshot** | Active (Top) | **Lv. 4** | His upgraded crossbow deals **Attack * 520% damage** (levels: 400% / 440% / 480% / 520% / 560%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
-| **Quick Shot** | Passive (Mid) | **Lv. 4** | Years of training increase his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
-| **Natural Selection** | Passive (Bot) | **Lv. 4** | Survival skills increase his **damage dealt by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (31/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Headshot** | Active (Top) | **Lv. 4** | His upgraded crossbow deals **Attack * 520% damage** (levels: 400% / 440% / 480% / 520% / 560%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5) | 2026-12-17 |
+| **Quick Shot** | Passive (Mid) | **Lv. 4** | Years of training increase his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Natural Selection** | Passive (Bot) | **Lv. 4** | Survival skills increase his **damage dealt by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (33/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sixth Sense** | Top | **Lv. 4** | Senses danger ahead, **reducing damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec) | 2026-12-17 |
-| **Precision Shot** | Bot | **Lv. 4** | Gives all soldiers a 50% chance of dealing **40% more damage** when attacking (levels: 10% / 20% / 30% / 40% / 50%). | **In Progress** (to Lv. 5: 75 Epic Expedition Manuals; the stock was not read on 17 Dec; Lv. 3 on 17 Nov) | 2026-12-17 |
+| **Sixth Sense** | Top | **Lv. 4** | Senses danger ahead, **reducing damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals) | 2026-12-17 |
+| **Precision Shot** | Bot | **Lv. 4** | Gives all soldiers a 50% chance of dealing **40% more damage** when attacking (levels: 10% / 20% / 30% / 40% / 50%). | **In Progress** (to Lv. 5: 22/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Seth
 
@@ -535,7 +535,7 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Infantry Economy Specialist / Iron Gathering (Shield / Hammer) _(2026-10-24)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 33 / 100 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **644,348** (hero screen, 17 Dec; +125,547 since the 518,801 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -617,7 +617,7 @@ Gear power is 38,850 + 38,850 + 39,825 + 28,560 = 146,085 (145,110 on 5 Nov). Ch
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Economy Specialist / Food & Bread Gathering (Bow / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; Upgrade button 130,234 / 1.1M Hero XP to Lv. 74; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 48 / 100 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **607,772** (hero screen, 17 Dec; +127,986 since the 479,786 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -691,7 +691,7 @@ Gear power is 38,850 + 22,800 + 16,860 + 28,560 = 107,070 (91,650 on 5 Nov). Cha
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | **Green Thumb** | Top | **Lv. 5** | Her baking skills increase the **Town's Mill Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-17 |
-| **Forager's Luck** | Bot | **Lv. 4** | Increases her **Bread Gathering Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Rare Development Books; the stock was not read on 17 Dec) | 2026-12-17 |
+| **Forager's Luck** | Bot | **Lv. 4** | Increases her **Bread Gathering Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 61/75 Rare Development Books) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Forrest
 
@@ -699,7 +699,7 @@ Gear power is 38,850 + 22,800 + 16,860 + 28,560 = 107,070 (91,650 on 5 Nov). Cha
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Economy Specialist / Wood Gathering (Shield / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 92 / 100 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **632,853** (hero screen, 17 Dec; +155,129 since the 477,724 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -781,7 +781,7 @@ Gear power is 24,010 + 26,550 + 37,890 + 24,010 = 112,460 (112,460 on 5 Nov). No
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Economy Specialist / Stone Gathering & Quarrying (Horse / Hammer) _(2026-10-23)_
 * **Current Level:** **Lv. 1** (hero screen, 17 Dec; down from Lv. 67, presumably a Level Reset, which refunds the Hero XP (inferred); Upgrade button 130,234 / 480; Lv. 67 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **4-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 24 / 100 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star. 4-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **489,079** (hero screen, 17 Dec; +29,730 since the 459,349 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+65 Troops** (hero screen, 17 Dec, at Lv. 1) _(2026-12-17)_
 * **Escort Guards:** **2 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -847,15 +847,15 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Shrapnel Load** | Active (Top) | **Lv. 4** | A homemade explosive deals **Attack * 182% AoE damage** to the target and nearby enemies (levels: 140% / 154% / 168% / 182% / 196%). | **In Progress** (55/75 Rare Conquest Books to Lv. 5) | 2026-12-17 |
-| **Detonate** | Passive (Bot) | **Lv. 4** | His explosives have a **20% chance of stunning** the targets for **1s** (chance: 10% / 15% / 15% / 20% / 20%; stun: 0.5 / 0.5 / 1 / 1 / 1.5s). | **In Progress** (55/75 Rare Conquest Books to Lv. 5) | 2026-12-17 |
+| **Shrapnel Load** | Active (Top) | **Lv. 4** | A homemade explosive deals **Attack * 182% AoE damage** to the target and nearby enemies (levels: 140% / 154% / 168% / 182% / 196%). | **In Progress** (57/75 Rare Conquest Books to Lv. 5) | 2026-12-17 |
+| **Detonate** | Passive (Bot) | **Lv. 4** | His explosives have a **20% chance of stunning** the targets for **1s** (chance: 10% / 15% / 15% / 20% / 20%; stun: 0.5 / 0.5 / 1 / 1 / 1.5s). | **In Progress** (57/75 Rare Conquest Books to Lv. 5) | 2026-12-17 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Demolitions Expert** | Top | **Lv. 4** | His knowledge of minerals increases the **Town's Quarry Output by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Rare Development Books; the stock was not read on 17 Dec) | 2026-12-17 |
-| **Stone Mining** | Bot | **Lv. 4** | Increases his **Stone Mining Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 75 Rare Development Books; the stock was not read on 17 Dec) | 2026-12-17 |
+| **Demolitions Expert** | Top | **Lv. 4** | His knowledge of minerals increases the **Town's Quarry Output by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 61/75 Rare Development Books) | 2026-12-17 |
+| **Stone Mining** | Bot | **Lv. 4** | Increases his **Stone Mining Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 61/75 Rare Development Books) | 2026-12-17 |
 
 ## In-Depth Hero Profile: Yeonwoo
 
@@ -863,7 +863,7 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Archer Development Specialist / Dual-Blade Duelist (Bow / Hammer) _(2026-10-23)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **3-Star (Tier 3)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 3-Star (Tier 1) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **3-Star (Tier 3)** (Shards: 16 / 40 to Tier 4 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star. 3-Star (Tier 1) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **518,796** (hero screen, 17 Dec; +66,315 since the 452,481 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -929,9 +929,9 @@ Gear power is 40,815 + 22,800 + 19,950 + 21,630 = 105,195 (87,900 on 5 Nov). Cha
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Petalbloom** | Active (Top) | **Lv. 3** | Arcs Petalbloom outward in three waves dealing **Attack * 100%, 150% and 180% damage**, the third as AoE (2nd wave: 125% / 137.5% / 150% / 162.5% / 175%; 3rd wave: 150% / 165% / 180% / 195% / 210%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Falling Swallow** | Passive (Mid) | **Lv. 3** | Deals **Attack * 120% damage** and **reduces the target's Attack Speed by 40%** for 2s (damage: 100% / 110% / 120% / 130% / 140%; speed: 30% / 35% / 40% / 45% / 50%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Twin Fangs** | Passive (Bot) | **Lv. 3** | Her unusual duel form **increases her Attack by 16%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Petalbloom** | Active (Top) | **Lv. 3** | Arcs Petalbloom outward in three waves dealing **Attack * 100%, 150% and 180% damage**, the third as AoE (2nd wave: 125% / 137.5% / 150% / 162.5% / 175%; 3rd wave: 150% / 165% / 180% / 195% / 210%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Falling Swallow** | Passive (Mid) | **Lv. 3** | Deals **Attack * 120% damage** and **reduces the target's Attack Speed by 40%** for 2s (damage: 100% / 110% / 120% / 130% / 140%; speed: 30% / 35% / 40% / 45% / 50%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Twin Fangs** | Passive (Bot) | **Lv. 3** | Her unusual duel form **increases her Attack by 16%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
 
 ### 5. Expedition & Development Skills (Army Warfare & Academy Research)
 
@@ -946,7 +946,7 @@ Gear power is 40,815 + 22,800 + 19,950 + 21,630 = 105,195 (87,900 on 5 Nov). Cha
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Combat Specialist / Defensive Bruiser (Horse / Crossed Swords) _(2026-10-23)_
 * **Current Level:** **Lv. 1** (hero screen, 17 Dec; his own level again: he left the Drill Camp, where his slot is now Zoe's; Upgrade button 130,234 / 480; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **3-Star (Tier 3)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 3-Star (Tier 1) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **3-Star (Tier 3)** (Shards: 20 / 40 to Tier 4 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star. 3-Star (Tier 1) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **363,506** (hero screen, 17 Dec; -35,074 since the 398,580 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+65 Troops** (hero screen, 17 Dec, at Lv. 1) _(2026-12-17)_
 * **Escort Guards:** **2 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -1012,9 +1012,9 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sandstorm** | Active (Top) | **Lv. 3** | A blinding sandstorm **reduces all Enemy Squads' Attack by 3%** for 2s (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Eagle Wings** | Passive (Mid) | **Lv. 3** | After Sandstorm, his eagle **raises his and nearby friendly Squads' Attack by 25%** for 2s (levels: 15% / 20% / 25% / 30% / 35%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Dune General** | Passive (Bot) | **Lv. 3** | Increases his **Attack Speed by 20%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Sandstorm** | Active (Top) | **Lv. 3** | A blinding sandstorm **reduces all Enemy Squads' Attack by 3%** for 2s (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Eagle Wings** | Passive (Mid) | **Lv. 3** | After Sandstorm, his eagle **raises his and nearby friendly Squads' Attack by 25%** for 2s (levels: 15% / 20% / 25% / 30% / 35%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Dune General** | Passive (Bot) | **Lv. 3** | Increases his **Attack Speed by 20%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Beast Hunting)
 
@@ -1029,7 +1029,7 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Development Specialist / Umbrella Marksman (Bow / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **3-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 3-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **3-Star (Tier 2)** (Shards: 4 / 40 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star. 3-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **442,066** (hero screen, 17 Dec; +77,126 since the 364,940 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -1095,9 +1095,9 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sakura Blossom** | Active (Top) | **Lv. 3** | A protective enchantment raises **all Heroes' and Escorts' Attack by 2.5% and Attack Speed by 3.5%** for 4s (Attack: 1.5% / 2% / 2.5% / 3% / 3.5%; Speed: 2.5% / 3% / 3.5% / 4% / 4.5%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Fire Sigil** | Passive (Mid) | **Lv. 3** | Lobs a fiery sigil dealing **Attack * 180% damage** (levels: 150% / 165% / 180% / 195% / 210%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
-| **Divine Melody** | Passive (Bot) | **Lv. 3** | Every 3 basic attacks **raise her Attack Speed by 3%** until the end of the battle (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (31/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Sakura Blossom** | Active (Top) | **Lv. 3** | A protective enchantment raises **all Heroes' and Escorts' Attack by 2.5% and Attack Speed by 3.5%** for 4s (Attack: 1.5% / 2% / 2.5% / 3% / 3.5%; Speed: 2.5% / 3% / 3.5% / 4% / 4.5%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Fire Sigil** | Passive (Mid) | **Lv. 3** | Lobs a fiery sigil dealing **Attack * 180% damage** (levels: 150% / 165% / 180% / 195% / 210%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
+| **Divine Melody** | Passive (Bot) | **Lv. 3** | Every 3 basic attacks **raise her Attack Speed by 3%** until the end of the battle (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (33/50 Epic Conquest Books to Lv. 4) | 2026-12-17 |
 
 ### 5. Expedition & Development Skills (Army Warfare & City Management)
 
@@ -1112,7 +1112,7 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Archer Development Specialist / Master Engineer (Bow / Green Hammer) _(2026-10-24)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **3-Star (Tier 1)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. 3-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **3-Star (Tier 1)** (Shards: 8 / 40 to Tier 2 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star. 3-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **628,735** (hero screen, 17 Dec; +71,335 since the 557,400 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -1197,7 +1197,7 @@ Gear power is 30,660 + 49,275 + 29,950 + 49,275 = 159,160 (133,725 on 5 Nov). Ch
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Combat Specialist / Valkyrie Tank (Shield / Crossed Swords) _(2026-10-21)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp; Lv. 68 on 20 Nov) _(2026-12-17)_
-* **Star Tier:** **1-Star (Tier 0)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read. Still 1-Star (Tier 0) on 17 Nov) _(2026-12-17)_
+* **Star Tier:** **1-Star (Tier 0)** (Shards: 0 / 5 to Tier 1 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack, where none are listed; the 5 is the 17 Nov cost at 1-Star. Still 1-Star (Tier 0) on 17 Nov) _(2026-12-17)_
 * **Total Hero Power:** **378,475** (hero screen, 17 Dec; +27,980 since the 350,495 of 20 Nov, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -1282,7 +1282,7 @@ Gear power is 38,850 + 37,890 + 36,945 + 24,010 = 137,695 (107,845 on 5 Nov). Ch
 * **Rarity:** **SSR / Mythic** (Generation 2, from community guides, Unverified) _(2026-12-17)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords) _(2026-12-17)_
 * **Current Level:** **Lv. 73** (hero screen, 17 Dec; in the Drill Camp, in the slot that was Fahd's. Recruited after 20 Nov, when she had 4 / 10 shards) _(2026-12-17)_
-* **Star Tier:** **3-Star (Tier 2)** (hero screen, 17 Dec, counted from the lit petals; the shard count was not read) _(2026-12-17)_
+* **Star Tier:** **3-Star (Tier 2)** (Shards: 2 / 40 to Tier 3 promotion) (hero screen, 17 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star) _(2026-12-17)_
 * **Total Hero Power:** **752,700** (hero screen, 17 Dec) _(2026-12-17)_
 * **Troop Capacity Boost:** **+13,190 Troops** (hero screen, 17 Dec, at Lv. 73) _(2026-12-17)_
 * **Escort Guards:** **10 Escorts** (hero screen, 17 Dec) _(2026-12-17)_
@@ -1308,7 +1308,7 @@ All 4 pieces match the native **Infantry** troop class synergy; level and rarity
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | **Shield Strike** | Active (Top) | **Lv. 4** | Deals **Attack * 78% damage every 0.5s** and raises the damage the target takes by **25%** for 2s (damage: 60% / 66% / 72% / 78% / 84%; damage taken: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-17 |
 | **Agony Rush** | Passive (Mid) | **Lv. 4** | Regains **35% of max Health** once per battle when below 50% Health (levels: 20% / 25% / 30% / 35% / 40%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-17 |
-| **Holy Might** | Passive (Bot) | **Lv. 3** | Raises your heroes' **Attack Speed by 5%** (levels: 3% / 4% / 5% / 6% / 7%). | **In Progress** (18/50 Mythic Conquest Books to Lv. 4: 6%) | 2026-12-17 |
+| **Holy Might** | Passive (Bot) | **Lv. 3** | Raises your heroes' **Attack Speed by 5%** (levels: 3% / 4% / 5% / 6% / 7%). | **In Progress** (21/50 Mythic Conquest Books to Lv. 4: 6%) | 2026-12-17 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 

@@ -178,7 +178,14 @@ Ascension calculator.
   ([gear guide](https://heaven-guardian.com/kingshot-governor-gear-guide-crafting-upgrading/), Dec 2026). Charms unlock at Town Center 25.
 - **Gems:** Roulette (1,500 a spin) and VIP time only; save for Petra in Generation 3
   ([low-spender guide](https://kingshotguides.com/guide/complete-f2p-and-low-spender-guide-for-kingshot/), Oct 2025).
-- **Pets:** guides disagree on the order; one raises the Cheetah until the Lion unlocks. The account's pets were not read.
+- **Pets:** one guide raises the Cheetah until the Lion unlocks; another names the Moose at Lv 15 as the Lion's requirement
+  ([upgrade order](https://www.kingshotguide.com/id/guides/kingshot-pet-upgrade-order-guide), Nov 2026). Advance costs: Cheetah and Moose at
+  Lv 40, 100 Growth Manuals and 20 Nutrient Potions; Bison and Lynx at Lv 50, 130, 30 and 10 Promotion Medallions
+  ([pet database](https://kingshotguide.org/data-center/kingshot-pets-database/cheetah)).
+- **Governor Gear costs:** Uncommon 1-Star to Rare, 7,000 Satin and 70 Gilded Threads ([table](https://kingshot.net/database/governor-gear);
+  its power and bonus match the game's).
+- **Where to read it in the game:** paw icon on the city screen → Beast Cage → Pet List (never Use, Advance, Upgrade or Refine); all
+  shards, books and materials are in Backpack → Other (tap an item for its name, never Use).
 
 ## 3. Playing on the phone
 

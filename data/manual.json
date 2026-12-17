@@ -258,50 +258,33 @@
       "note": "Verified: the skills, capacities and presets. Inferred: that her damage skills are worth more than Howard's protection in an attack."
     },
     {
-      "id": "gear-legs-amulet-rare",
+      "id": "quinn-5-star",
       "priority": 4,
-      "type": "Gear",
-      "what": "Governor Gear: Breeches to Rare, then the Charmstone",
-      "summary": "Four of six pieces are Rare. Raising the last two adds +4.25% Attack and Defense to Infantry, then Cavalry, and by a guide completes the six-piece Rare set (+3% Attack for all troops).",
-      "why": "Two guides give the order Infantry, Archers, Cavalry and say to keep the pieces even. The Infantry legs (Plain Breeches) and the Cavalry amulet (Charmstone) are the last Uncommon pieces, at +12.75% against +17.00% for a Rare piece. A guide says three pieces of one tier give all troops a Defense bonus and six an Attack bonus: +2% at the green tier, +3% at the blue one. You should have the blue Defense bonus already; the blue Attack bonus needs all six.",
-      "changes": [
-        {
-          "where": "Legs (Infantry)",
-          "before": [
-            "Plain Breeches, Uncommon 1-Star, +12.75%"
-          ],
-          "after": [
-            "Rare, +17.00%"
-          ]
-        },
-        {
-          "where": "Amulet (Cavalry)",
-          "before": [
-            "Charmstone, Uncommon 1-Star, +12.75%"
-          ],
-          "after": [
-            "Rare, +17.00%"
-          ]
-        }
-      ],
+      "type": "Heroes",
+      "what": "20 Dec: Quinn to 5-Star with 28 general shards",
+      "summary": "Quinn has 72 of 100 shards for the last step, and you have 31 general Epic shards. On 20 Dec each Epic shard used also scores 1,220 Strongest Governor points, by a guide.",
+      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, in both Arena squads (the attack squad as of 21 Nov), Barricade 1, the Guard Station and Att. 72 of Quinn's shards and 28 general Epic shards make 100. The other choice, Howard (85 / 100), gives one tier, not a full star. Stage 7, Hero Development, is on 20 Dec; a guide lists 1,220 points for each Epic shard used, so 100 shards would score 122,000.",
       "steps": [
-        "Avatar → Plain Breeches → Gear Enhancement: check the materials, then raise it to Rare.",
-        "Then the same for the Charmstone.",
-        "Do not star the four Rare pieces before both are done."
+        "On 20 Dec (from 02:00 Israel time) open Events → Strongest Governor and check that Epic shards score.",
+        "Heroes → Quinn → the arrow beside the stars: check that 28 general shards fill the bar to 100 / 100.",
+        "Redeem 28, then Ascend."
       ],
       "evidence": [
-        "profile.md, 17 Dec: four Rare pieces at +17.00%, two Uncommon 1-Star at +12.75%",
-        "heaven-guardian.com Governor Gear guide (1 Dec 2026): three- and six-piece bonuses",
-        "kingshotguides.com gear priority guide (May 2025): Infantry, Archers, Cavalry, kept even"
+        "profile.md Upgrade materials, 17 Dec: 31 general Epic shards",
+        "hero.md, 17 Dec: Quinn 4-Star Tier 5, 72 shards; a 4-Star step cost 100 on 17 Nov",
+        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 7, 1,220 points for each Epic shard"
       ],
-      "cost": "Satin and Gilded Threads (your stock was not read)",
+      "cost": "72 Quinn shards and 28 of 31 general Epic shards",
       "confidence": [
         "Verified",
         "Inferred",
         "Unverified"
       ],
-      "heroes": [],
-      "note": "Verified: the pieces and their stats. Inferred: that the guide's blue tier is Rare (your Rare icons are blue). Unverified: the set bonuses."
+      "heroes": [
+        "Quinn",
+        "Howard"
+      ],
+      "note": "Verified: the shards and stars. Inferred: 100 shards for the last step, and that one general shard counts as one. Unverified: the points."
     },
     {
       "id": "bear-preset-tab7",
@@ -359,6 +342,30 @@
       "note": "Verified: troops and the empty tab. Inferred: the capacity. Unverified: the ratios and the joining rule. Your alliance's Bear Hunt times are not recorded."
     },
     {
+      "id": "taming-marks-cheetah",
+      "priority": 5,
+      "type": "Pets",
+      "what": "20 Dec: use the Taming Marks on the Cheetah",
+      "summary": "The Cheetah's refined stats average 3.89% of a possible 6.03%. By a guide your 13 Common and 1 Advanced marks also score about 29,950 Strongest Governor points that day.",
+      "why": "Refining raises a pet's Lethality and Health for all marches. The Cheetah has both the highest limit (6.03%) and the most room; its Infantry Health (3.22%) and Archer Lethality (3.53%) are the lowest. A guide lists 1,150 points for a Common mark and 15,000 for an Advanced one in stage 7, Hero Development, on 20 Dec: 13 × 1,150 + 15,000 = 29,950.",
+      "steps": [
+        "On 20 Dec check that Taming Marks score in stage 7.",
+        "Beast Cage → Cheetah → Refine: use the Advanced mark, then the 13 Common marks.",
+        "If a refine offers lower values, keep the old ones."
+      ],
+      "evidence": [
+        "profile.md Pets, 17 Dec: refined stats; 13 Common and 1 Advanced Taming Marks",
+        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 7 points"
+      ],
+      "cost": "13 Common and 1 Advanced Taming Marks",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the stats and the marks. Unverified: the points. Not seen: whether a refine can lower a stat. Taming Marks were on the list for the first KvK; keep them if the alliance is saving again."
+    },
+    {
       "id": "iro-quinn-to-amane",
       "priority": 6,
       "type": "Formations",
@@ -414,6 +421,32 @@
         "Amane"
       ],
       "note": "Verified: the presets, troop capacities and powers. Inferred: the 99,670 capacity (60,100 plus the three heroes). Unverified: the one-march-per-hero rule (community)."
+    },
+    {
+      "id": "cheetah-advance",
+      "priority": 6,
+      "type": "Pets",
+      "ready": false,
+      "waitingFor": "2 more Nutrient Potions: 18 of 20 (17 Dec). Growth Manuals are enough, 142 of 100.",
+      "what": "Pets: advance the Cheetah first",
+      "summary": "By a guide it needs 100 Growth Manuals and 20 Nutrient Potions; you have 142 and 18. The Cheetah then finds 350 Pet Food a day instead of 300, and can level past 40.",
+      "why": "All pets except the Lynx are waiting at an Advance step, and 18 potions pay for none: Cheetah and Moose need 20, Bison and Gray Wolf 30 and 10 Promotion Medallions, which you do not have. The Cheetah has the most to gain: its skill feeds the other pets, its refined stats go up to 6.03% (the best of your five), and another guide says to raise it until the Lion arrives. The Moose comes after it; guides name it as the Lion's requirement at Lv 15, and yours is Lv 40.",
+      "steps": [
+        "Keep the 142 Growth Manuals and 18 Nutrient Potions for the Cheetah.",
+        "At 20 potions: paw icon → Beast Cage → Cheetah → Advance.",
+        "Use the Cheetah's skill every day (23 h cooldown)."
+      ],
+      "evidence": [
+        "profile.md Pets and Upgrade materials, 17 Dec",
+        "kingshotguide.org Cheetah page: 40 → 41 costs 100 Growth Manuals and 20 Nutrient Potions; 350 Pet Food at skill Lv 4"
+      ],
+      "cost": "100 Growth Manuals and 20 Nutrient Potions",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the pets and the stock. Unverified: the costs and the next skill value (guide)."
     },
     {
       "id": "drill-slot10-edwin",
@@ -495,16 +528,16 @@
       "priority": 9,
       "type": "Events",
       "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker; 10,389 gems now (17 Dec).",
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 17,929 (10,729 and 7,200 in items, 17 Dec).",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "A guide calls Petra the hero to save for. A Roulette spin costs 1,500 gems, so 10,389 buys only 6 spins now; 15 spins, the least it advises, cost 22,500.",
-      "why": "The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
+      "summary": "A guide calls Petra the hero to save for. You have 17,929 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 4,571 more are needed.",
+      "why": "You have 10,729 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
       "steps": [
-        "Do not spin the Roulette with the 10,389 gems.",
+        "Do not spin the Roulette now; leave the gem items in the Backpack.",
         "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
       ],
       "evidence": [
-        "profile.md, 17 Dec: 10,389 gems; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "profile.md, 17 Dec: 10,729 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
         "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
         "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120"
       ],
@@ -534,13 +567,63 @@
         "kingshotguides.com Governor Charms guide (Jun 2025)",
         "profile.md Events, 17 Dec: 70 points for each point of Governor Charm score in stage 4"
       ],
-      "cost": "Charm Designs and Charm Guides (your stock was not read)",
+      "cost": "Charm Designs 265 and Charm Guides 381 in stock (17 Dec, names from the icons)",
       "confidence": [
         "Verified",
         "Unverified"
       ],
       "heroes": [],
       "note": "Verified: the event points. Unverified: the unlock level and the order (guide)."
+    },
+    {
+      "id": "gear-legs-amulet-rare",
+      "priority": 11,
+      "type": "Gear",
+      "what": "Governor Gear: Breeches to Rare, then the Charmstone",
+      "summary": "Four of six pieces are Rare. Raising the last two adds +4.25% Attack and Defense to Infantry, then Cavalry, and by a guide completes the six-piece Rare set (+3% Attack for all troops).",
+      "why": "Two guides give the order Infantry, Archers, Cavalry and say to keep the pieces even. The Infantry legs (Plain Breeches) and the Cavalry amulet (Charmstone) are the last Uncommon pieces, at +12.75% against +17.00% for a Rare piece. A guide says three pieces of one tier give all troops a Defense bonus and six an Attack bonus: +2% at the green tier, +3% at the blue one. You should have the blue Defense bonus already; the blue Attack bonus needs all six. The material check on 17 Dec changed this card to waiting: you are 3,749 Satin and 58 Threads short for the first piece.",
+      "changes": [
+        {
+          "where": "Legs (Infantry)",
+          "before": [
+            "Plain Breeches, Uncommon 1-Star, +12.75%"
+          ],
+          "after": [
+            "Rare, +17.00%"
+          ]
+        },
+        {
+          "where": "Amulet (Cavalry)",
+          "before": [
+            "Charmstone, Uncommon 1-Star, +12.75%"
+          ],
+          "after": [
+            "Rare, +17.00%"
+          ]
+        }
+      ],
+      "steps": [
+        "Save Satin and Gilded Threads; the Threads are the tighter limit.",
+        "At 7,000 and 70: raise the Plain Breeches to Rare, then the Charmstone.",
+        "Do not star the four Rare pieces before both are done."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: four Rare pieces at +17.00%, two Uncommon 1-Star at +12.75%",
+        "heaven-guardian.com Governor Gear guide (1 Dec 2026): three- and six-piece bonuses",
+        "kingshotguides.com gear priority guide (May 2025): Infantry, Archers, Cavalry, kept even",
+        "profile.md Upgrade materials, 17 Dec: Satin 3,251, Gilded Threads 12",
+        "kingshot.net Governor Gear table: Rare 0-star 7K Satin, 70 Threads, 408K power, 17.00% (power and bonus match your screens)"
+      ],
+      "cost": "7,000 Satin and 70 Gilded Threads for each piece (kingshot.net table)",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the pieces and their stats. Inferred: that the guide's blue tier is Rare (your Rare icons are blue). Unverified: the set bonuses.",
+      "ready": false,
+      "waitingFor": "Governor Gear materials: one Rare step costs 7,000 Satin and 70 Gilded Threads (guide); you have 3,251 and 12 (17 Dec)."
     }
   ],
   "features": [
@@ -700,10 +783,11 @@
         "day": 55
       },
       "state": "Active",
-      "hasData": false,
-      "source": null,
+      "hasData": true,
+      "source": "profile.md",
       "asOf": null,
-      "note": "Pets live in the Beast Cage; the pet skills and stats have not been read. 1.47K pet food in the backpack (17 Dec)."
+      "note": "Five pets read on 17 Dec: Squads' Attack and Defense +32.21% in all. Four wait at an Advance step.",
+      "section": "^Pets$"
     },
     {
       "name": "Alliance",
