@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards: the construction speedups are used on 18 Dec after all (owner, 17 Dec); the KvK, Town Center 26 and charm
+  cards follow. `CLAUDE.md` and `learned.md`: the exception to the save list.
 - `data/manual.json` cards, after the 17 Dec advice: the construction speedups wait for KvK (28 Dec) instead of 18 Dec; new cards for the
   KvK preparation days, Town Center 26 and Tier 9 troops, Bear Hunt with almost only Archers, and hero gear. Charms, Quinn's 5-Star,
   Taming Marks and the Cheetah wait for their KvK day. Corrected: general shards do not score, so Quinn gives 87,840 points, not 122,000.
