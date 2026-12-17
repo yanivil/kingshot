@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards, after the 17 Dec advice: the construction speedups wait for KvK (28 Dec) instead of 18 Dec; new cards for the
+  KvK preparation days, Town Center 26 and Tier 9 troops, Bear Hunt with almost only Archers, and hero gear. Charms, Quinn's 5-Star,
+  Taming Marks and the Cheetah wait for their KvK day. Corrected: general shards do not score, so Quinn gives 87,840 points, not 122,000.
 - Second KvK: preparation 28 Dec – 1 Jan, battle 2 Jan (an experienced player in the kingdom and the event calendar, 17 Dec,
   Unverified). `profile.md`: server timeline read again (Day 89), passed November rows removed. `learned.md`: section 2c, that
   player's advice and what scores on each preparation day. `play_tasks.md` and `CLAUDE.md`: the save list applies again.

@@ -132,67 +132,136 @@
   },
   "recommendations": [
     {
-      "id": "sg-stage5-construction-speedups",
+      "id": "kvk-construction-speedups",
       "priority": 2,
       "type": "Events",
-      "what": "18 Dec: use the construction speedups on Town Center 25",
-      "summary": "By a guide, stage 5 gives 30 points per speedup minute. Your construction and general speedups (51 h 48 min) score about 93,200 and leave about 4 h 43 min of the upgrade.",
-      "why": "You want to use all your speedups on construction (17 Dec). Strongest Governor stage 5 runs on 18 Dec (UTC); a guide lists 30 points for each speedup minute used that day. Town Center 25 had 2 days 22 h 5 min left on 17 Dec at 10:26 UTC, so about 56 h 31 min will be left at 00:00 UTC. You have 2 days 2 h 8 min of construction speedups and 1 h 40 min of general ones (20 h 45 min that morning): 3,108 minutes, 93,240 points. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
+      "what": "Keep the construction speedups for KvK, 28 Dec",
+      "summary": "This replaces \"use them all on 18 Dec\". By a guide they score the same 30 points a minute on 28 Dec, for your kingdom. On 18 Dec use only enough for the first reward.",
+      "why": "You want to use all your speedups on construction. They finish the same hours of building on either day, so waiting costs only an earlier Town Center 25: it finishes by itself at about 08:30 UTC on 20 Dec, against 18 Dec with the speedups. On 28 Dec the next KvK starts preparing with City Construction, and the same minutes then also count for the kingdom. You have 2 days 2 h 8 min of construction and 1 h 40 min of general speedups: 3,108 minutes, 93,240 points. If 5 h 17 min go to the first reward on 18 Dec, 2,791 minutes are left, 83,730 points. The personal chests of that day are at 30,000, 100,000 and 200,000. An experienced player in the kingdom advises the same: only the first rewards in other events, the rest for KvK.",
       "steps": [
-        "After 00:00 UTC on 18 Dec (02:00 Israel time), open Events → Strongest Governor and check the list icon: speedups should score in stage 5.",
-        "If they do, use all construction speedups on the Town Center, then the general ones. No gems.",
-        "If they do not, keep them for a stage that lists them.",
-        "Building Queue 1 is idle: start any upgrade there now."
+        "18 Dec, from 02:00 Israel time: open Events → Strongest Governor and read stage 5's first target.",
+        "If it is 9,500 as in stage 4, use 5 h 17 min of construction speedups on the Town Center, then stop.",
+        "Let Town Center 25 finish by itself, then keep a long upgrade running.",
+        "28 Dec, from 02:00 Israel time: use the construction and general speedups on that upgrade."
       ],
       "evidence": [
-        "profile.md, 17 Dec 10:25 UTC: construction speedups 2 days 2 h 8 min, general 1 h 40 min; Town Center 25 upgrading; Building Queue 1 idle",
-        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 5, 30 points per minute of construction, research or training speedup"
+        "profile.md, 17 Dec 10:25 UTC: construction speedups 2 days 2 h 8 min, general 1 h 40 min; Town Center 25 had 2 days 22 h 5 min left",
+        "profile.md Events, 17 Dec: 9,500 was the first target of stage 4",
+        "profile.md Server timeline, 17 Dec: KvK preparation 28 Dec – 1 Jan, battle 2 Jan (Unverified)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
-      "cost": "All construction (2 days 2 h 8 min) and general (1 h 40 min) speedups",
+      "cost": "About 5 h on 18 Dec; the rest on 28 Dec",
       "confidence": [
         "Verified",
         "Inferred",
         "Unverified"
       ],
       "heroes": [],
-      "note": "Verified: the speedups, the upgrade and the idle queue. Inferred: the time left on 18 Dec. Unverified: the stage 5 scoring (a 2025 guide), and that general speedups score too. Keep the speedups if the alliance is already saving for another KvK."
+      "note": "Verified: the speedups and the upgrade. Inferred: the finish time, without alliance help. Unverified: the KvK date, the points, and that stage 5 has the same first target as stage 4."
     },
     {
-      "id": "quinn-5-star",
-      "priority": 4,
-      "type": "Heroes",
-      "what": "20 Dec: Quinn to 5-Star with 28 general shards",
-      "summary": "Quinn has 72 of 100 shards for the last step, and you have 31 general Epic shards. On 20 Dec each Epic shard used also scores 1,220 Strongest Governor points, by a guide.",
-      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, in both Arena squads (the attack squad as of 21 Nov), Barricade 1, the Guard Station and Governor 1 (Go1). 72 of Quinn's shards and 28 general Epic shards make 100. The other choice, Howard (85 / 100), gives one tier, not a full star. Stage 7, Hero Development, is on 20 Dec; a guide lists 1,220 points for each Epic shard used, so 100 shards would score 122,000.",
+      "id": "tc26-tier9",
+      "priority": 3,
+      "type": "City",
+      "what": "Town Center 26 next, for Tier 9 troops",
+      "summary": "Better troops are worth more than research, says an experienced player. By guides T9 needs Town Center 26 and a Lv 26 camp; Town Center 26 needs Embassy 25 and Range 25.",
+      "why": "All your troops are Tier 8. By the guide's tables a camp trains Tier 9 at Lv 26 and Tier 10 at Lv 30, and each needs the Town Center at the same level. Town Center 26 costs 100M bread, 100M wood, 21M stone and 5.2M iron; you have 1.28B, 1.29B, 260M and 80M with the items. Town Center 26 to 30 take about 149 days at the base speed, so Tier 9 is the goal for now and Tier 10 a long one. Research can go on in its own queue; the speedups go to buildings.",
       "steps": [
-        "On 20 Dec (from 02:00 Israel time) open Events → Strongest Governor and check that Epic shards score.",
-        "Heroes → Quinn → the arrow beside the stars: check that 28 general shards fill the bar to 100 / 100.",
-        "Redeem 28, then Ascend."
+        "Now: Building Queue 1 is idle. Open the Range and, if it is below Lv 24, upgrade it.",
+        "After Town Center 25 (about 20 Dec): Embassy to 25 and Range to 25, one in each queue.",
+        "Then Town Center 26, so that it is running on 28 Dec for the speedups.",
+        "After it: the Range to 26 first, for Tier 9 Archers."
       ],
       "evidence": [
-        "profile.md Upgrade materials, 17 Dec: 31 general Epic shards",
-        "hero.md, 17 Dec: Quinn 4-Star Tier 5, 72 shards; a 4-Star step cost 100 on 17 Nov",
-        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 7, 1,220 points for each Epic shard"
+        "troops.md, 17 Dec: 294,552 troops, all Tier 8",
+        "profile.md, 17 Dec: Building Queue 1 idle; stock of bread, wood, stone and iron",
+        "kingshotguide.org Barracks and Town Center tables",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
-      "cost": "72 Quinn shards and 28 of 31 general Epic shards",
+      "cost": "Town Center 26: 100M bread, 100M wood, 21M stone, 5.2M iron (guide)",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: troops, queue and stock. Inferred: that the Range follows the Barracks table. Unverified: the levels, costs and times. The Range's and Embassy's levels have not been read."
+    },
+    {
+      "id": "bear-hunt-archers",
+      "priority": 5,
+      "type": "Formations",
+      "what": "Bear Hunt: 1,000 / 5,000 and the rest Archers",
+      "summary": "An experienced player sends almost only Archers, and most guides give 80–94%. Use Bea for your own rally; in someone else's, put Chenko in the first slot, not Jabel.",
+      "why": "Bea has 10 / 20 / 70. The player uses 1,000 Infantry and 5,000 Cavalry and fills the rest with Archers; guides list 10 / 10 / 80, 5 / 5 / 90 and 1 / 10 / 89 (one calculator gives 3 / 27 / 70). Your 93,559 Archers nearly fill the 99,750 march. In your own rally all three heroes count, so Jabel, Zoe and Quinn stay. When you join a rally only the first hero's first skill counts: Jabel's is Rally Flag, which only cuts damage taken. Chenko (Lethality +20%), Yeonwoo (Lethality +20%) and Amane (Attack +20%) are on the player's list.",
+      "changes": [
+        {
+          "where": "Tab 7 (Bea)",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [
+                "Jabel",
+                "Zoe",
+                "Quinn"
+              ],
+              "after": [
+                "Jabel",
+                "Zoe",
+                "Quinn"
+              ]
+            },
+            {
+              "label": "Troops",
+              "before": [
+                "9,975 Infantry",
+                "19,950 Cavalry",
+                "69,825 Archers"
+              ],
+              "after": [
+                "1,000 Infantry",
+                "5,000 Cavalry",
+                "93,559 Archers"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Avatar → Squad → Formations → tab 7: 1,000 Infantry, 5,000 Cavalry, then all Archers. Save by quantity as Bea.",
+        "Joining another Bear rally: Chenko first; then Yeonwoo, then Amane, for a second and third one.",
+        "Bea takes all your Archers. To join others as well, send Bea with fewer, so each march has some."
+      ],
+      "evidence": [
+        "troops.md, 17 Dec: Bea 9,975 / 19,950 / 69,825; 93,559 Archers",
+        "hero.md, 17 Dec: first march skills of Jabel, Chenko, Yeonwoo and Amane",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)",
+        "Bear Hunt guides of kingshotguide.org and kingshotmastery.com"
+      ],
+      "cost": "None",
       "confidence": [
         "Verified",
         "Inferred",
         "Unverified"
       ],
       "heroes": [
+        "Jabel",
+        "Zoe",
         "Quinn",
-        "Howard"
+        "Chenko",
+        "Yeonwoo",
+        "Amane"
       ],
-      "note": "Verified: the shards and stars. Inferred: 100 shards for the last step, and that one general shard counts as one. Unverified: the points."
+      "note": "Verified: the squad, troops and skills. Unverified: the ratio and the first-hero rule. Not tested in a Bear Hunt."
     },
     {
       "id": "defense-preset-tab8",
-      "priority": 5,
+      "priority": 6,
       "type": "Formations",
       "what": "Save a defense march in the empty tab 8",
       "summary": "For reinforcing an ally's city or holding a building: Howard, Gordon and Quinn cut the damage you take and add Health. Guides give 60 / 20 / 20 for defense; all your squads are for attack.",
-      "why": "Your six squads attack or hunt. Howard (16% less damage taken, 16% less enemy Attack), Quinn (16% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 60,100 + 13,190 + 13,190 + 13,230 = 99,710.",
+      "why": "Your six squads attack or hunt. Howard (16% less damage taken, 16% less enemy Attack), Quinn (16% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 60,100 + 13,190 + 13,190 + 13,230 = 99,710. An experienced player names Howard, with Saul, Gordon and Hilde, for the first slot when you reinforce a building, where only that hero counts.",
       "changes": [
         {
           "where": "Tab 8 (defense)",
@@ -226,7 +295,8 @@
       "evidence": [
         "troops.md, 17 Dec: tab 8 empty; 107,728 Infantry",
         "hero.md, 17 Dec: march skills of Howard, Gordon and Quinn",
-        "kingshotguides.com troop setup guide (Aug 2025): 60 / 20 / 20 for defense"
+        "kingshotguides.com troop setup guide (Aug 2025): 60 / 20 / 20 for defense",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
       "cost": "None",
       "confidence": [
@@ -242,20 +312,121 @@
       "note": "Verified: skills and the empty tab. Inferred: the capacity. Unverified: the ratio. Its heroes are also in Te1, Te2, Go1 and Go2, so it goes out instead of them."
     },
     {
-      "id": "taming-marks-cheetah",
-      "priority": 5,
-      "type": "Pets",
-      "what": "20 Dec: use the Taming Marks on the Cheetah",
-      "summary": "The Cheetah's refined stats average 3.89% of a possible 6.03%. By a guide your 13 Common and 1 Advanced marks also score about 29,950 Strongest Governor points that day.",
-      "why": "Refining raises a pet's Lethality and Health for all marches. The Cheetah has both the highest limit (6.03%) and the most room; its Infantry Health (3.22%) and Archer Lethality (3.53%) are the lowest. A guide lists 1,150 points for a Common mark and 15,000 for an Advanced one in stage 7, Hero Development, on 20 Dec: 13 × 1,150 + 15,000 = 29,950.",
+      "id": "kvk-prep-plan",
+      "priority": 7,
+      "type": "Events",
+      "ready": false,
+      "waitingFor": "28 Dec, 00:00 UTC (02:00 Israel time), when KvK preparation starts.",
+      "what": "KvK prep: what to use on each day",
+      "summary": "28 Dec speedups and charms; 29 Dec Quinn's shards; 30 Dec Taming Marks and charms; 31 Dec charms and Archer training; 1 Jan gear and Forgehammers.",
+      "why": "Each preparation day scores other items, so an item used on the wrong day is lost for your chests and for the kingdom. By the guide's points your stock can reach the last chest on 28, 30 and 31 Dec, mostly with first-level charms, the first on 29 Dec and, if the gear materials are there, the second on 1 Jan.",
       "steps": [
-        "On 20 Dec check that Taming Marks score in stage 7.",
-        "Beast Cage → Cheetah → Refine: use the Advanced mark, then the 13 Common marks.",
+        "28 Dec (last chest 200,000): construction and general speedups, about 83,700; 5 charms to Lv 1, 218,750; Intel Missions, 6,000 each.",
+        "29 Dec (first chest 40,000): Quinn's 72 own shards, 87,840. Keep gathering all day.",
+        "30 Dec (last chest 300,000): 7 charms to Lv 1, 306,250; Taming Marks, 29,950; Intel Missions.",
+        "31 Dec (last chest 300,000): 6 charms to Lv 1, 262,500; 1,072 Tier 8 Archers, 37,520, with the training speedups.",
+        "1 Jan (second chest 130,000): Breeches to Rare, 108,000; 2 Forgehammers, 8,000; Intel Missions, 6,000 each.",
+        "Leave the 16:00 UTC Intel Missions of 27, 29 and 31 Dec for after the reset."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: speedups and upgrade materials",
+        "profile.md Server timeline, 17 Dec: KvK preparation 28 Dec – 1 Jan, battle 2 Jan (Unverified)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
+        "kingshotguide.org: score of each charm level and gear step, and the charm costs"
+      ],
+      "cost": "See the cards of each item",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Quinn"
+      ],
+      "note": "Verified: your stock. Inferred: the sums. Unverified: the dates and points. Look at the event's own list each day first; if the alliance gives another plan, follow the alliance."
+    },
+    {
+      "id": "charms-tc25",
+      "priority": 8,
+      "type": "Gear",
+      "ready": false,
+      "waitingFor": "Town Center 25 (about 20 Dec), which opens the charms by guides, and 28 Dec, KvK preparation day 1.",
+      "what": "Governor Charms: wait for KvK, Archers first",
+      "summary": "By guides all 18 charms reach Lv 1 for 90 Guides and 90 Designs, and each scores 43,750 KvK points. Raise 5 on 28 Dec, 7 on 30 Dec and 6 on 31 Dec.",
+      "why": "Charms add Lethality and Health, and a charm's first level gives the most (+9% by the tables). It adds 625 score at 70 points each: 43,750 points, so 5, 7 and 6 charms nearly reach the last chest of those three days alone or with the other items. The order follows the experienced player: Archers, Infantry, Cavalry. After that 291 and 175 are left: two Archer charms to Lv 3 cost 200 and 110 and add 8,750 score, 612,500 points more.",
+      "steps": [
+        "When Town Center 25 opens the charms, do not raise any yet.",
+        "28 Dec: raise one Archer charm to Lv 1 and check that your points rise by 43,750. Then 4 more Archer charms.",
+        "30 Dec: the last Archer charm and 6 Infantry charms.",
+        "31 Dec: 6 Cavalry charms, then Lv 2 and Lv 3 on two Archer charms."
+      ],
+      "evidence": [
+        "profile.md Upgrade materials, 17 Dec: 265 and 381 (names read from the icons)",
+        "profile.md Events, 17 Dec: 70 points for each point of charm score (Strongest Governor, in the game)",
+        "kingshotguide.org and kingshotmastery.com charm tables: Lv 1 costs 5 and 5, Lv 2 40 and 15, Lv 3 60 and 40",
+        "kingshotguide.org KvK guide: 625, 1,250 and 3,125 score",
+        "profile.md Server timeline, 17 Dec: KvK preparation 28 Dec – 1 Jan, battle 2 Jan (Unverified)",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
+      ],
+      "cost": "90 Charm Guides and 90 Charm Designs; 200 and 110 more for two charms to Lv 3",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: the stock and the 70 points. Inferred: the sums and the item names. Unverified: the unlock level, costs, scores and dates; a piece may have to be worn for its charms to open."
+    },
+    {
+      "id": "quinn-5-star",
+      "priority": 9,
+      "type": "Heroes",
+      "what": "29 Dec: Quinn to 5-Star with 28 general shards",
+      "summary": "Quinn needs 28 general shards beside the 72 owned; you have 31. By a guide the 72 score 87,840 KvK points on 29 Dec; the general ones do not count.",
+      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, and is your Archer in Governor 1, Bear Hunt and both Arena squads (the attack squad as of 21 Nov). The experienced player puts Archers first. 72 of Quinn's shards and 28 general Epic shards make 100. Howard (85 / 100) gives one tier, not a full star. This card said 20 Dec and 122,000 points before; the newer guide counts only the hero's own shards, 72 × 1,220 = 87,840.",
+      "steps": [
+        "29 Dec, from 02:00 Israel time: check in the event that Epic shards score.",
+        "Heroes → Quinn → the arrow beside the stars: check that 28 general shards fill the bar to 100 / 100.",
+        "Redeem 28, then Ascend."
+      ],
+      "evidence": [
+        "profile.md Upgrade materials, 17 Dec: 31 general Epic shards",
+        "hero.md, 17 Dec: Quinn 4-Star Tier 5, 72 shards; a 4-Star step cost 100 on 17 Nov",
+        "profile.md Server timeline, 17 Dec: KvK preparation 28 Dec – 1 Jan, battle 2 Jan (Unverified)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
+      ],
+      "cost": "72 Quinn shards and 28 of 31 general Epic shards",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Quinn",
+        "Howard"
+      ],
+      "note": "Verified: the shards and stars. Inferred: 100 shards for the last step. Unverified: the date and the points. If you need Quinn stronger sooner, 20 Dec (Strongest Governor stage 7) gives the same points for yourself only.",
+      "ready": false,
+      "waitingFor": "29 Dec, KvK preparation day 2. Hero shards are on the alliance's KvK save list."
+    },
+    {
+      "id": "taming-marks-cheetah",
+      "priority": 10,
+      "type": "Pets",
+      "what": "30 Dec: use the Taming Marks on the Cheetah",
+      "summary": "The Cheetah's refined stats average 3.89% of a possible 6.03%. By a guide your 13 Common marks and 1 Advanced mark score 29,950 KvK points on 30 Dec.",
+      "why": "Refining raises a pet's Lethality and Health for all marches. The Cheetah has both the highest limit (6.03%) and the most room; its Infantry Health (3.22%) and Archer Lethality (3.53%) are the lowest. The guide lists 1,150 points for a Common mark and 15,000 for an Advanced one on day 3, Pet Training: 13 × 1,150 + 15,000 = 29,950. The experienced player also says to save the refining items for KvK.",
+      "steps": [
+        "On 30 Dec check that Taming Marks score.",
+        "Beast Cage → Cheetah → Refine: use the Advanced mark, then the Common ones.",
         "If a refine offers lower values, keep the old ones."
       ],
       "evidence": [
         "profile.md Pets, 17 Dec: refined stats; 13 Common and 1 Advanced Taming Marks",
-        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 7 points"
+        "profile.md Server timeline, 17 Dec: KvK preparation 28 Dec – 1 Jan, battle 2 Jan (Unverified)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
       "cost": "13 Common and 1 Advanced Taming Marks",
       "confidence": [
@@ -263,25 +434,28 @@
         "Unverified"
       ],
       "heroes": [],
-      "note": "Verified: the stats and the marks. Unverified: the points. Not seen: whether a refine can lower a stat. Taming Marks were on the list for the first KvK; keep them if the alliance is saving again."
+      "note": "Verified: the stats and the marks. Unverified: the date and the points. Not seen: whether a refine can lower a stat.",
+      "ready": false,
+      "waitingFor": "30 Dec, KvK preparation day 3. Taming Marks are on the save list."
     },
     {
       "id": "cheetah-advance",
-      "priority": 6,
+      "priority": 11,
       "type": "Pets",
       "ready": false,
-      "waitingFor": "2 more Nutrient Potions: 18 of 20 (17 Dec). Growth Manuals are enough, 142 of 100.",
+      "waitingFor": "2 more Nutrient Potions, 18 of 20 (17 Dec), and 30 Dec, when pet advancement scores in KvK preparation.",
       "what": "Pets: advance the Cheetah first",
       "summary": "By a guide it needs 100 Growth Manuals and 20 Nutrient Potions; you have 142 and 18. The Cheetah then finds 350 Pet Food a day instead of 300, and can level past 40.",
       "why": "All pets except the Lynx are waiting at an Advance step, and 18 potions pay for none: Cheetah and Moose need 20, Bison and Gray Wolf 30 and 10 Promotion Medallions, which you do not have. The Cheetah has the most to gain: its skill feeds the other pets, its refined stats go up to 6.03% (the best of your five), and another guide says to raise it until the Lion arrives. The Moose comes after it; guides name it as the Lion's requirement at Lv 15, and yours is Lv 40.",
       "steps": [
         "Keep the 142 Growth Manuals and 18 Nutrient Potions for the Cheetah.",
-        "At 20 potions: paw icon → Beast Cage → Cheetah → Advance.",
+        "With 20 potions, on 30 Dec: paw icon → Beast Cage → Cheetah → Advance.",
         "Use the Cheetah's skill every day (23 h cooldown)."
       ],
       "evidence": [
         "profile.md Pets and Upgrade materials, 17 Dec",
-        "kingshotguide.org Cheetah page: 40 → 41 costs 100 Growth Manuals and 20 Nutrient Potions; 350 Pet Food at skill Lv 4"
+        "kingshotguide.org Cheetah page: 40 → 41 costs 100 Growth Manuals and 20 Nutrient Potions; 350 Pet Food at skill Lv 4",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day"
       ],
       "cost": "100 Growth Manuals and 20 Nutrient Potions",
       "confidence": [
@@ -293,7 +467,7 @@
     },
     {
       "id": "drill-slot10-fahd",
-      "priority": 7,
+      "priority": 12,
       "type": "Heroes",
       "ready": false,
       "waitingFor": "Town Center 25 (3 days 9 min left on 17 Dec, 08:21 UTC), which opens Drill Camp slot 10.",
@@ -329,13 +503,13 @@
     },
     {
       "id": "drill-xp-chenko-olive-74",
-      "priority": 8,
+      "priority": 13,
       "type": "Heroes",
       "ready": false,
       "waitingFor": "About 2.2M Hero XP for Chenko and Olive; 190.23K in stock (17 Dec).",
       "what": "Hero XP: Chenko and Olive to Lv 74",
       "summary": "They are the two lowest Drill Camp instructors (Lv 73). When both reach 74, the 9 heroes in the camp, Zoe, Howard and Gordon among them, rise to 74 for free.",
-      "why": "Drill Camp on 17 Dec: instructors Jabel 74, Quinn 74, Diana 74, Chenko 73 and Olive 73, so the Level Minimum is 73 and the 9 slotted heroes are Lv 73. They auto-level to the lowest instructor, so two levels of XP give 11 heroes a level. One level costs 1.1M (Upgrade buttons of Chenko and Olive). Lv 74 is the cap until Town Center 25, which is upgrading now (3 days left on 17 Dec) and also opens Drill Camp slot 10.",
+      "why": "Drill Camp on 17 Dec: instructors Jabel 74, Quinn 74, Diana 74, Chenko 73 and Olive 73, so the Level Minimum is 73 and the 9 slotted heroes are Lv 73. They auto-level to the lowest instructor, so two levels of XP give 11 heroes a level. One level costs 1.1M (Upgrade buttons of Chenko and Olive). Lv 74 is the cap until Town Center 25, which is upgrading now (3 days left on 17 Dec) and also opens Drill Camp slot 10. The experienced player says not to spread Hero XP; these two levels do not, because they lift Zoe and the whole camp.",
       "steps": [
         "Save Hero XP for Chenko and Olive until both can reach Lv 74.",
         "Then check Heroes → Drill Camp: the Level Minimum should read 74."
@@ -356,64 +530,12 @@
       "note": "Verified: instructor levels, level cost and XP stock."
     },
     {
-      "id": "gems-gen3",
-      "priority": 9,
-      "type": "Events",
-      "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 11,829 (4,629 and 7,200 in items, 17 Dec).",
-      "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "A guide calls Petra the hero to save for. You have 11,829 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 10,671 more are needed.",
-      "why": "You have 4,629 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
-      "steps": [
-        "Do not spin the Roulette now; leave the gem items in the Backpack.",
-        "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
-      ],
-      "evidence": [
-        "profile.md, 17 Dec: 4,629 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
-        "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
-        "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120"
-      ],
-      "cost": "None (saving)",
-      "confidence": [
-        "Verified",
-        "Unverified"
-      ],
-      "heroes": [],
-      "note": "Verified: your gems. Unverified: the date, the prices and Petra's value (guides). The other view: Roulette shards for Zoe, whom a guide wants at 4 stars."
-    },
-    {
-      "id": "charms-tc25",
-      "priority": 10,
-      "type": "Gear",
-      "ready": false,
-      "waitingFor": "Town Center 25, which unlocks Governor Charms by guides.",
-      "what": "Governor Charms: Infantry first, all kept even",
-      "summary": "Charms unlock at Town Center 25 and add Lethality and Health. Guides say Infantry, then Archers, then Cavalry, raising all 18 evenly.",
-      "why": "The charms guide says they unlock at Town Center 25, six for each troop type, and to keep their levels even rather than push a few. Strongest Governor's list on 17 Dec shows 70 points for each point of charm score in Combat Training, so upgrades made during such a stage also score.",
-      "steps": [
-        "After Town Center 25, open a Governor Gear piece and look for the charm slots.",
-        "Raise the Infantry charms first, then Archers, then Cavalry, one level at a time.",
-        "If a Strongest Governor stage that lists charms is near, wait for it."
-      ],
-      "evidence": [
-        "kingshotguides.com Governor Charms guide (Jun 2025)",
-        "profile.md Events, 17 Dec: 70 points for each point of Governor Charm score in stage 4"
-      ],
-      "cost": "Charm Designs 265 and Charm Guides 381 in stock (17 Dec, names from the icons)",
-      "confidence": [
-        "Verified",
-        "Unverified"
-      ],
-      "heroes": [],
-      "note": "Verified: the event points. Unverified: the unlock level and the order (guide)."
-    },
-    {
       "id": "gear-legs-amulet-rare",
-      "priority": 11,
+      "priority": 14,
       "type": "Gear",
       "what": "Governor Gear: Breeches to Rare, then the Charmstone",
       "summary": "Four of six pieces are Rare. Raising the last two adds +4.25% Attack and Defense to Infantry, then Cavalry, and by a guide completes the six-piece Rare set (+3% Attack for all troops).",
-      "why": "Two guides give the order Infantry, Archers, Cavalry and say to keep the pieces even. The Infantry legs (Plain Breeches) and the Cavalry amulet (Charmstone) are the last Uncommon pieces, at +12.75% against +17.00% for a Rare piece. A guide says three pieces of one tier give all troops a Defense bonus and six an Attack bonus: +2% at the green tier, +3% at the blue one. You should have the blue Defense bonus already; the blue Attack bonus needs all six. The material check on 17 Dec changed this card to waiting: you are 3,749 Satin and 58 Threads short for the first piece.",
+      "why": "Two guides give the order Infantry, Archers, Cavalry and say to keep the pieces even. The Infantry legs (Plain Breeches) and the Cavalry amulet (Charmstone) are the last Uncommon pieces, at +12.75% against +17.00% for a Rare piece. A guide says three pieces of one tier give all troops a Defense bonus and six an Attack bonus: +2% at the green tier, +3% at the blue one. You should have the blue Defense bonus already; the blue Attack bonus needs all six. The material check on 17 Dec changed this card to waiting: you are 3,749 Satin and 58 Threads short for the first piece. The experienced player confirms the three-piece Defense and six-piece Attack bonus and puts Archers first, then Infantry: both Archer pieces are already Rare, so the Infantry legs are next. If the materials are there before 1 Jan, wait: gear scores on that KvK day, 3,000 × 36 = 108,000 points for a Rare step by guides.",
       "changes": [
         {
           "where": "Legs (Infantry)",
@@ -444,7 +566,9 @@
         "heaven-guardian.com Governor Gear guide (1 Dec 2026): three- and six-piece bonuses",
         "kingshotguides.com gear priority guide (May 2025): Infantry, Archers, Cavalry, kept even",
         "profile.md Upgrade materials, 17 Dec: Satin 3,251, Gilded Threads 12",
-        "kingshot.net Governor Gear table: Rare 0-star 7K Satin, 70 Threads, 408K power, 17.00% (power and bonus match your screens)"
+        "kingshot.net Governor Gear table: Rare 0-star 7K Satin, 70 Threads, 408K power, 17.00% (power and bonus match your screens)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
       "cost": "7,000 Satin and 70 Gilded Threads for each piece (kingshot.net table)",
       "confidence": [
@@ -456,6 +580,66 @@
       "note": "Verified: the pieces and their stats. Inferred: that the guide's blue tier is Rare (your Rare icons are blue). Unverified: the set bonuses.",
       "ready": false,
       "waitingFor": "Governor Gear materials: one Rare step costs 7,000 Satin and 70 Gilded Threads (guide); you have 3,251 and 12 (17 Dec)."
+    },
+    {
+      "id": "gems-gen3",
+      "priority": 15,
+      "type": "Events",
+      "ready": false,
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 11,829 (4,629 and 7,200 in items, 17 Dec).",
+      "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
+      "summary": "A guide calls Petra the hero to save for. You have 11,829 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 10,671 more are needed.",
+      "why": "You have 4,629 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
+      "steps": [
+        "Do not spin the Roulette now; leave the gem items in the Backpack.",
+        "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
+      ],
+      "evidence": [
+        "profile.md, 17 Dec: 4,629 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
+        "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)",
+        "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day"
+      ],
+      "cost": "None (saving)",
+      "confidence": [
+        "Verified",
+        "Unverified"
+      ],
+      "heroes": [],
+      "note": "Verified: your gems. Unverified: the date, the prices and Petra's value (guides). The other view: Roulette shards for Zoe, whom a guide wants at 4 stars."
+    },
+    {
+      "id": "hero-gear-quinn",
+      "priority": 16,
+      "type": "Gear",
+      "ready": false,
+      "waitingFor": "The stock of hero gear XP has not been read. The 2 Forgehammers and the Mithril wait for KvK, 1 Jan.",
+      "what": "Hero gear: Quinn's helmet and boots first",
+      "summary": "Do not spread gear XP. Archer helmet and boots give the most in Bear Hunt: Quinn's are Epic +30. Then Zoe's armor and gauntlets, still Rare +30, for attacks on players.",
+      "why": "Helmet and boots carry a hero's Lethality: Quinn's gave +24.03% Archer Lethality on 17 Nov. An experienced player puts the Archer helmet and boots first for Bear Hunt and progress, and the Infantry chest and gloves first for the Arena and attacks on players. Until now Jabel's helmet and boots (+32) got the XP.",
+      "steps": [
+        "Put new gear XP into Quinn's Berserker's Faceplate and Berserker's Boots.",
+        "Then Zoe's Stonewall Shroud and Stonewall Gloves, or better pieces for them.",
+        "Keep the Forgehammers and the Mithril for KvK."
+      ],
+      "evidence": [
+        "hero.md, 17 Dec: Quinn's Faceplate and Boots Epic +30; Zoe's Shroud and Gloves Rare +30; Jabel's helmet and boots +32",
+        "profile.md Upgrade materials, 17 Dec: 2 Forgehammers, 1 Mithril",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
+      ],
+      "cost": null,
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Quinn",
+        "Zoe",
+        "Jabel"
+      ],
+      "note": "Verified: the pieces and levels. Inferred: that gear XP went to Jabel. Unverified: the order."
     }
   ],
   "features": [
