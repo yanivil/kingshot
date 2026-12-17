@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `data/manual.json` cards: squads in pairs (Terror 1 and 2, Beast 1 and 2, Governor) and one-hero gathering marches replace
+  the Att and Iron cards; Bear Hunt moves to tab 8 and Drill Camp slot 10 goes to Fahd. `learned.md`: why.
 - `hero.md`: Hero Stats panels of Zoe and Howard (17 Dec); the Att card now compares their march stats.
 - `profile.md`: new Pets section (five pets, 17 Dec) and upgrade materials from the Backpack; `hero.md`: shards and book counts.
   Cards: Quinn to 5-Star, Cheetah advance, Taming Marks; the gear card now waits for materials. `CLAUDE.md` and
