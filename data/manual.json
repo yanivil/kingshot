@@ -187,6 +187,71 @@
       "note": "Verified: troops, queue and stock. Inferred: that the Range follows the Barracks table. Unverified: the levels, costs and times. The Range's and Embassy's levels have not been read."
     },
     {
+      "id": "own-terror-rally-go1",
+      "priority": 4,
+      "type": "Formations",
+      "what": "Starting a Terror rally yourself: send Go1",
+      "summary": "Go1 (34.7M) is your strongest squad. In your own rally all three heroes count. Keep Te1 for joining, where only Chenko, in the first slot, counts.",
+      "why": "Te1 shows less power than the old Ter squad (32,364,716 against 33,616,466 on the morning of 17 Dec) because Jabel and Diana went to other squads. For joining it is still the better one: Ter had Diana first, whose first skill only saves stamina, while Chenko gives all squads +20% Lethality. A rally you start is different: by a guide the leader's three heroes and all their skills count, so Jabel, Zoe and Quinn do more than Chenko, Howard and Saul.",
+      "changes": [
+        {
+          "where": "Your own Terror rally",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [
+                "Chenko",
+                "Howard",
+                "Saul"
+              ],
+              "after": [
+                "Jabel",
+                "Zoe",
+                "Quinn"
+              ]
+            },
+            {
+              "label": "Troops",
+              "before": [
+                "49,835 Infantry",
+                "19,934 Cavalry",
+                "29,901 Archers"
+              ],
+              "after": [
+                "49,875 Infantry",
+                "19,950 Cavalry",
+                "29,925 Archers"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Starting a Terror rally: choose Go1 (tab 5).",
+        "Joining one: choose Te1, then Te2 for a second."
+      ],
+      "evidence": [
+        "troops.md, 17 Dec: Go1 34,721,548, Te1 32,364,716",
+        "Deploy screen, 17 Dec, before the change: Ter (Diana, Howard, Jabel) 33,616,466, Att (Jabel, Howard, Quinn) 34,098,617",
+        "hero.md, 17 Dec: march skills",
+        "An experienced player in the kingdom, 17 Dec (asked by the account owner): only the first hero counts when joining",
+        "Bear Hunt guides: a rally's leader brings all three heroes' skills"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Jabel",
+        "Zoe",
+        "Quinn",
+        "Chenko"
+      ],
+      "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes."
+    },
+    {
       "id": "bear-hunt-archers",
       "priority": 5,
       "type": "Formations",
