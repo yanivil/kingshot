@@ -131,6 +131,8 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - With a challenge left, Squad Settings shows the squad and its power. On 21 Nov the owner sent that screen: 3,682,672,
     exactly the sum of the five heroes' powers.
   - **Fight** starts a battle. Only the owner presses it.
+- **Finding the Arena:** it is the round building with a crown, right of the troop camps. In History a shield marks a defense and crossed swords
+  your own attack; the camera button plays the replay, then **Exit** (17 Dec).
 - **Squad power:** an Arena squad's power, attack or defense, is exactly the sum of its heroes' powers.
 - **Barricades:**
   - They fight only in Rebel Invasions: "Assigned hero will fight alongside the governor in Rebel Invasion."

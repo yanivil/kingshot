@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `troops.md`, `lineups.md`: Bear Hunt squad `Bea` saved again on 17 Dec with 1,000 / 5,000 / 93,750 at the owner's request; 296,191 troops; tab 8
+  is locked again.
+- `lineups.md`: Arena attack squad read from a replay on 17 Dec: Chenko and Howard in front, Jabel, Diana and Quinn behind, 4,512,072.
+- `profile.md`: power, gems (49), stamina, bread and queues of 17 Dec, 21:00 UTC. Cards: Bear Hunt card done; its rule for joining moved to the rally card.
 - `data/manual.json`: new card, start your own Terror rally with `Go1` and join with `Te1`; it explains why `Te1` shows less power than the old
   `Ter`.
 - `data/manual.json` cards: the construction speedups are used on 18 Dec after all (owner, 17 Dec); the KvK, Town Center 26 and charm

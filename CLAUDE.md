@@ -68,7 +68,7 @@ screenshot):
 | Town Center level and stats | The "Upgrade Town Center" quest bar (~468, 2661) | `profile.md` |
 | Heroes | Heroes (~381, 3042) → a hero. Tabs Stats (~265, 3042), Skills (~718, 3042), Gear (~1170, 3042); Hero Stats panel (~1232, 2777); promotion preview (~1232, 2309); next hero (~1335, 1966). Grey heroes at the end of the list are not recruited | `hero.md` |
 | Drill Camp | Heroes → **Drill Camp** | `data/manual.json` |
-| Arena defense, standing | The building with crowns → Arena of Glory → **Def. Lineup**. Never press Challenge (starts a battle); the attack squad has not been read | `lineups.md` |
+| Arena defense, standing | The building with crowns → Arena of Glory → **Def. Lineup**. The attack squad: **History** → the camera button of your own attack (crossed swords at the left), never the swords button. Never press Challenge or Save | `lineups.md` |
 | Guard Station | The building labelled "Guard Station" → City Defense | `lineups.md` |
 | Barricades 1 and 2 | Tap the wall gate (the arch between two square towers); each Barricade is a different gate | `lineups.md` |
 | Conquest stage | Conquest (~140, 3042). Never press Conquer or Claim | `profile.md` |
