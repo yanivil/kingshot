@@ -12,32 +12,33 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 | Attribute | Value | Details / In-Game Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Overall Account Power** | **26,245,592** | City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-11-30 |
+| **Overall Account Power** | **32,808,969** | City top bar, 17 Dec (the Governor Profile shows 32.8M); +6,563,377 since 30 Nov, which the screens read do not split (troops, gear, research and heroes; inferred). 26,245,592 on 30 Nov. Earlier: City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-12-17 |
 | **Kingdom / Server** | **#2508** | Home realm state (Governor Profile) | 2026-11-18 |
 | **Kingdom Opened** | **2026-09-20 14:45 UTC** | Server open date from the kingshotmastery.com Server Timeline (Unverified: a community tracker; the game shows no server day). The tracker showed **Day 62** on 20 Nov (UTC); the dashboard works the day out from this date, counting the opening day as Day 1 as the tracker does (inferred) | 2026-11-20 |
 | **Alliance** | **SPQ** | Primary allied faction (Governor Profile) | 2026-11-18 |
-| **Total Combat Kills** | **739,706** | Total enemy unit casualties inflicted (Governor Profile "Kills", 30 Nov; 736,458 on 21 Nov, 729,510 on 20 Nov, 700,694 on 18 Nov, 658,745 on 5 Nov, 592,690 on 27 Oct, 443,382 on 23 Oct) | 2026-11-30 |
-| **VIP Level** | **VIP 4** | Active Governor concierge tier (city top bar, 20 Nov; VIP 3 on 27 Oct) | 2026-11-20 |
-| **Stamina** | **59 / 200** | Governor hunting and expedition energy (the bar under the portrait on the Governor Profile, 30 Nov; 127 / 200 on 21 Nov, 20 / 200 on 20 Nov, 79 on the Backpack overview on the morning of 18 Nov, 103 / 200 the night before, 124 / 200 on 5 Nov) | 2026-11-30 |
+| **Total Combat Kills** | **777,624** | Total enemy unit casualties inflicted (Governor Profile "Kills", 17 Dec; 739,706 on 30 Nov, 736,458 on 21 Nov, 729,510 on 20 Nov, 700,694 on 18 Nov, 658,745 on 5 Nov, 592,690 on 27 Oct, 443,382 on 23 Oct) | 2026-12-17 |
+| **VIP Level** | **VIP 5** | City top bar, 17 Dec. Earlier, VIP 4: Active Governor concierge tier (city top bar, 20 Nov; VIP 3 on 27 Oct) | 2026-12-17 |
+| **Stamina** | **129 / 200** | The bar under the portrait on the Governor Profile, 17 Dec. Earlier, 59 / 200 on 30 Nov: Governor hunting and expedition energy (the bar under the portrait on the Governor Profile, 30 Nov; 127 / 200 on 21 Nov, 20 / 200 on 20 Nov, 79 on the Backpack overview on the morning of 18 Nov, 103 / 200 the night before, 124 / 200 on 5 Nov) | 2026-12-17 |
 | **Display Avatar / Skin** | **Saul** | Featured character model | 2026-10-23 |
-| **Governor Gear** | **6 / 6 Equipped** | 6 Uncommon pieces worn, four of them 1-Star (see "Governor Gear" below; one was 1-Star on 5 Nov); 3 / 6 on 27 Oct | 2026-11-18 |
+| **Governor Gear** | **6 / 6 Equipped** | 17 Dec: 4 Rare and 2 Uncommon (1-Star) pieces worn (see "Governor Gear" below). On 18 Nov: 6 Uncommon pieces worn, four of them 1-Star (see "Governor Gear" below; one was 1-Star on 5 Nov); 3 / 6 on 27 Oct | 2026-12-17 |
 | **Conquest Stage** | **339** | Current stage on the Conquest screen (stage 306 on 5 Nov) | 2026-11-18 |
 
 ### Governor Gear
 
-Read from the Governor Profile on 2026-11-18 by opening each piece: all six slots hold an Uncommon piece, and four are now
-1-Star (only the Plain Hood was on 5 Nov). On 2026-10-27 the crown, chest and ring slots showed a grey icon and no piece.
+Read from the Governor Profile on 2026-12-17 by opening each piece: four slots now hold a Rare piece (crown, chest, ring
+and weapon) and two an Uncommon 1-Star piece. On 2026-11-18 all six were Uncommon, four of them 1-Star; on 2026-10-27 the
+crown, chest and ring slots showed no piece.
 
 | Slot icon | Item | Rarity | Power | Gear Stats | Updated |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| **Crown** | **Plain Hood** | Uncommon (1-Star) | 306,000 | Cavalry Attack +12.75% / Cavalry Defense +12.75% | 2026-11-18 |
-| **Chest** | **Modest Cloak** | Uncommon (1-Star) | 306,000 | Infantry Attack +12.75% / Infantry Defense +12.75% (224,400 and +9.35% on 5 Nov, before its star) | 2026-11-18 |
-| **Ring** | **Oakheart Ring** | Uncommon (1-Star) | 306,000 | Archer Attack +12.75% / Archer Defense +12.75% (224,400 and +9.35% on 5 Nov) | 2026-11-18 |
-| **Amulet** | **Charmstone** | Uncommon | 224,400 | Cavalry Attack +9.35% / Cavalry Defense +9.35% | 2026-11-18 |
-| **Legs** | **Plain Breeches** | Uncommon (1-Star) | 306,000 | Infantry Attack +12.75% / Infantry Defense +12.75% (224,400 and +9.35% on 5 Nov) | 2026-11-18 |
-| **Weapon** | **Shortstaff** | Uncommon | 224,400 | Archer Attack +9.35% / Archer Defense +9.35% | 2026-11-18 |
+| **Crown** | **Pioneer's Wreath** | Rare | 408,000 | Cavalry Attack +17.00% / Cavalry Defense +17.00% (Plain Hood, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-17 |
+| **Chest** | **Pioneer's Garb** | Rare | 408,000 | Infantry Attack +17.00% / Infantry Defense +17.00% (Modest Cloak, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-17 |
+| **Ring** | **Ranger's Lament** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Oakheart Ring, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-17 |
+| **Amulet** | **Charmstone** | Uncommon (1-Star) | 306,000 | Cavalry Attack +12.75% / Cavalry Defense +12.75% (no star, 224,400 and +9.35% on 18 Nov) | 2026-12-17 |
+| **Legs** | **Plain Breeches** | Uncommon (1-Star) | 306,000 | Infantry Attack +12.75% / Infantry Defense +12.75% (the same on 18 Nov) | 2026-12-17 |
+| **Weapon** | **Pioneer's Quarterstaff** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Shortstaff, 224,400 and +9.35% on 18 Nov) | 2026-12-17 |
 
-Slot names are read from the icons (inferred). Totals: gear power 1,672,800 (4 × 306,000 + 2 × 224,400; 1,428,000 on 5 Nov); Cavalry Attack and Defense +22.10% (12.75% + 9.35%), Infantry +25.50% (12.75% + 12.75%; +18.70% on 5 Nov) and Archer +22.10% (12.75% + 9.35%; +18.70% on 5 Nov). Each star raised a piece from 224,400 to 306,000 power and from +9.35% to +12.75%, as the Plain Hood already showed. The 1-Star pieces show a star on their icon; the others show none. _(2026-11-18)_
+Slot names are read from the icons (inferred). Totals: gear power 2,244,000 (4 × 408,000 + 2 × 306,000; 1,672,800 on 18 Nov, 1,428,000 on 5 Nov); Attack and Defense of Cavalry, Infantry and Archer are +29.75% (17.00% + 12.75%) for Cavalry and Infantry and +34.00% (17.00% + 17.00%) for Archer (+22.10%, +25.50% and +22.10% on 18 Nov). A star raises an Uncommon piece from 224,400 to 306,000 power and from +9.35% to +12.75%; a Rare piece without a star has 408,000 and +17.00%. _(2026-12-17)_
 
 ## Town Center (TC) & Settlement Status
 
@@ -48,9 +49,9 @@ The Town Center represents the administrative heart of the settlement, governing
 * **Current Level:** **Level 24** (Governor Profile, 30 Nov: the building icon beside the power reads "Lv. 24", "Lv. 23" on 21 Nov; the quest bar now says "Upgrade Mill to Lv. 24 (23 / 24)" instead of "Upgrade Town Center to Lv. 24". When the upgrade finished was not seen. Level 23 on 18 Nov (Town Center screen), Level 22 on 27 Oct and 5 Nov). The Attack, Defense and Health below are the Level 23 values _(2026-11-30)_
 * **Upgrades:** Lv 20 → 21 (in progress on 23 Oct) and Lv 21 → 22 were both done by the 27 Oct screens; their finish dates were not shown _(2026-10-27)_
 * **Building Power:** **431,800** at Lv 20; Lv 21 adds +57,400 (Upgrade Bonus); the Lv 22 figure was not shown _(2026-10-23)_
-* **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-11-20)_
-* **Stored Food (Bread):** **212.0M** (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct) _(2026-11-30)_
-* **Free Gems:** **74,708** (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read _(2026-11-30)_
+* **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-12-17)_
+* **Stored Food (Bread):** **406.1M** (city top bar, 17 Dec. Earlier: 212.0M (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct)) _(2026-12-17)_
+* **Free Gems:** **10,389** (city top bar, 17 Dec; 64,319 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
 * **Stored Wood:** **209.2M** (Backpack, Overview: Resources & Speedups, 20 Nov: 731.38M in stock minus 522.20M in backpack items; the subtraction is inferred, as for bread, where 745.90M − 550.37M = 195.53M matches the city top bar's 195.5M. 164.1M on 18 Nov) _(2026-11-20)_
 * **Stored Stone:** **41.4M** (same screen, 20 Nov: 147.92M in stock minus 106.57M in items; inferred. 32.7M on 18 Nov) _(2026-11-20)_
 * **Stored Iron:** **9.12M** (same screen, 20 Nov: 36.88M in stock minus 27.76M in items; inferred. 6.98M on 18 Nov) _(2026-11-20)_

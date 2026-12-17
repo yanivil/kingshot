@@ -10,25 +10,25 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 ## Current Troop Inventory
 
-Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-11-21, after that day's King's Castle rallies: the header reads "119.0K/119.0K" and the three Elite counts add up to 119,096. The 150 Hardy (Tier V) troops of 20 Nov no longer show. Injured is **75,800 / 75,800**: the infirmary is full, and a System mail of 21 Nov 14:52 says "Max capacity reached for injured" (some troops were not saved). 33,458 injured were sent to heal earlier that day (21 h 12 min). Net Change is against the 20 Nov counts: −78,869 in all, from the castle rallies (inferred from the Wars mail: several "Rallied Attacker Defeat" and "Attacker Defeat" reports against the King's Castle on 21 Nov). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965); on 18 Nov 70,976 / 62,714 / 60,796 (194,486). _(2026-11-21)_
+Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-12-17: the header reads "292.7K/292.7K" and the six counts add up to 292,710, with **0 / 79,300 injured**. Besides the Elite units there are 75 Hardy Infantry, 75 Hardy Cavalry and 75 Hardy Archer (Tier V; not in the table, which lists one unit per branch). Net Change is against the 21 Nov counts (30,962 / 48,786 / 39,348, with 75,800 injured after the King's Castle rallies); the rise is healed and newly trained troops (inferred). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965). _(2026-12-17)_
 
 | Branch | Tier | Unit Name | Headcount | Distribution % | Status | Net Change | Updated |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **Infantry** | VIII | Elite Infantry | 30,962 | 26.0% | Troops Preview, 21 Nov (69,530 on 20 Nov) | −38,568 | 2026-11-21 |
-| **Cavalry** | VIII | Elite Cavalry | 48,786 | 41.0% | Troops Preview, 21 Nov (63,964 on 20 Nov) | −15,178 | 2026-11-21 |
-| **Marksmen** | VIII | Elite Archer | 39,348 | 33.0% | Troops Preview, 21 Nov (64,321 on 20 Nov) | −24,973 | 2026-11-21 |
-| **Total Military Force** | **VIII** | — | **119,096** | **100%** | **75,800 Injured** (Troops Preview: Injured 75,800 / 75,800, full) | −78,869 | 2026-11-21 |
+| **Infantry** | VIII | Elite Infantry | 105,861 | 36.2% | Troops Preview, 17 Dec (30,962 on 21 Nov) | +74,899 | 2026-12-17 |
+| **Cavalry** | VIII | Elite Cavalry | 93,165 | 31.8% | Troops Preview, 17 Dec (48,786 on 21 Nov) | +44,379 | 2026-12-17 |
+| **Marksmen** | VIII | Elite Archer | 93,459 | 31.9% | Troops Preview, 17 Dec (39,348 on 21 Nov) | +54,111 | 2026-12-17 |
+| **Total Military Force** | **VIII** | — | **292,710** | **100%** | **0 Injured** (Troops Preview: Injured 0 / 79,300); includes 225 Hardy (Tier V) troops | +173,614 | 2026-12-17 |
 
 ## Army Statistics & Facility Caps
 
 | Attribute | Value | Status / Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Total Standing Troops** | 119,096 | Troops Preview, "All" tab, 21 Nov: the three counts add up to 119,096 and the header reads "119.0K/119.0K" (197.9K/197.9K on 20 Nov, 194.4K/194.4K on 18 Nov, 134.9K/134.9K on 5 Nov). On 22 Oct the header read "1,278/98,409" with March Queue 2/4, which suggests the first number counts troops in town (inferred; the screen does not say) | 2026-11-21 |
+| **Total Standing Troops** | 292,710 | Troops Preview, "All" tab, 17 Dec: the six counts add up to 292,710 and the header reads "292.7K/292.7K" (119.0K on 21 Nov, 197.9K on 20 Nov, 194.4K on 18 Nov, 134.9K on 5 Nov) | 2026-12-17 |
 | **Single March Capacity** | 95,590 | Largest presets on the Deploy screen, 20 Nov (`Ter`: Diana Lv. 68, Howard Lv. 68, Jabel Lv. 69; `Att` the same size). Every preset is 56,600 plus its heroes' Troop Capacity exactly (`Ter` and `Att` 95,590, `Iro` and `Woo` 95,540, `Sto` 95,490, `Bre` 82,560 with two heroes); the base rose from 55,600 on 18 Nov, as the research bonus Troops Deployment Capacity rose by 1,000 (inferred). 94,540 on 18 Nov, 88,880 on 5 Nov, 79,275 on 24 Oct | 2026-11-20 |
-| **Available March Queues** | 4 / 4 | Shown as "March Queue 4/4" on the Troops Preview screen (21 Nov, as on 20 Nov, 18 Nov, 5 Nov and 24 Oct). With the 22 Oct reading of 2/4 (when most troops were not counted in town), this suggests the first number is free queues (inferred; the screen does not say) | 2026-11-21 |
-| **Infirmary Hospital Capacity** | 75,800 | **75,800 / 75,800 injured, full** (Troops Preview, 21 Nov; 0 / 75,800 on 20 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-11-21 |
+| **Available March Queues** | 4 / 4 | "March Queue 4/4" on the Troops Preview screen (17 Dec, as on every reading since 24 Oct; 2/4 on 22 Oct with most troops out, so the first number is free queues, inferred) | 2026-12-17 |
+| **Infirmary Hospital Capacity** | 79,300 | 0 / 79,300 injured (Troops Preview, 17 Dec; 75,800 / 75,800, full, on 21 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-12-17 |
 | **Overall Account Power** | Not recorded (kept in profile.md only, so this copy cannot fall behind) | See profile.md | 2026-10-22 |
-| **Town Center Level** | Level 24 | Governor Profile, 30 Nov ("Lv. 24"; Level 23 on 18 Nov from the Town Center screen, Level 22 on 5 Nov) | 2026-11-30 |
+| **Town Center Level** | Level 24 | Governor Profile, 17 Dec ("Lv. 24", as on 30 Nov; Level 23 on 18 Nov, Level 22 on 5 Nov) | 2026-12-17 |
 
 ## Saved March Formations
 

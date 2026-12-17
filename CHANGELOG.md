@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`, `troops.md`: 17 Dec screens: power 32,808,969, kills 777,624, VIP 5, bread 406.1M, gems 10,389; four
+  Governor Gear pieces are now Rare (gear power 2,244,000); troops recovered to 105,861 / 93,165 / 93,459 (292,710)
+  with 0 / 79,300 injured.
 - The owner's 1 Dec plans ended (no speedups; no upgrades other than research): removed from `CLAUDE.md`,
   `play_tasks.md`, `learned.md` and `README.md`; the KvK save list stays. Cards: the Town Center 24 card is removed
   (done by 30 Nov); the KvK card now says to use the saved items when the alliance says; the Drill Camp and book
