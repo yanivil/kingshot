@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`: new Pets section (five pets, 17 Dec) and upgrade materials from the Backpack; `hero.md`: shards and book counts.
+  Cards: Quinn to 5-Star, Cheetah advance, Taming Marks; the gear card now waits for materials. `CLAUDE.md` and
+  `learned.md`: where to read pets and materials.
 - `data/manual.json` cards from guides checked against the 17 Dec data: construction speedups on 18 Dec, the last two gear
   pieces to Rare, a Bear Hunt march in tab 7, Edwin in Drill Camp slot 10, gems for Generation 3, Governor Charms.
   `learned.md`: section 2b, what the guides advise, with links.

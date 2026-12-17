@@ -51,7 +51,7 @@ The Town Center represents the administrative heart of the settlement, governing
 * **Building Power:** **431,800** at Lv 20; Lv 21 adds +57,400 (Upgrade Bonus); the Lv 22 figure was not shown _(2026-10-23)_
 * **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-12-17)_
 * **Stored Food (Bread):** **406.1M** (city top bar, 17 Dec. Earlier: 212.0M (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct)) _(2026-12-17)_
-* **Free Gems:** **10,389** (city top bar, 17 Dec; 64,319 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
+* **Free Gems:** **10,729** (city top bar, 17 Dec at 10:50, 10,389 an hour earlier; 63,979 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
 * **Stored Wood:** **436M** (Backpack overview, 17 Dec: 1.29B in stock minus 853.61M in items; inferred, and rough because the stock is shown to 0.01B. 209.2M on 20 Nov) _(2026-12-17)_
 * **Stored Stone:** **88.95M** (same screen, 17 Dec: 259.76M in stock minus 170.81M in items; inferred. 41.4M on 20 Nov) _(2026-12-17)_
 * **Stored Iron:** **33.82M** (same screen, 17 Dec: 79.85M in stock minus 46.03M in items; inferred. 9.12M on 20 Nov) _(2026-12-17)_
@@ -141,9 +141,34 @@ is the city's storage plus those items. Custom Resource Chests are not counted (
 | **Research Speedup** | 2 h 30 min (11 h 36 min) | 2026-12-17 |
 | **Soldier Healing Speedup** | 4 days 20 h 51 min (2 days 17 h 8 min) | 2026-12-17 |
 
-Hero skill books are shared stock per rarity and are read on the hero screens (`hero.md`, 17 Dec): Mythic Conquest Books 18,
-Epic Conquest Books 31, Rare Conquest Books 55. The Expedition manuals and the Redeem shards were not read on 17 Dec; on
-17 Nov they were Mythic Expedition 41, Epic Expedition 43, Rare Development 12, and Redeem shards Mythic 24, Epic 6, Rare 0. _(2026-12-17)_
+**Upgrade materials** (Backpack, Other tab, 17 Dec; names marked * are read from the icon only). _(2026-12-17)_
+
+| Use | Stock | Updated |
+| :--- | :--- | :---: |
+| **Governor Gear** | Satin 3,251; Gilded Threads 12; Artisan's Vision 96 | 2026-12-17 |
+| **Governor Charms*** | Charm Designs 265 (scroll) and Charm Guides 381 (book), names inferred | 2026-12-17 |
+| **Pets** | Growth Manual 142; Nutrient Potion 18; Common Taming Marks 13; Advanced Taming Marks 1 | 2026-12-17 |
+| **Hero gear*** | Forgehammers 2; Mithril 1 (crystal); Jabel's widget pieces 9; general widget pieces 1 | 2026-12-17 |
+| **General hero shards** | Mythic 7; Epic 31; Rare 4 | 2026-12-17 |
+| **Conquest books** | Mythic 21; Epic 33; Rare 57 | 2026-12-17 |
+| **Expedition manuals / development books** | Mythic 12; Epic 22; Rare 61 | 2026-12-17 |
+| **Gems in items** | 7,200 (7 × 1,000 and 2 × 100), not counted in the top bar | 2026-12-17 |
+
+Skill books and general shards are one shared stock per rarity. Single heroes' shards are in `hero.md`.
+
+## Pets
+
+From the Beast Cage on 17 Dec. Every pet adds to all marches, and the totals match the game's "Pet Stat Bonuses Details":
+Squads' Attack and Defense +32.21% each; Lethality / Health of Infantry +13.46% / +13.94%, Cavalry +13.03% / +14.23%, Archers
++12.71% / +12.72%. Refined stats are the average of the six Lethality and Health values. _(2026-12-17)_
+
+| Pet | Grade | Level | Power | Squads' Attack and Defense | Refined (average / most) | Skill | Next step | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
+| **Cheetah** | R | 40 | 786,480 | +7.03% | 3.89% / 6.03% | Scent Mastery Lv. 3: 300 Pet Food, every 23 h | Advance | 2026-12-17 |
+| **Bison** | N | 50 | 761,520 | +7.21% | 3.37% / 4.02% | Grip of the Titan Lv. 4: finishes the next gathering tile at once, every 23 h | Advance | 2026-12-17 |
+| **Moose** | R | 40 | 669,240 | +7.03% | 2.27% / 3.02% | Horror Stare Lv. 3: enemy squads' Health −2.50% for 2 h, every 20 h | Advance | 2026-12-17 |
+| **Lynx** | N | 42 | 667,440 | +6.54% | 2.73% / 4.02% | Comforting Embrace Lv. 4: 50 Stamina, every 23 h | 1,475 / 1,960 Pet Food to Lv. 43 | 2026-12-17 |
+| **Gray Wolf** | Not read | 50 | 395,520 | +4.40% | 1.09% / 2.01% | Construction Aide Lv. 4: Construction Speed +12.00% for 5 minutes, every 23 h | Advance | 2026-12-17 |
 
 ## Events (week of 14–20 Dec)
 

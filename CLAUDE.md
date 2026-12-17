@@ -75,6 +75,8 @@ screenshot):
 | Current research, queues | Side panel tab on the left edge (~37, 1395) | `profile.md` |
 | Research totals | Side panel → Tech Research arrow → Academy → **Research**; the list button at the top left is the Tech Bonus Overview. Never press Finish or Speedups | `profile.md` |
 | Wood, stone, iron, speedups, Hero XP | Backpack (~605, 3033) → chart button at the top right (Overview: Resources & Speedups) | `profile.md` |
+| Pets | Paw icon (~1326, 2284) → Beast Cage → Pet List → a pet (Stats and Refine tabs). Never press Use, Advance, Upgrade or Refine | `profile.md` |
+| Shards, skill books, gear, charm and pet materials | Backpack → **Other** tab. Never press Use | `profile.md`, `hero.md` |
 | Events | Events icon at the top right (~1323, 437) → Calendar tab; Hall of Governors tab | `profile.md` |
 | Server day, upcoming events and unlocks (KvK, pets, hero generations) | Not in the game: the kingshotmastery.com Server Timeline, https://kingshotmastery.com/tools/server-timeline?kingdom_num=2508#result (the owner asked to use it whenever possible, 2026-11-20). Read it with the built-in browser (`get_page_text`). Record its values as Unverified | `profile.md` (Kingdom Opened row, "Server timeline" table) |
 
