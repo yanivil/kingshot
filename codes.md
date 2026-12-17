@@ -22,11 +22,6 @@ with ✓.
 
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
-| `SAUL1130` | Not recorded | Unverified: found by the automated gift-code check on 2 Dec, listed on 4 trackers (kingshot.net, kingshotguide.org, kingshotmastery.com, kingshotoptimizer.com); not tried in the game yet | 2026-12-02 |
-| `HUGITOUT` | Not recorded | Unverified: found by the automated gift-code check on 3 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-03 |
-| `Bw8J2DVqe` | Not recorded | Unverified: found by the automated gift-code check on 7 Dec, listed on one tracker only (kingshot.net), so less certain; not tried in the game yet | 2026-12-07 |
-| `OFFICIAL12STORE10` | Not recorded | Unverified: found by the automated gift-code check on 10 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-10 |
-| `OFFICIAL` | Not recorded | Unverified: found by the automated gift-code check on 11 Dec, listed on one tracker only (boostbot.org), so less certain; not tried in the game yet | 2026-12-11 |
 
 ## Expired Codes
 
@@ -38,6 +33,10 @@ outside of redemption period!" for an expired code or "Redemption limit reached!
 
 | Gift Code | Redeemed | Rewards | Source / Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
+| `OFFICIAL12STORE10` | ✓ | Not recorded | Found by the automated gift-code check on 10 Dec (2 trackers). Tried in the game on 17 Dec: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-12-17 |
+| `Bw8J2DVqe` | ✓ | Not recorded | Found by the automated gift-code check on 7 Dec (kingshot.net only). Tried in the game on 17 Dec: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-12-17 |
+| `HUGITOUT` | ✗ | Not recorded | Found by the automated gift-code check on 3 Dec (2 trackers). Tried in the game on 17 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-17 |
+| `SAUL1130` | ✗ | Not recorded | Found by the automated gift-code check on 2 Dec (4 trackers). Tried in the game on 17 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-17 |
 | `Bw8Gkp9Kn` | ✓ | Not recorded | Found by the automated gift-code check on 21 Nov (kingshot.net, kingshotguide.org). Tried in the game on 30 Nov: "Redemption limit reached!", which presumably means this account already redeemed it (inferred, as for lwaL5ZKx5 on 18 Nov) | 2026-11-30 |
 | `SAYHIHI` | ✗ | Not recorded | Found by the automated gift-code check on 21 Nov (kingshot.net, kingshotmastery.com). Tried in the game on 30 Nov: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-11-30 |
 | `1T1G2D2` | ✗ | Not recorded | Found by the automated gift-code check on 23 Nov (3 trackers). Tried in the game on 30 Nov: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-11-30 |

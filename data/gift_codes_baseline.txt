@@ -176,3 +176,5 @@ KS0810
 HAPPYCATDAY
 # THANKS: reported by the check on 25 Nov (boostbot.org only); the game said "Gift Code not found!" on 30 Nov.
 THANKS
+# OFFICIAL: reported by the check on 11 Dec (boostbot.org only); the game said "Gift Code not found!" on 17 Dec.
+OFFICIAL
