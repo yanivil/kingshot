@@ -10,7 +10,8 @@ available. A task is added, changed or removed here only from the owner's own wo
 - Never spend gems unless a task below says so.
 - **Save for KvK** (alliance announcement "KVK: WHAT TO SAVE", read on 2026-11-18): 1. all speedups; 2. gems, Roulette
   spins, hero shards; 3. Mithril, Widgets, Forgehammers; 4. Governor Charm and Governor Gear items; 5. Taming Marks, pet
-  food and items. No task uses any of these.
+  food and items. No task uses any of these. The list was for the first KvK (28 Nov – 7 Dec); the next one prepares from
+  **28 Dec to 1 Jan** (battle 2 Jan), so it applies again (inferred). An experienced player in the kingdom also names Truegold (17 Dec).
 - **No task upgrades anything or uses speedups.** The owner's plans of no speedups and no upgrades other than research
   until 2026-12-01 (told on 2026-11-18) ended on 1 Dec; speedups stay on the KvK save list above.
 - Never write in chat or mail, start a rally, attack, scout, teleport, or change alliance, unless a task says so.

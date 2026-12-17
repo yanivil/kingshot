@@ -192,27 +192,23 @@ where each bar begins and ends (inferred), except Strongest Governor, which stat
 
 ### Server timeline (Kingdom 2508)
 
-From the kingshotmastery.com Server Timeline for Kingdom 2508, read 2026-11-20 at about 22:00 UTC (Day 62). Unverified:
-a community tracker that predicts dates from the server age; the site says event dates can shift, so check the game's
-Event Center. _(2026-11-20)_
+From the kingshotmastery.com Server Timeline and Event Calendar for Kingdom 2508, read 2026-12-17 at about 20:45 UTC
+(Day 89). Unverified: a community tracker. It marks every date below as predicted, so check the game's Event Center. _(2026-12-17)_
 
 | Event or unlock | Dates (UTC) | Server days | Notes | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Age of Truegold Begins** | 17–27 Nov | 59–69 | Unlock window open; Truegold research needs Town Center 30 (this account is at 23) | 2026-11-20 |
-| **Alliance Championship** | 16–22 Nov, then 23–29 Nov | | Weekly | 2026-11-20 |
-| **Hall of Governors** | 16–22 Nov | | | 2026-11-20 |
-| **Hero Rally** | 16–29 Nov | | | 2026-11-20 |
-| **Sanctuary Battle** | 17–20 Nov, then 24–27 Nov | | | 2026-11-20 |
-| **All Out** | 20–21 Nov, then 27–28 Nov | | | 2026-11-20 |
-| **Defeat nearby beasts** | 24–25 Nov | | | 2026-11-20 |
-| **Viking Vengeance** | 24–26 Nov | | | 2026-11-20 |
-| **Desert Trial** | 25–27 Nov | | | 2026-11-20 |
-| **First Kingdom of Power (KvK)** | 28 Nov – 7 Dec | 70–79 | The next unlock: matchmaking to the end of the event; a matchmaking bye can delay the first battle | 2026-11-20 |
-| **Generation 2 Pets** | 30 Nov | 72 | Cheetah and Moose in the Beast Cage | 2026-11-20 |
-| **Generation 3 Heroes + Pets; Master Academy** | 4 Jan 2027 | 106 | Lion and Grizzly Bear; Valora, Pan and Roman as the first Masters | 2026-11-20 |
+| **First Kingdom of Power (KvK)** | 28 Nov – 7 Dec | 70–79 | Over | 2026-12-17 |
+| **Castle Battle** | 19 Dec, 12:00–17:00 | 91 | The end time is the site's estimate | 2026-12-17 |
+| **Swordland Showdown, Alliance Mobilization, Armament Competition** | from 21 Dec | 93 | | 2026-12-17 |
+| **Second KvK: preparation** | 28 Dec – 1 Jan | 100–104 | Five scoring days. The calendar shows "KvK Prep & Castle Battle" from 28 Dec to 4 Jan; an experienced player in the kingdom gave the account owner the same start (17 Dec) | 2026-12-17 |
+| **Second KvK: battle** | 2 Jan 2027 | 105 | Told by the same player; a Saturday, as guides say | 2026-12-17 |
+| **Generation 3 Heroes + Pets; Master Academy** | 4 Jan 2027 | 106 | Lion and Grizzly Bear; Valora, Pan and Roman as the first Masters | 2026-12-17 |
+| **Truegold Level 5; Cassia (4th Master)** | 15 Feb 2027 | 148 | | 2026-12-17 |
+| **Generation 4 Heroes + Pets; Wilson and Guinevere** | 29 Mar 2027 | 190 | | 2026-12-17 |
 
-The tracker counts 11 of 32 tracked unlocks reached, the last ones the first King's Castle battle (Day 48–52, 6–10 Nov)
-and Generation 1 Pets (Day 55, 13 Nov). _(2026-11-20)_
+After the first KvK the headline weeks repeat every 28 days: Alliance Brawl or Swordland Showdown, Strongest Governor, Alliance
+Mobilization, KvK preparation (the site's calendar page). The unlock days from 106 on are the site's own numbers; counting on from
+Day 89 gives one more. _(2026-12-17)_
 
 ### Kingdom Monument
 

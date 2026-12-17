@@ -1,7 +1,7 @@
 # What Claude has learned
 
 This file collects what Claude learned about the game, the server timeline website and the owner's phone while it read
-and played Kingshot for the owner on 17–21 Nov 2026. The data values themselves live in the data files
+and played Kingshot for the owner since 17 Nov 2026. The data values themselves live in the data files
 (`profile.md`, `hero.md`, `lineups.md`, `troops.md`, `codes.md`, `data/manual.json`). This file explains how things
 work and where to find them. Labels follow `CLAUDE.md`:
 
@@ -42,12 +42,14 @@ Add to this file when something new is learned, and correct it when the game sho
 
   - The site gives no reason for the difference (the offset is inferred by comparing the two lists).
   - Use the kingdom's timeline. Generation 2 heroes are only in the generic list, at Day 50.
-- **Bot check:** on 17 Dec the page showed a security check instead of the timeline. Do not try to get past it; ask the
-  owner to open the page in the browser pane.
+- **Bot check:** the site can show a security check instead of the page. Do not try to get past it: show the browser pane and
+  ask the owner to pass it (done on 17 Dec). Each page can ask again.
+- **Event Calendar:** https://kingshotmastery.com/tools/event-calendar?k=2508 lists the events of two weeks, KvK included. The timeline
+  shows only the first KvK.
 - **Accuracy:** the site says fixed unlocks are accurate to within 1–2 days and that event dates can shift. Check the
   game's Event Center before spending anything.
 
-### Timeline for Kingdom 2508 (read 21 Nov 2026, Unverified)
+### Timeline for Kingdom 2508 (read 21 Nov 2026, the same dates on 17 Dec, Unverified)
 
 | Day | Date (UTC) | Unlock | The site's advice |
 | :---: | :--- | :--- | :--- |
@@ -80,8 +82,7 @@ The site's "next 7 days" list on 21 Nov included:
 
 Viking Vengeance (24–26 Nov) and "Defeat nearby beasts" (24–25 Nov) were in the 20 Nov list but not in the 21 Nov one.
 
-The site has other tools that have not been used yet: an Event Calendar (Bear Hunt, the Mystic Trial rotation and more), a VIP calculator and a Hero
-Ascension calculator.
+The site has other tools that have not been used yet: a KvK Tracker, an Event Overlap Planner, a VIP calculator and a Hero Ascension calculator.
 
 ## 2. Game rules seen on the screens
 
@@ -175,8 +176,8 @@ Ascension calculator.
   defense ([troop setup](https://kingshotguides.com/guide/kingshot-troop-setup-guide-best-formations-for-every-event/), Aug 2025);
   Bear Hunt 10 / 20 / 70 in Generation 2, 0 / 20 / 80 when joining
   ([Bear guide](https://kingshotguide.org/guide/kingshot-bear-event-guide-2026), Mar 2026).
-- **Joining a rally:** only the first hero's top-right skill counts, so a damage hero goes first; Jabel is top tier, Helga and
-  Diana are not for it (same Bear guide).
+- **Joining a rally:** only the first hero's top-right skill counts, so a damage hero goes first; Helga and Diana are not for it
+  (same Bear guide). That guide calls Jabel top tier, but Jabel's top skill, Rally Flag, only cuts damage taken: see 2c.
 - **Zoe:** Charisma, then Infinite Arsenal for marches; Agony Rush first for the Arena; front row; 4 stars is the goal
   ([Zoe guide](https://heaven-guardian.com/kingshot-zoe-guide-skills-gear-strategies/), Dec 2026).
 - **Governor Gear:** Infantry, Archers, Cavalry, kept even; three pieces of a tier give a Defense bonus, six an Attack bonus
@@ -191,6 +192,41 @@ Ascension calculator.
   its power and bonus match the game's).
 - **Where to read it in the game:** paw icon on the city screen → Beast Cage → Pet List (never Use, Advance, Upgrade or Refine); all
   shards, books and materials are in Backpack → Other (tap an item for its name, never Use).
+
+## 2c. Advice from an experienced player and the KvK guide (17 Dec 2026, Unverified)
+
+An experienced player in the same kingdom answered the owner's questions. The name is not recorded.
+
+- **Goal:** Tier 9 and Tier 10 troops matter more than research. By guides, T9 needs a camp and the Town Center at Lv 26, T10 at Lv 30
+  ([Barracks table](https://kingshotguide.org/buildings/barracks)).
+- **Speedups:** in other events use only what reaches the first rewards; save the rest for KvK preparation. Construction speedups for
+  better troops are fine, with some kept for day 1. Training speedups: Archers first.
+- **Order for gear, charms and Hero XP:** Archers, then Infantry, then Cavalry, on the three heroes used in rallies. Do not spread. A
+  player who mostly joins rallies gains most from Archers, through Bear Hunt rewards.
+- **Governor Gear:** three pieces of a tier give Defense, six give Attack (the guides agree).
+- **Hero gear:** Archer helmet and boots for Bear Hunt; Infantry chest and gloves for the Arena and attacks on players.
+- **Joining a rally:** only the hero in the first slot counts. Attack: Chenko, Amane, Yeonwoo, Amadeus, Hilde. Defending a building:
+  Saul, Howard, Gordon, Hilde. Of these the account does not have Amadeus or Hilde.
+- **Ratios:** 50 / 20 / 30 is the good standard. Bear Hunt: 1,000 Infantry, 5,000 Cavalry, the rest Archers.
+- **Best attack heroes now:** Marlin, Amadeus and Hilde; none is recruited here.
+- **Gems:** Petra, for an account that does not defend buildings often.
+- **Infantry die more often**, so keep extra once the rallies have enough Archers.
+
+What scores in KvK preparation ([KvK prep guide](https://kingshotmastery.com/guides/kingshot-kvk-prep-guide), 23 Nov 2026):
+
+| Day | Date | Personal chests (points) | Best used that day |
+| :---: | :--- | :--- | :--- |
+| 1 | 28 Dec | 30,000 / 100,000 / 200,000 | Construction speedups (30 a minute), Truegold, charms (70 for each point of score), Intel Missions (6,000) |
+| 2 | 29 Dec | 40,000 / 120,000 / 270,000 | A hero's own shards (Mythic 3,040, Epic 1,220; general shards do not count), Roulette spins (8,000), research speedups, gathering |
+| 3 | 30 Dec | 80,000 / 150,000 / 300,000 | Taming Marks (Advanced 15,000, Common 1,150), pet advancement, charms, shards, Intel Missions |
+| 4 | 31 Dec | 80,000 / 150,000 / 300,000 | Troops (35 for each T8, 45 for each T9), training speedups, charms, gathering |
+| 5 | 1 Jan | 40,000 / 130,000 / 250,000 | Governor Gear (36 for each point of score), Forgehammers (4,000), Widgets (8,000), Mithril (40,000), speedups, Intel Missions |
+
+- **Charms are worth the most** (worked out, inferred). By the [cost table](https://kingshotguide.org/data-center/governor-charm-kingshot)
+  Lv 1 costs 5 Charm Guides and 5 Charm Designs, Lv 2 40 and 15, Lv 3 60 and 40; by the
+  [score table](https://www.kingshotguide.org/guide/kingshot-kvk-event) they add 625, 1,250 and 3,125 score, at 70 points each. So a
+  first-level charm gives 43,750 points for 5 and 5, and all 18 cost only 90 and 90. Charms open at Town Center 25: wait for 28 Dec.
+- **Intel Missions:** leave the 16:00 UTC batch of the day before days 1, 3 and 5, and do it after the reset.
 
 ## 3. Playing on the phone
 
@@ -257,7 +293,7 @@ Take one tap at a time and look at the screen before the next one.
 - **Pushing:** when the repo token fails, push with the computer's `gh` sign-in; never ask for a new token (30 Nov).
 - **Server age and events:** use the server timeline link above.
 - **Standing plans:**
-  - Keep everything on the alliance's KvK save list (see `play_tasks.md`) until the alliance says to use it; the first
-    KvK runs 28 Nov – 7 Dec by the tracker (Unverified).
+  - Keep everything on the alliance's KvK save list (see `play_tasks.md`) until the alliance says to use it; the next
+    KvK prepares from 28 Dec, battle 2 Jan (Unverified).
   - The plans of no speedups and no upgrades other than research ended on 1 Dec (removed on 2 Dec). Town Center 24
     was done by 30 Nov.
