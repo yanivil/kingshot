@@ -10,21 +10,21 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 ## Current Troop Inventory
 
-Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-12-17: the header reads "292.7K/292.7K" and the six counts add up to 292,710, with **0 / 79,300 injured**. Besides the Elite units there are 75 Hardy Infantry, 75 Hardy Cavalry and 75 Hardy Archer (Tier V; not in the table, which lists one unit per branch). Net Change is against the 21 Nov counts (30,962 / 48,786 / 39,348, with 75,800 injured after the King's Castle rallies); the rise is healed and newly trained troops (inferred). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965). _(2026-12-17)_
+Standing forces are **Tier VIII (Elite)** units across the three military branches (Tier VII Brave on 24 Oct). Counts are from the Troops Preview screen, "All" tab, on 2026-12-17 at about 10:30 UTC: 107,728 + 93,265 + 93,559 = 294,552, with **0 / 79,300 injured** and "176.6K/294.5K" in the header (four marches out). That morning it was 105,861 / 93,165 / 93,459 plus 225 Hardy troops (292,710); the rise is training, and the Hardy troops are no longer listed, presumably promoted (inferred). Net Change is against the 21 Nov counts (30,962 / 48,786 / 39,348, with 75,800 injured after the King's Castle rallies); the rise is healed and newly trained troops (inferred). On 20 Nov the counts were 69,530 / 63,964 / 64,321 plus 150 Hardy (197,965). _(2026-12-17)_
 
 | Branch | Tier | Unit Name | Headcount | Distribution % | Status | Net Change | Updated |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **Infantry** | VIII | Elite Infantry | 105,861 | 36.2% | Troops Preview, 17 Dec (30,962 on 21 Nov) | +74,899 | 2026-12-17 |
-| **Cavalry** | VIII | Elite Cavalry | 93,165 | 31.8% | Troops Preview, 17 Dec (48,786 on 21 Nov) | +44,379 | 2026-12-17 |
-| **Marksmen** | VIII | Elite Archer | 93,459 | 31.9% | Troops Preview, 17 Dec (39,348 on 21 Nov) | +54,111 | 2026-12-17 |
-| **Total Military Force** | **VIII** | — | **292,710** | **100%** | **0 Injured** (Troops Preview: Injured 0 / 79,300); includes 225 Hardy (Tier V) troops | +173,614 | 2026-12-17 |
+| **Infantry** | VIII | Elite Infantry | 107,728 | 36.6% | Troops Preview, 17 Dec (30,962 on 21 Nov) | +76,766 | 2026-12-17 |
+| **Cavalry** | VIII | Elite Cavalry | 93,265 | 31.7% | Troops Preview, 17 Dec (48,786 on 21 Nov) | +44,479 | 2026-12-17 |
+| **Marksmen** | VIII | Elite Archer | 93,559 | 31.8% | Troops Preview, 17 Dec (39,348 on 21 Nov) | +54,211 | 2026-12-17 |
+| **Total Military Force** | **VIII** | — | **294,552** | **100%** | **0 Injured** (Troops Preview: Injured 0 / 79,300) | +175,456 | 2026-12-17 |
 
 ## Army Statistics & Facility Caps
 
 | Attribute | Value | Status / Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Total Standing Troops** | 292,710 | Troops Preview, "All" tab, 17 Dec: the six counts add up to 292,710 and the header reads "292.7K/292.7K" (119.0K on 21 Nov, 197.9K on 20 Nov, 194.4K on 18 Nov, 134.9K on 5 Nov) | 2026-12-17 |
-| **Single March Capacity** | 99,750 | Largest presets on the Deploy screen, 17 Dec (`Ter` and `Att`: one hero at Lv. 73 and two at Lv. 74). Every preset is 60,100 plus its heroes' Troop Capacity exactly (`Ter`, `Att` 99,750; `Iro` 99,710; `Woo` 99,670; `Sto` 86,545 and `Bre` 73,355, because Edwin and Fahd are Lv. 1 and bring 65 each). The base rose from 56,600 on 20 Nov: 1,000 of it is the research bonus Troops Deployment Capacity (+8,100 to +9,100); the other 2,500 is not shown on the screens read (Town Center 24 is likely, inferred). 95,590 on 20 Nov, 94,540 on 18 Nov, 88,880 on 5 Nov | 2026-12-17 |
+| **Total Standing Troops** | 294,552 | Troops Preview, "All" tab, 17 Dec, about 10:30 UTC (292,710 that morning, 119.0K on 21 Nov, 197.9K on 20 Nov, 194.4K on 18 Nov, 134.9K on 5 Nov) | 2026-12-17 |
+| **Single March Capacity** | 99,750 | Largest preset on the Deploy screen, 17 Dec (`Go1`). Every preset is 60,100 plus its heroes' Troop Capacity exactly (`Te1`, `Te2`, `Go2` 99,670; `Be1` 86,585 and `Be2` 86,545, because Edwin and Fahd are Lv. 1 and bring 65 each). The base was 56,600 on 20 Nov. 95,590 on 20 Nov, 94,540 on 18 Nov, 88,880 on 5 Nov | 2026-12-17 |
 | **Available March Queues** | 4 / 4 | "March Queue 4/4" on the Troops Preview screen (17 Dec, as on every reading since 24 Oct; 2/4 on 22 Oct with most troops out, so the first number is free queues, inferred) | 2026-12-17 |
 | **Infirmary Hospital Capacity** | 79,300 | 0 / 79,300 injured (Troops Preview, 17 Dec; 75,800 / 75,800, full, on 21 Nov; 72,800 capacity on 5 Nov, 38,600 on 24 Oct) | 2026-12-17 |
 | **Overall Account Power** | Not recorded (kept in profile.md only, so this copy cannot fall behind) | See profile.md | 2026-10-22 |
@@ -32,80 +32,80 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 
 ## Saved March Formations
 
-### Formation 1: Terror & Beasts (`Ter`) — Rally / PvE Preset
-* **Formation Power:** 33,616,466 (Deploy screen, 17 Dec; 26,571,624 on 20 Nov) _(2026-12-17)_
+### Formation 1: Terror 1 (`Te1`) — Rally Preset
+* **Formation Power:** 32,364,716 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 99,670 / 99,670 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Chenko (Lv. 73, Cavalry Lead), Howard (Lv. 73, Infantry), Saul (Lv. 73, Archer) _(2026-12-17)_
+* **Tactical Objective:** Terror rallies. Chenko leads for Stand of Arms (Lethality +20% for all squads). Tab 1, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+
+| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
+
+### Formation 2: Terror 2 (`Te2`) — Rally Preset
+* **Formation Power:** 28,919,794 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 99,670 / 99,670 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Yeonwoo (Lv. 73, Archer Lead), Gordon (Lv. 73, Cavalry), Helga (Lv. 73, Infantry) _(2026-12-17)_
+* **Tactical Objective:** A second Terror rally in parallel. Yeonwoo leads for On Guard (Lethality +20% for all squads). Tab 2, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+
+| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
+
+### Formation 3: Beast 1 (`Be1`) — PvE Preset
+* **Formation Power:** 25,880,043 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 86,585 / 86,585 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Diana (Lv. 74, Archer Lead), Edwin (Lv. 1, Cavalry), Forrest (Lv. 73, Infantry) _(2026-12-17)_
+* **Tactical Objective:** Beast hunts; Diana's Iron Constitution cuts the stamina cost. Tab 3, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+
+| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Elite Infantry** | VIII | 25,975 | 107,728 | 30% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 34,634 | 93,265 | 40% | 2026-12-17 |
+| **Elite Archer** | VIII | 25,976 | 93,559 | 30% | 2026-12-17 |
+
+### Formation 4: Beast 2 (`Be2`) — PvE Preset
+* **Formation Power:** 25,089,073 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 86,545 / 86,545 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Fahd (Lv. 1, Cavalry Lead), Amane (Lv. 73, Archer), Seth (Lv. 73, Infantry) _(2026-12-17)_
+* **Tactical Objective:** A second beast hunt in parallel; Fahd speeds up solo hunting marches. Tab 4, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+
+| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Elite Infantry** | VIII | 25,963 | 107,728 | 30% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 34,618 | 93,265 | 40% | 2026-12-17 |
+| **Elite Archer** | VIII | 25,964 | 93,559 | 30% | 2026-12-17 |
+
+### Formation 5: Governor 1 (`Go1`) — PvP Preset
+* **Formation Power:** 34,721,548 (Deploy screen, 17 Dec) _(2026-12-17)_
 * **Total Troops:** 99,750 / 99,750 (Full March) _(2026-12-17)_
-* **Assigned Heroes:** Diana (Lv. 74, Archer Lead), Howard (Lv. 73, Infantry), Jabel (Lv. 74, Cavalry) _(2026-12-17)_
-* **Tactical Objective:** Terror rallies and beast hunts; Diana's Iron Constitution cuts the stamina cost. Tab 1. 20,367,212 power and 88,880 troops on 5 Nov. _(2026-11-20)_
+* **Assigned Heroes:** Jabel (Lv. 74, Cavalry Lead), Zoe (Lv. 73, Infantry), Quinn (Lv. 74, Archer) _(2026-12-17)_
+* **Tactical Objective:** Attacking a governor with the strongest squad. Tab 5, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,875 | 105,861 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,950 | 93,165 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,925 | 93,459 | 30% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,875 | 107,728 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,950 | 93,265 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,925 | 93,559 | 30% | 2026-12-17 |
 
-### Formation 2: Iron Gathering (`Iro`) — Resource Preset
-* **Formation Power:** 15,981,374 (Deploy screen, 17 Dec; 12,610,901 on 20 Nov) _(2026-12-17)_
-* **Total Troops:** 54,840 / 99,710 _(2026-12-17)_
-* **Assigned Heroes:** Seth (Lv. 73, Infantry Lead), Gordon (Lv. 73, Cavalry), Quinn (Lv. 74, Archer) _(2026-12-17)_
-* **Tactical Objective:** Iron gathering with Seth (+20% gathering speed, Craftsmanship), Infantry only. Tab 2. 8,781,121 power and 45,328 troops on 5 Nov. _(2026-11-20)_
-
-| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 54,840 | 105,861 | 55% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 0 | 93,165 | 0% | 2026-12-17 |
-| **Elite Archer** | VIII | 0 | 93,459 | 0% | 2026-12-17 |
-
-### Formation 3: Stone Gathering (`Sto`) — Resource Preset
-* **Formation Power:** 13,712,586 (Deploy screen, 17 Dec; 12,050,568 on 20 Nov) _(2026-12-17)_
-* **Total Troops:** 47,599 / 86,545 _(2026-12-17)_
-* **Assigned Heroes:** Edwin (Lv. 1, Cavalry Lead), Helga (Lv. 73, Infantry), Saul (Lv. 73, Archer) _(2026-12-17)_
-* **Tactical Objective:** Stone gathering with Edwin (+20% gathering speed, Stone Mining), Cavalry only. Tab 3. 8,871,135 power and 46,857 troops on 5 Nov. _(2026-11-20)_
+### Formation 6: Governor 2 (`Go2`) — PvP Preset
+* **Formation Power:** 32,364,716 (Deploy screen, 17 Dec) _(2026-12-17)_
+* **Total Troops:** 99,670 / 99,670 (Full March) _(2026-12-17)_
+* **Assigned Heroes:** Chenko (Lv. 73, Cavalry Lead), Howard (Lv. 73, Infantry), Saul (Lv. 73, Archer) _(2026-12-17)_
+* **Tactical Objective:** A second attack on a governor in parallel with `Go1`. Tab 6, saved by ratio on 17 Dec at the account owner's request. _(2026-12-17)_
+* **Alternative to:** `Te1`: the same three heroes, so only one of the two can go out at a time _(2026-12-17)_
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 0 | 105,861 | 0% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 47,599 | 93,165 | 55% | 2026-12-17 |
-| **Elite Archer** | VIII | 0 | 93,459 | 0% | 2026-12-17 |
+| **Elite Infantry** | VIII | 49,835 | 107,728 | 50% | 2026-12-17 |
+| **Elite Cavalry** | VIII | 19,934 | 93,265 | 20% | 2026-12-17 |
+| **Elite Archer** | VIII | 29,901 | 93,559 | 30% | 2026-12-17 |
 
-### Formation 4: Wood Gathering (`Woo`) — Resource Preset
-* **Formation Power:** 15,887,681 (Deploy screen, 17 Dec; 12,401,638 on 20 Nov) _(2026-12-17)_
-* **Total Troops:** 54,818 / 99,670 _(2026-12-17)_
-* **Assigned Heroes:** Forrest (Lv. 73, Infantry Lead), Chenko (Lv. 73, Cavalry), Yeonwoo (Lv. 73, Archer) _(2026-12-17)_
-* **Tactical Objective:** Wood gathering with Forrest (+20% gathering speed, Master Woodcutter), Infantry only. Tab 4. 8,604,224 power and 45,328 troops on 5 Nov. _(2026-11-20)_
-
-| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 54,818 | 105,861 | 55% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 0 | 93,165 | 0% | 2026-12-17 |
-| **Elite Archer** | VIII | 0 | 93,459 | 0% | 2026-12-17 |
-
-### Formation 5: Bread Gathering (`Bre`) — Resource Preset
-* **Formation Power:** 12,951,890 (Deploy screen, 17 Dec; 11,670,426 on 20 Nov) _(2026-12-17)_
-* **Total Troops:** 44,746 / 73,355 (two heroes) _(2026-12-17)_
-* **Assigned Heroes:** Olive (Lv. 73, Archer Lead), Fahd (Lv. 1, Cavalry) _(2026-12-17)_
-* **Tactical Objective:** Bread gathering with Olive (+20% gathering speed, Forager's Luck), Archers only; the third place is empty. Tab 5. 8,158,542 power and 43,405 troops on 5 Nov. _(2026-11-20)_
-
-| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 0 | 105,861 | 0% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 0 | 93,165 | 0% | 2026-12-17 |
-| **Elite Archer** | VIII | 44,746 | 93,459 | 61% | 2026-12-17 |
-
-### Formation 6: Attack (`Att`) — PvP Preset
-* **Formation Power:** 34,098,617 (Deploy screen, 17 Dec; 26,835,011 on 20 Nov) _(2026-12-17)_
-* **Total Troops:** 99,750 / 99,750 (Full March) _(2026-12-17)_
-* **Assigned Heroes:** Jabel (Lv. 74, Cavalry Lead), Howard (Lv. 73, Infantry), Quinn (Lv. 74, Archer) _(2026-12-17)_
-* **Tactical Objective:** Attacking a governor: the 50 / 20 / 30 Infantry / Cavalry / Archer split of the attack suggestion, sized to the larger march. Tab 6, saved by the account owner after 17 Nov (tab 6 was empty then). _(2026-11-20)_
-* **Alternative to:** `Ter`: the same two main heroes (Jabel and Howard) with Quinn in Diana's place. The account owner said on 21 Nov that the two go out alone about 95% of the time and together about 5% of the time; then Jabel and Howard can be in only one of them, and the other march leaves without them. Since 17 Dec the troops are enough for both full marches (49,875 Infantry each, 105,861 in all) _(2026-12-17)_
-
-| Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Elite Infantry** | VIII | 49,875 | 105,861 | 50% | 2026-12-17 |
-| **Elite Cavalry** | VIII | 19,950 | 93,165 | 20% | 2026-12-17 |
-| **Elite Archer** | VIII | 29,925 | 93,459 | 30% | 2026-12-17 |
-
-The Deploy screen shows tabs `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att`, then tabs 7 and 8, unlocked but empty (tapping 7 loads nothing), and a locked tab (17 Dec; on 20 Nov the tabs after `Att` were locked). The Troop Ratio the screen shows is each type's share of the march capacity, so a march that is not full adds up to less than 100%. The gathering presets each send 55% of their capacity (61% for `Bre`). Available counts are the troops in town. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
+The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1` and `Go2`, then tabs 7 and 8, unlocked but empty, and a locked tab (17 Dec). These six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
 
 ## Beast & Terror Hunting
 

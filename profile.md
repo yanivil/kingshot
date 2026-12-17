@@ -12,7 +12,7 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 | Attribute | Value | Details / In-Game Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Overall Account Power** | **32,808,969** | City top bar, 17 Dec (the Governor Profile shows 32.8M); +6,563,377 since 30 Nov, which the screens read do not split (troops, gear, research and heroes; inferred). 26,245,592 on 30 Nov. Earlier: City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-12-17 |
+| **Overall Account Power** | **32,951,690** | City top bar, 17 Dec, 10:25 UTC (32,808,969 that morning; the Governor Profile shows 32.9M); +6,563,377 since 30 Nov, which the screens read do not split (troops, gear, research and heroes; inferred). 26,245,592 on 30 Nov. Earlier: City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-12-17 |
 | **Kingdom / Server** | **#2508** | Home realm state (Governor Profile) | 2026-11-18 |
 | **Kingdom Opened** | **2026-09-20 14:45 UTC** | Server open date from the kingshotmastery.com Server Timeline (Unverified: a community tracker; the game shows no server day). The tracker showed **Day 62** on 20 Nov (UTC); the dashboard works the day out from this date, counting the opening day as Day 1 as the tracker does (inferred) | 2026-11-20 |
 | **Alliance** | **SPQ** | Primary allied faction (Governor Profile) | 2026-11-18 |
@@ -50,8 +50,8 @@ The Town Center represents the administrative heart of the settlement, governing
 * **Upgrades:** Lv 20 → 21 (in progress on 23 Oct) and Lv 21 → 22 were both done by the 27 Oct screens; their finish dates were not shown _(2026-10-27)_
 * **Building Power:** **431,800** at Lv 20; Lv 21 adds +57,400 (Upgrade Bonus); the Lv 22 figure was not shown _(2026-10-23)_
 * **Citizens / Workforce Capacity:** **32 / 32** (100% capacity; city top bar) _(2026-12-17)_
-* **Stored Food (Bread):** **406.1M** (city top bar, 17 Dec. Earlier: 212.0M (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct)) _(2026-12-17)_
-* **Free Gems:** **10,729** (city top bar, 17 Dec at 10:50, 10,389 an hour earlier; 63,979 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
+* **Stored Food (Bread):** **407.5M** (city top bar, 17 Dec, 10:25 UTC; 406.1M that morning. Earlier: 212.0M (city top bar, 30 Nov; 195.4M on 20 Nov, 155.3M on the morning of 18 Nov, 147.8M the night before, 106.1M on 5 Nov, 1.7M on 27 Oct)) _(2026-12-17)_
+* **Free Gems:** **4,629** (city top bar, 17 Dec, 10:25 UTC; 6,100 fewer than the 10,729 of that morning, and the screens read do not show where they went. 10,729 was 63,979 fewer than on 30 Nov, and the screens read do not show where they went. Earlier: 74,708 (city top bar, 30 Nov; +52,698 since 21 Nov, which the screens read do not explain. 22,010 on 21 Nov, 11,019 fewer than the 33,029 of 20 Nov, and the screens read do not show where they went (no task spent gems; the recruitment on 21 Nov used only keys). 33,029 on 20 Nov; 14,856 on the morning of 18 Nov, 13,447 the night before, 35,597 on 5 Nov, 35,666 on 27 Oct). Where the 18,173 gems gained since 18 Nov came from was not shown on the screens read) _(2026-12-17)_
 * **Stored Wood:** **436M** (Backpack overview, 17 Dec: 1.29B in stock minus 853.61M in items; inferred, and rough because the stock is shown to 0.01B. 209.2M on 20 Nov) _(2026-12-17)_
 * **Stored Stone:** **88.95M** (same screen, 17 Dec: 259.76M in stock minus 170.81M in items; inferred. 41.4M on 20 Nov) _(2026-12-17)_
 * **Stored Iron:** **33.82M** (same screen, 17 Dec: 79.85M in stock minus 46.03M in items; inferred. 9.12M on 20 Nov) _(2026-12-17)_
@@ -83,8 +83,8 @@ The building's Details screen of 22 Oct reads "An Institute for researching new 
 * **Institute Level:** **Level 24** (the Academy's label on the city map, 17 Dec; Level 23 on 18 Nov, Level 20 on 22 Oct) _(2026-12-17)_
 * **Research Speed Bonus:** **+15.60%** in total (Tech Bonus Overview, 17 Dec; +13.60% on 20 Nov) _(2026-12-17)_
 * **Building Power:** **94,996** at Lv 20; Lv 21 shows 107,624 (+12,628); later levels were not read _(2026-10-22)_
-* **Current Research:** **Picket Lines V**, 0 / 6, with 1 day 13 h 20 min left on 17 Dec (Battle tab and side panel). Targeted Sniping IV on 20 Nov _(2026-12-17)_
-* **Queues (side panel, 17 Dec):** Building Queue 1 **Idle**; Building Queue 2 on the **Town Center upgrade to Lv. 25**, 3 days 28 min left; Infantry, Cavalry and Archer training all **Idle** _(2026-12-17)_
+* **Current Research:** **Defensive Formations V**, 2 days 18 h 34 min left on 17 Dec, 10:26 UTC (side panel). Picket Lines V that morning; Targeted Sniping IV on 20 Nov _(2026-12-17)_
+* **Queues (side panel, 17 Dec, 10:26 UTC):** Building Queue 1 **Idle**; Building Queue 2 on the **Town Center upgrade to Lv. 25**, 2 days 22 h 5 min left; Infantry training 6 h 3 min left, Cavalry and Archer 5 h 45 min _(2026-12-17)_
 * **Research Levels:** Battle tab, tier V, 17 Dec: Weapons Prep 2 / 6; Reprisal Tactics, Precision Targeting, Cavalry Charge and Bulwark Formations 1 / 6; Defensive Formations and Picket Lines 0 / 6; Special Defensive Training V and the techs below it still locked. Tier IV was in progress on 20 Nov (Special Defensive Training, Survival and Assault Techniques 4 / 5). The Growth and Economy trees were not opened; their totals are in the table below _(2026-12-17)_
 
 #### Tech Bonus Overview
@@ -125,21 +125,21 @@ is the city's storage plus those items. Custom Resource Chests are not counted (
 
 | Resource | In backpack items | In stock (city + items) | Updated |
 | :--- | :---: | :---: | :---: |
-| **Bread** | 876.28M | 1.28B (745.90M) | 2026-12-17 |
-| **Wood** | 853.61M | 1.29B (731.38M) | 2026-12-17 |
-| **Stone** | 170.81M | 259.76M (147.92M) | 2026-12-17 |
-| **Iron** | 46.03M | 79.85M (36.88M) | 2026-12-17 |
-| **Gold** | — | 4.11M (2.95M) | 2026-12-17 |
+| **Bread** | 876.48M | 1.28B (745.90M) | 2026-12-17 |
+| **Wood** | 853.82M | 1.29B (731.38M) | 2026-12-17 |
+| **Stone** | 170.84M | 259.98M (147.92M) | 2026-12-17 |
+| **Iron** | 46.32M | 80.19M (36.88M) | 2026-12-17 |
+| **Gold** | — | 4.08M (2.95M) | 2026-12-17 |
 | **Hero XP** | 60K | 190.23K (600.63K; spent on hero levels, inferred) | 2026-12-17 |
 | **Pet Food** | — | 1.47K (2.60K) | 2026-12-17 |
 
 | Speedup | Total time in the backpack | Updated |
 | :--- | :---: | :---: |
-| **General Speedup** | 20 h 45 min (4 h 36 min) | 2026-12-17 |
-| **Soldier Training Speedup** | 21 h 4 min (15 h 27 min) | 2026-12-17 |
-| **Construction Speedup** | 2 days 7 min (3 days 19 h 25 min) | 2026-12-17 |
-| **Research Speedup** | 2 h 30 min (11 h 36 min) | 2026-12-17 |
-| **Soldier Healing Speedup** | 4 days 20 h 51 min (2 days 17 h 8 min) | 2026-12-17 |
+| **General Speedup** | 1 h 40 min (20 h 45 min that morning) | 2026-12-17 |
+| **Soldier Training Speedup** | 5 h 10 min (21 h 4 min that morning) | 2026-12-17 |
+| **Construction Speedup** | 2 days 2 h 8 min (2 days 7 min that morning) | 2026-12-17 |
+| **Research Speedup** | 7 min (2 h 30 min that morning) | 2026-12-17 |
+| **Soldier Healing Speedup** | 4 days 22 h 52 min (4 days 20 h 51 min that morning) | 2026-12-17 |
 
 **Upgrade materials** (Backpack, Other tab, 17 Dec; names marked * are read from the icon only). _(2026-12-17)_
 

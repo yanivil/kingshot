@@ -21,22 +21,22 @@ then are inferred from their class and rarity, and powers marked "inferred" are 
 
 | Hero | Rarity | Class | Level | Stars / Ascension | Primary Assignments | Combat & Strategic Role | Updated |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| **Jabel (Jable)** | SSR / Mythic | Cavalry | Lv. 74 | 4-Star (Tier 4) | Arena (Back-L), Barricade 1, Guard Station, Terror & Beasts (`Ter`) | **Core Carry:** Primary burst damage dealer & rally leader | 2026-12-17 |
-| **Saul** | SSR / Mythic | Archer | Lv. 73 | 3-Star (Tier 1) | Stone (`Sto`), City Construction, Drill slot 8 | **Master Engineer:** Construction speed (+12%) & cost reduction (-12%), squad DEF (+8%) & HP (+12%), squad Lethality (+20%) | 2026-12-17 |
-| **Helga** | SSR / Mythic | Infantry | Lv. 73 | 1-Star (Tier 0) | Stone (`Sto`), Drill slot | **Valkyrie Tank:** Frontline stag charge AoE knockback & squad damage reduction | 2026-12-17 |
-| **Zoe** | SSR / Mythic | Infantry | Lv. 73 | 3-Star (Tier 2) | Drill slot; in no march, Arena or defense line-up | **Warrior Buffer:** squad Attack (+20%), 50% chance of +40% damage taken by enemies | 2026-12-17 |
-| **Howard** | SR / Epic | Infantry | Lv. 73 | 4-Star (Tier 3) | Arena (Front-L), Barricade 1, Guard Station, Terror & Beasts (`Ter`) | **Main Tank:** Frontline shields, AoE knockback & squad mitigation | 2026-12-17 |
-| **Diana** | SR / Epic | Archer | Lv. 74 | 5-Star | Arena (Back-C), Barricade 2, Guard Station, Terror & Beasts (`Ter` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-17 |
-| **Quinn** | SR / Epic | Archer | Lv. 74 | 4-Star (Tier 5) | Arena (Back-R), Barricade 1, Iron (`Iro`) | **Heavy Sniper:** Massive burst sniper & troop buffer | 2026-12-17 |
-| **Chenko** | SR / Epic | Cavalry | Lv. 73 | 4-Star (Tier 3) | Arena Offense (Front-R), Barricade 2 (Slot 2), Wood (`Woo`) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-17 |
-| **Gordon** | SR / Epic | Cavalry | Lv. 73 | 4-Star (Tier 4) | Arena Defense (Front-R), Barricade 2 (Slot 1), Iron (`Iro`) | **Combat Chef & Healer:** Team healing, +20% squad ATK & +20% squad HP | 2026-12-17 |
-| **Fahd** | SR / Epic | Cavalry | Lv. 1 | 3-Star (Tier 3) | Bread (`Bre`) | **Defensive Bruiser:** Frontline brawler & enemy debuffer | 2026-12-17 |
-| **Amane** | SR / Epic | Archer | Lv. 73 | 3-Star (Tier 2) | Reserve / Infirmary (Exorcism) / Drill slot | **Infirmary & Ranged Support:** Backline archery DPS & healing speed | 2026-12-17 |
-| **Yeonwoo** | SR / Epic | Archer | Lv. 73 | 3-Star (Tier 3) | Wood (`Woo`), Development, Drill slot | **Research Specialist:** Research speed (+12%) & +20% squad lethality | 2026-12-17 |
-| **Forrest** | Rare (Blue) | Infantry | Lv. 73 | 4-Star (Tier 2) | Wood (`Woo` Lead) | **Lumber Specialist:** Sawmill production (+25%) & gathering speed (+25%) | 2026-12-17 |
-| **Olive** | Rare (Blue) | Archer | Lv. 73 | 4-Star (Tier 2) | Bread (`Bre` Lead) (Drill instructor until 27 Oct; Seth took her place by 5 Nov) | **Food Specialist:** Mill production (+25%) & gathering speed (+20%) | 2026-12-17 |
-| **Seth** | Rare (Blue) | Infantry | Lv. 73 | 4-Star (Tier 2) | Iron (`Iro` Lead), Drill instructor | **Iron Specialist:** Mine production (+25%) & gathering speed (+25%) | 2026-12-17 |
-| **Edwin** | Rare (Blue) | Cavalry | Lv. 1 | 4-Star (Tier 2) | Stone (`Sto` Lead) | **Stone Specialist:** Quarry production (+20%) & gathering speed (+20%) | 2026-12-17 |
+| **Jabel (Jable)** | SSR / Mythic | Cavalry | Lv. 74 | 4-Star (Tier 4) | Arena (Back-L), Barricade 1, Guard Station, Governor 1 (`Go1` Lead) | **Core Carry:** Primary burst damage dealer & rally leader | 2026-12-17 |
+| **Saul** | SSR / Mythic | Archer | Lv. 73 | 3-Star (Tier 1) | Terror 1 (`Te1`), Governor 2 (`Go2`), City Construction, Drill slot 8 | **Master Engineer:** Construction speed (+12%) & cost reduction (-12%), squad DEF (+8%) & HP (+12%), squad Lethality (+20%) | 2026-12-17 |
+| **Helga** | SSR / Mythic | Infantry | Lv. 73 | 1-Star (Tier 0) | Terror 2 (`Te2`), Drill slot | **Valkyrie Tank:** Frontline stag charge AoE knockback & squad damage reduction | 2026-12-17 |
+| **Zoe** | SSR / Mythic | Infantry | Lv. 73 | 3-Star (Tier 2) | Governor 1 (`Go1`), Drill slot | **Warrior Buffer:** squad Attack (+20%), 50% chance of +40% damage taken by enemies | 2026-12-17 |
+| **Howard** | SR / Epic | Infantry | Lv. 73 | 4-Star (Tier 3) | Arena (Front-L), Barricade 1, Guard Station, Terror 1 (`Te1`), Governor 2 (`Go2`) | **Main Tank:** Frontline shields, AoE knockback & squad mitigation | 2026-12-17 |
+| **Diana** | SR / Epic | Archer | Lv. 74 | 5-Star | Arena (Back-C), Barricade 2, Guard Station, Beast 1 (`Be1` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-17 |
+| **Quinn** | SR / Epic | Archer | Lv. 74 | 4-Star (Tier 5) | Arena (Back-R), Barricade 1, Governor 1 (`Go1`) | **Heavy Sniper:** Massive burst sniper & troop buffer | 2026-12-17 |
+| **Chenko** | SR / Epic | Cavalry | Lv. 73 | 4-Star (Tier 3) | Arena Offense (Front-R), Barricade 2 (Slot 2), Terror 1 (`Te1` Lead), Governor 2 (`Go2` Lead) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-17 |
+| **Gordon** | SR / Epic | Cavalry | Lv. 73 | 4-Star (Tier 4) | Arena Defense (Front-R), Barricade 2 (Slot 1), Terror 2 (`Te2`) | **Combat Chef & Healer:** Team healing, +20% squad ATK & +20% squad HP | 2026-12-17 |
+| **Fahd** | SR / Epic | Cavalry | Lv. 1 | 3-Star (Tier 3) | Beast 2 (`Be2` Lead) | **Defensive Bruiser:** Frontline brawler & enemy debuffer | 2026-12-17 |
+| **Amane** | SR / Epic | Archer | Lv. 73 | 3-Star (Tier 2) | Beast 2 (`Be2`), Infirmary (Exorcism) / Drill slot | **Infirmary & Ranged Support:** Backline archery DPS & healing speed | 2026-12-17 |
+| **Yeonwoo** | SR / Epic | Archer | Lv. 73 | 3-Star (Tier 3) | Terror 2 (`Te2` Lead), Development, Drill slot | **Research Specialist:** Research speed (+12%) & +20% squad lethality | 2026-12-17 |
+| **Forrest** | Rare (Blue) | Infantry | Lv. 73 | 4-Star (Tier 2) | Beast 1 (`Be1`) | **Lumber Specialist:** Sawmill production (+25%) & gathering speed (+25%) | 2026-12-17 |
+| **Olive** | Rare (Blue) | Archer | Lv. 73 | 4-Star (Tier 2) | In no squad; bread gathering by hand (Drill instructor until 27 Oct; Seth took her place by 5 Nov) | **Food Specialist:** Mill production (+25%) & gathering speed (+20%) | 2026-12-17 |
+| **Seth** | Rare (Blue) | Infantry | Lv. 73 | 4-Star (Tier 2) | Beast 2 (`Be2`), Drill instructor | **Iron Specialist:** Mine production (+25%) & gathering speed (+25%) | 2026-12-17 |
+| **Edwin** | Rare (Blue) | Cavalry | Lv. 1 | 4-Star (Tier 2) | Beast 1 (`Be1`) | **Stone Specialist:** Quarry production (+20%) & gathering speed (+20%) | 2026-12-17 |
 
 ## Heroes Not Yet Recruited
 
