@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `troops.md`, `lineups.md`, `hero.md`: the six squads `Te1`, `Te2`, `Be1`, `Be2`, `Go1` and `Go2`, saved in the game on 17 Dec at the
+  owner's request, replace the old presets; 294,552 troops. `play_tasks.md`: rallies use `Te1`.
+- `profile.md`: speedups, resources, gems, power and queues read again on 17 Dec at 10:25 UTC. Cards: speedups card
+  recalculated, new defense march for tab 8; squads and Infantry training cards removed (done).
 - `data/manual.json` cards: the 18 Dec speedup card now covers general speedups and the idle building queue; the Infantry
   training card no longer mentions the removed gathering squads.
 - `data/manual.json` cards: six squads (Terror, Beast and Governor, 1 and 2) replace the Att and Iron cards and the gathering

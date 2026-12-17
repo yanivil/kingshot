@@ -132,63 +132,23 @@
   },
   "recommendations": [
     {
-      "id": "sg-stage4-train-infantry",
-      "priority": 1,
-      "type": "Events",
-      "what": "Today: train 3,800 Infantry (Strongest Governor)",
-      "summary": "All three training queues were idle. 3,800 Elite Infantry score 87,400 points: past the 190,000 target, and Infantry limits your full marches. The stage ends 00:00 UTC.",
-      "why": "Strongest Governor stage 4, Combat Training, ends at 00:00 UTC on 18 Dec (02:00 Israel time). You have 120,000 points and the next target is 190,000. Each Lv. 8 (Elite) troop trained scores 23 points, so 3,044 troops reach it; its reward shows 11 gold-bordered books, a medal, 40 stone and 9 iron packs of 10K. Infantry is the best choice: two full marches take 99,710 of your 105,861, so it is what limits a third. Infantry, Cavalry and Archer training were all idle at 10:00 Israel time.",
-      "changes": [
-        {
-          "where": "Elite Infantry",
-          "before": [
-            "105,861"
-          ],
-          "after": [
-            "about 109,700"
-          ],
-          "note": "More for parallel marches"
-        }
-      ],
-      "steps": [
-        "Barracks → train 3,800 Elite Infantry (Lv. 8).",
-        "Start Cavalry and Archers too: every Elite troop scores 23 points.",
-        "Events → Strongest Governor: claim 190,000 when it turns green, before 00:00 UTC.",
-        "19 Dec is Combat Training again by the guide (stage 6): have the three queues free that day."
-      ],
-      "evidence": [
-        "profile.md Events, 17 Dec: stage 4, 120,000 points, next target 190,000, 23 points for each Lv. 8 troop",
-        "profile.md side panel, 17 Dec: all three training queues idle",
-        "troops.md, 17 Dec: 105,861 Infantry; the squads plan takes about 49,900 for each full march",
-        "kingshotguide.org Strongest Governor guide (Sep 2025): stage 6 scores the same 23 points for each Lv. 8 troop"
-      ],
-      "cost": "Training resources and time (not recorded)",
-      "confidence": [
-        "Verified",
-        "Unverified"
-      ],
-      "heroes": [],
-      "note": "Verified: points, target, idle queues, troop counts. Unverified: whether a batch scores when it starts or when it finishes; if it is when it finishes, pick a batch that ends before 00:00 UTC."
-    },
-    {
       "id": "sg-stage5-construction-speedups",
       "priority": 2,
       "type": "Events",
       "what": "18 Dec: use the construction speedups on Town Center 25",
-      "summary": "By a guide, stage 5 gives 30 points per speedup minute. Construction speedups plus about 8 h 23 min of general ones finish Town Center 25. Put the last 12 h 22 min on a second building.",
-      "why": "You want to use all your speedups on construction (17 Dec). Strongest Governor stage 5 runs on 18 Dec (UTC); a guide lists 30 points for each speedup minute used that day. Town Center 25 had 3 days 9 min left on 17 Dec at 08:21 UTC, so about 56 h 30 min will be left at 00:00 UTC if nothing else shortens it. You have 48 h 7 min of construction speedups and 20 h 45 min of general ones, 68 h 52 min in all: up to 123,960 points. Building Queue 1 was idle on 17 Dec, so a second upgrade can take the rest. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
+      "summary": "By a guide, stage 5 gives 30 points per speedup minute. Your construction and general speedups (51 h 48 min) score about 93,200 and leave about 4 h 43 min of the upgrade.",
+      "why": "You want to use all your speedups on construction (17 Dec). Strongest Governor stage 5 runs on 18 Dec (UTC); a guide lists 30 points for each speedup minute used that day. Town Center 25 had 2 days 22 h 5 min left on 17 Dec at 10:26 UTC, so about 56 h 31 min will be left at 00:00 UTC. You have 2 days 2 h 8 min of construction speedups and 1 h 40 min of general ones (20 h 45 min that morning): 3,108 minutes, 93,240 points. Town Center 25 raises the Lv 74 hero cap and opens Drill Camp slot 10 and, by guides, Governor Charms. Speedups were on the alliance's list for the first KvK, which ended on 7 Dec by the tracker.",
       "steps": [
-        "Today: start an upgrade longer than 13 hours in Building Queue 1.",
         "After 00:00 UTC on 18 Dec (02:00 Israel time), open Events → Strongest Governor and check the list icon: speedups should score in stage 5.",
-        "If they do, use the construction speedups on the Town Center first, then general ones until it is done. No gems.",
-        "Use the last general speedups on the Building Queue 1 upgrade.",
-        "If they do not, keep them for a stage that lists them."
+        "If they do, use all construction speedups on the Town Center, then the general ones. No gems.",
+        "If they do not, keep them for a stage that lists them.",
+        "Building Queue 1 is idle: start any upgrade there now."
       ],
       "evidence": [
-        "profile.md, 17 Dec: construction speedups 2 days 7 min, general 20 h 45 min; Town Center 25 upgrading; Building Queue 1 idle",
+        "profile.md, 17 Dec 10:25 UTC: construction speedups 2 days 2 h 8 min, general 1 h 40 min; Town Center 25 upgrading; Building Queue 1 idle",
         "kingshotguide.org Strongest Governor guide (Sep 2025): stage 5, 30 points per minute of construction, research or training speedup"
       ],
-      "cost": "All construction (2 days 7 min) and general (20 h 45 min) speedups",
+      "cost": "All construction (2 days 2 h 8 min) and general (1 h 40 min) speedups",
       "confidence": [
         "Verified",
         "Inferred",
@@ -198,235 +158,12 @@
       "note": "Verified: the speedups, the upgrade and the idle queue. Inferred: the time left on 18 Dec. Unverified: the stage 5 scoring (a 2025 guide), and that general speedups score too. Keep the speedups if the alliance is already saving for another KvK."
     },
     {
-      "id": "squads-in-pairs",
-      "priority": 3,
-      "type": "Formations",
-      "what": "Six squads: Terror 1 and 2, Beast 1 and 2, Governor 1 and 2",
-      "summary": "Three heroes in each squad and no gathering tabs. Two full marches and both Beast marches can be out together. Governor 2 has the same heroes as Terror 1, so send only one of those two.",
-      "why": "You asked for pairs that can go out in parallel. Now Ter and Att share Jabel and Howard. In this plan each hero is in one squad only, except that Governor 2 repeats Terror 1: you do not have enough strong heroes for a sixth separate squad. Governor: Jabel, Zoe and Quinn, your strongest attackers; Zoe gives Infantry Attack and Defense +129.37% against +116.09% with Howard. Terror: Chenko and Yeonwoo go first because guides say a joiner brings only the first hero's top skill, and theirs is Lethality +20% for all squads; Diana's, first in Ter today, only cuts stamina. Beast: Diana (stamina -20%) and Fahd (solo hunting speed +80%) lead. Edwin joins Beast 1 for the Cavalry bonus (+62.44%, read 17 Nov) and Seth joins Beast 2 for the Infantry bonus. Beasts are far weaker than your marches (the Lv 21 Lion recommended 3.0M on 25 Oct), so 45,000 troops are enough, mostly Cavalry and Archers, because two full marches leave only about 6,000 Infantry. You have 4 march queues. You asked to remove the iron and stone squads, so the gathering presets go; Forrest is the only hero left free.",
-      "changes": [
-        {
-          "where": "Tab 1 Te1: Terror 1",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Diana",
-                "Howard",
-                "Jabel"
-              ],
-              "after": [
-                "Chenko",
-                "Howard",
-                "Saul"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "49,875 Infantry",
-                "19,950 Cavalry",
-                "29,925 Archers"
-              ],
-              "after": [
-                "49,835 Infantry",
-                "19,934 Cavalry",
-                "29,901 Archers"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 2 Te2: Terror 2",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Seth",
-                "Gordon",
-                "Quinn"
-              ],
-              "after": [
-                "Yeonwoo",
-                "Gordon",
-                "Helga"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "54,840 Infantry"
-              ],
-              "after": [
-                "49,835 Infantry",
-                "19,934 Cavalry",
-                "29,901 Archers"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 3 Be1: Beast 1",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Edwin",
-                "Helga",
-                "Saul"
-              ],
-              "after": [
-                "Diana",
-                "Edwin",
-                "Amane"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "47,599 Cavalry"
-              ],
-              "after": [
-                "3,000 Infantry",
-                "26,000 Cavalry",
-                "16,000 Archers"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 4 Be2: Beast 2",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Forrest",
-                "Chenko",
-                "Yeonwoo"
-              ],
-              "after": [
-                "Fahd",
-                "Olive",
-                "Seth"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "54,818 Infantry"
-              ],
-              "after": [
-                "3,000 Infantry",
-                "26,000 Cavalry",
-                "16,000 Archers"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 5 Go1: Governor 1",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Olive",
-                "Fahd"
-              ],
-              "after": [
-                "Jabel",
-                "Zoe",
-                "Quinn"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "44,746 Archers"
-              ],
-              "after": [
-                "49,875 Infantry",
-                "19,950 Cavalry",
-                "29,925 Archers"
-              ]
-            }
-          ]
-        },
-        {
-          "where": "Tab 6 Go2: Governor 2 (Terror 1 heroes)",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Jabel",
-                "Howard",
-                "Quinn"
-              ],
-              "after": [
-                "Chenko",
-                "Howard",
-                "Saul"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "49,875 Infantry",
-                "19,950 Cavalry",
-                "29,925 Archers"
-              ],
-              "after": [
-                "49,835 Infantry",
-                "19,934 Cavalry",
-                "29,901 Archers"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Avatar → Squad → Formations → tab 1.",
-        "Set the heroes in the order shown (the first one leads), then the troops, then Save.",
-        "Repeat for tabs 2 to 6. Name them Te1, Te2, Be1, Be2, Go1 and Go2 (a name has 3 characters).",
-        "Send one Beast march first and check the injured count before using both."
-      ],
-      "evidence": [
-        "troops.md, 17 Dec: 105,861 / 93,165 / 93,459 troops, base 60,100, 4 march queues, 8 open tabs",
-        "hero.md, 17 Dec: march skills and troop capacity of the heroes",
-        "kingshotguide.org Bear event guide (Mar 2026) and kingshotguides.com Advanced Rally Guide: a joiner brings one skill",
-        "kingshotguides.com troop setup guide (Aug 2025): 50 / 20 / 30"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred",
-        "Unverified"
-      ],
-      "heroes": [
-        "Chenko",
-        "Howard",
-        "Saul",
-        "Yeonwoo",
-        "Gordon",
-        "Helga",
-        "Diana",
-        "Amane",
-        "Fahd",
-        "Olive",
-        "Jabel",
-        "Zoe",
-        "Quinn",
-        "Edwin",
-        "Seth"
-      ],
-      "note": "Verified: heroes, skills, troops. Inferred: capacities, and that 45,000 troops beat the beasts you hunt now. Unverified: the one-skill rule for joiners. If Terror 1 is out, use Terror 2 as Governor 2. If joining a Terror rally costs more stamina without Diana, swap Diana with Saul."
-    },
-    {
       "id": "quinn-5-star",
       "priority": 4,
       "type": "Heroes",
       "what": "20 Dec: Quinn to 5-Star with 28 general shards",
       "summary": "Quinn has 72 of 100 shards for the last step, and you have 31 general Epic shards. On 20 Dec each Epic shard used also scores 1,220 Strongest Governor points, by a guide.",
-      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, in both Arena squads (the attack squad as of 21 Nov), Barricade 1, the Guard Station and Att. 72 of Quinn's shards and 28 general Epic shards make 100. The other choice, Howard (85 / 100), gives one tier, not a full star. Stage 7, Hero Development, is on 20 Dec; a guide lists 1,220 points for each Epic shard used, so 100 shards would score 122,000.",
+      "why": "Quinn is at 4-Star Tier 5, one step from 5-Star, in both Arena squads (the attack squad as of 21 Nov), Barricade 1, the Guard Station and Governor 1 (Go1). 72 of Quinn's shards and 28 general Epic shards make 100. The other choice, Howard (85 / 100), gives one tier, not a full star. Stage 7, Hero Development, is on 20 Dec; a guide lists 1,220 points for each Epic shard used, so 100 shards would score 122,000.",
       "steps": [
         "On 20 Dec (from 02:00 Israel time) open Events → Strongest Governor and check that Epic shards score.",
         "Heroes → Quinn → the arrow beside the stars: check that 28 general shards fill the bar to 100 / 100.",
@@ -454,7 +191,7 @@
       "priority": 5,
       "type": "Formations",
       "what": "Save a Bear Hunt march in the empty tab 7",
-      "summary": "Guides want mostly Archers against the bear: 10 / 20 / 70 for Generation 2. Your marches are 50 / 20 / 30. Zoe, Jabel and Quinn can take 69,825 Archers; you have 93,459.",
+      "summary": "Guides want mostly Archers against the bear: 10 / 20 / 70 for Generation 2. Your squads are 50 / 20 / 30 or 30 / 40 / 30. Zoe, Jabel and Quinn can take 69,825 Archers; you have 93,559.",
       "why": "No preset fits Bear Hunt. The Bear event guide gives 10% Infantry, 20% Cavalry, 70% Archers for Generation 2 rallies you lead, with Zoe, Jabel and Merlin, or Quinn in Merlin's place. An older guide says 10 / 10 / 80, so both want Archers. Capacity is 60,100 + 13,190 + 13,230 + 13,230 = 99,750. When you join someone else's rally, the guide says only your first hero's top-right skill counts, so put Jabel first, and send no Infantry.",
       "changes": [
         {
@@ -484,10 +221,10 @@
       "steps": [
         "Avatar → Squad → Formations → tab 7.",
         "Add Zoe, Jabel and Quinn; set 9,975 Infantry, 19,950 Cavalry and 69,825 Archers (99,750).",
-        "Save. To join another rally, put Jabel first and send 19,950 Cavalry and 79,800 Archers."
+        "Save it as Bea. To join another rally, put Jabel first and send 19,950 Cavalry and 79,800 Archers."
       ],
       "evidence": [
-        "troops.md, 17 Dec: tab 7 empty; 93,459 Archers; base 60,100",
+        "troops.md, 17 Dec: tab 7 empty; 93,559 Archers; base 60,100",
         "kingshotguide.org Bear event guide (1 Mar 2026): 10 / 20 / 70, Zoe, Jabel, Merlin or Quinn; joiners 0 / 20 / 80",
         "kingshotguides.com troop setup guide (Aug 2025): 10 / 10 / 80"
       ],
@@ -502,7 +239,62 @@
         "Jabel",
         "Quinn"
       ],
-      "note": "Verified: troops and the empty tab. Inferred: the capacity. Unverified: the ratios and the joining rule. Your alliance's Bear Hunt times are not recorded. It uses the Governor 1 heroes, so only one of the two can go out."
+      "note": "Verified: troops and the empty tab. Inferred: the capacity. Unverified: the ratios and the joining rule. Your alliance's Bear Hunt times are not recorded. It uses the Governor 1 (Go1) heroes, so only one of the two can go out."
+    },
+    {
+      "id": "defense-preset-tab8",
+      "priority": 5,
+      "type": "Formations",
+      "what": "Save a defense march in the empty tab 8",
+      "summary": "For reinforcing an ally's city or holding a building: Howard, Gordon and Quinn cut the damage you take and add Health. Guides give 60 / 20 / 20 for defense; all your squads are for attack.",
+      "why": "Your six squads attack or hunt. Howard (16% less damage taken, 16% less enemy Attack), Quinn (16% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 60,100 + 13,190 + 13,190 + 13,230 = 99,710.",
+      "changes": [
+        {
+          "where": "Tab 8 (defense)",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [],
+              "after": [
+                "Howard",
+                "Gordon",
+                "Quinn"
+              ]
+            },
+            {
+              "label": "Troops",
+              "before": [],
+              "after": [
+                "59,826 Infantry",
+                "19,942 Cavalry",
+                "19,942 Archers"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Avatar → Squad → Formations → tab 8.",
+        "Add Howard, Gordon and Quinn; set 59,826 Infantry, 19,942 Cavalry and 19,942 Archers.",
+        "Save by ratio as Def."
+      ],
+      "evidence": [
+        "troops.md, 17 Dec: tab 8 empty; 107,728 Infantry",
+        "hero.md, 17 Dec: march skills of Howard, Gordon and Quinn",
+        "kingshotguides.com troop setup guide (Aug 2025): 60 / 20 / 20 for defense"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Howard",
+        "Gordon",
+        "Quinn"
+      ],
+      "note": "Verified: skills and the empty tab. Inferred: the capacity. Unverified: the ratio. Its heroes are also in Te1, Te2, Go1 and Go2, so it goes out instead of them."
     },
     {
       "id": "taming-marks-cheetah",
@@ -561,8 +353,8 @@
       "ready": false,
       "waitingFor": "Town Center 25 (3 days 9 min left on 17 Dec, 08:21 UTC), which opens Drill Camp slot 10.",
       "what": "Drill Camp slot 10: Fahd",
-      "summary": "Fahd leads the planned Beast 2 squad at Lv 1. In slot 10 he rises to Lv 73 for free.",
-      "why": "A hero in a Drill slot takes the Level Minimum (73 now). Fahd (Epic Cavalry) leads Beast 2 in the squads plan, so his level makes that march stronger. Edwin, also Lv 1, is only the second hero of Beast 1 and has no battle skill.",
+      "summary": "Fahd leads Beast 2 at Lv 1 and brings 65 troops. In slot 10 he rises to Lv 73 for free, and Beast 2 grows from 86,545 to 99,670 troops.",
+      "why": "A hero in a Drill slot takes the Level Minimum (73 now) and brings 13,190 troops. Fahd (Epic Cavalry) leads Beast 2 (Be2), saved by ratio, so the squad fills the new room by itself. Edwin, also Lv 1, would give Beast 1 the same room but has no battle skill.",
       "changes": [
         {
           "where": "Drill Camp slot 10",
@@ -588,7 +380,7 @@
         "Fahd",
         "Edwin"
       ],
-      "note": "Verified: the slot and levels. Inferred: that Fahd gains more from it than Edwin."
+      "note": "Verified: the slot, levels and squads. Inferred: the new size (60,100 + 3 × 13,190)."
     },
     {
       "id": "drill-xp-chenko-olive-74",
@@ -623,16 +415,16 @@
       "priority": 9,
       "type": "Events",
       "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 17,929 (10,729 and 7,200 in items, 17 Dec).",
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker, and 22,500 gems: you have 11,829 (4,629 and 7,200 in items, 17 Dec).",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "A guide calls Petra the hero to save for. You have 17,929 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 4,571 more are needed.",
-      "why": "You have 10,729 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
+      "summary": "A guide calls Petra the hero to save for. You have 11,829 gems with the items in your Backpack; 15 Roulette spins, the least it advises, cost 22,500, so 10,671 more are needed.",
+      "why": "You have 4,629 gems and 7,200 more in Backpack items (7 × 1,000, 2 × 100). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when she appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 (52,500 gems) the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, 18 days away, though the hero may reach the Roulette later than that. Hero Roulette in the current week ends on 17 Dec.",
       "steps": [
         "Do not spin the Roulette now; leave the gem items in the Backpack.",
         "After 4 Jan, check Events → Hero Roulette for Petra, and spin with at least 22,500 gems."
       ],
       "evidence": [
-        "profile.md, 17 Dec: 10,729 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "profile.md, 17 Dec: 4,629 gems and 7,200 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
         "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
         "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120"
       ],

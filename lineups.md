@@ -85,7 +85,7 @@ The three heroes who defend the city. The screen says: "Your City will burn for 
 
 * **Combined Hero Power:** 2.7M (Guard Station screen, 17 Dec; the hero powers add up to 2,798,532. 2.2M on 20 Nov) _(2026-12-17)_
 * **Status:** Intact, City Defense 20,000 / 20,000 (the screen says "City Defense maxed"; 15,000 / 15,000 on 20 Nov) _(2026-12-17)_
-* **Guards Locked:** No (the box "Garrisoned heroes cannot be deployed" is unticked, so these heroes can leave on marches; Jabel and Howard are in `Ter` and `Att`, Quinn in `Iro` and `Att`) _(2026-12-17)_
+* **Guards Locked:** No (the box "Garrisoned heroes cannot be deployed" is unticked, so these heroes can leave on marches; Jabel and Quinn are in `Go1`, Howard in `Te1` and `Go2`) _(2026-12-17)_
 
 | Slot | Hero | Class | Rarity | Level | Hero Power (screen) | Updated |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -103,9 +103,9 @@ the 20 Nov hero screens (884,890, 671,099 and 682,725). _(2026-11-20)_
 
 | Preset Name | Tag | Primary Lead | Deputy 1 | Deputy 2 | Troop Allocation | Combat Power | Updated |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Terror & Beasts** | `Ter` | Diana (Lv. 74) | Howard (Lv. 73) | Jabel (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 33,616,466 | 2026-12-17 |
-| **Iron Gathering** | `Iro` | Seth (Lv. 73) | Gordon (Lv. 73) | Quinn (Lv. 74) | 55% Inf / 0% Cav / 0% Arc | 15,981,374 | 2026-12-17 |
-| **Stone Gathering** | `Sto` | Edwin (Lv. 1) | Helga (Lv. 73) | Saul (Lv. 73) | 0% Inf / 55% Cav / 0% Arc | 13,712,586 | 2026-12-17 |
-| **Wood Gathering** | `Woo` | Forrest (Lv. 73) | Chenko (Lv. 73) | Yeonwoo (Lv. 73) | 55% Inf / 0% Cav / 0% Arc | 15,887,681 | 2026-12-17 |
-| **Bread Gathering** | `Bre` | Olive (Lv. 73) | Fahd (Lv. 1) | — | 0% Inf / 0% Cav / 61% Arc | 12,951,890 | 2026-12-17 |
-| **Attack** | `Att` | Jabel (Lv. 74) | Howard (Lv. 73) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 34,098,617 | 2026-12-17 |
+| **Terror 1** | `Te1` | Chenko (Lv. 73) | Howard (Lv. 73) | Saul (Lv. 73) | 50% Inf / 20% Cav / 30% Arc | 32,364,716 | 2026-12-17 |
+| **Terror 2** | `Te2` | Yeonwoo (Lv. 73) | Gordon (Lv. 73) | Helga (Lv. 73) | 50% Inf / 20% Cav / 30% Arc | 28,919,794 | 2026-12-17 |
+| **Beast 1** | `Be1` | Diana (Lv. 74) | Edwin (Lv. 1) | Forrest (Lv. 73) | 30% Inf / 40% Cav / 30% Arc | 25,880,043 | 2026-12-17 |
+| **Beast 2** | `Be2` | Fahd (Lv. 1) | Amane (Lv. 73) | Seth (Lv. 73) | 30% Inf / 40% Cav / 30% Arc | 25,089,073 | 2026-12-17 |
+| **Governor 1** | `Go1` | Jabel (Lv. 74) | Zoe (Lv. 73) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 34,721,548 | 2026-12-17 |
+| **Governor 2** | `Go2` | Chenko (Lv. 73) | Howard (Lv. 73) | Saul (Lv. 73) | 50% Inf / 20% Cav / 30% Arc | 32,364,716 | 2026-12-17 |

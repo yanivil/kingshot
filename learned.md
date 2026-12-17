@@ -108,16 +108,16 @@ Ascension calculator.
 - **March size:** a preset's march size is a base plus its heroes' Troop Capacity.
   - The base was 56,600 on 20 Nov. It rose by 1,000 when the research total Troops Deployment Capacity went from +7,100 to
     +8,100 (inferred; the numbers match exactly).
-  - The gathering presets send 55% of their capacity (61% for `Bre`).
-- **One march per hero:** a hero can be in only one march at a time (community rule). `Ter` and `Att` share Jabel and
-  Howard but mostly take turns: the owner said on 21 Nov they go out alone about 95% of the time and together about
-  5%. troops.md marks `Att` "Alternative to: `Ter`", so the dashboard shows a note, not a conflict. When both go
-  out, Jabel and Howard can be in only one of them. With 47,795 Infantry each and 69,530 in total, they cannot both
-  go out full anyway. Quinn in
-  `Iro` and `Att` is a real clash; the six-squads card ends it by dropping the gathering presets.
-
+  - The gathering presets sent 55% of their capacity until 17 Dec, when the squads replaced them.
+- **One march per hero:** a hero can be in only one march at a time (community rule). `Te1` and `Go2` have the same
+  heroes, so only one of them can go out; troops.md marks `Go2` "Alternative to: `Te1`".
+- **One hero of each type:** a squad takes one Infantry, one Cavalry and one Archer hero (seen on the Select Heroes list, 17 Dec).
+- **Saving a squad:** changing a hero resets the troops to a third each. A troop number is typed in its box and is cut to the room
+  left, so lower the other types first. Save → choose the tab → name (1–3 letters or numbers) → quantity or ratio → Confirm.
+  Only when the owner asks.
+- **Fill the marches:** the owner wants squads at full capacity, not smaller ones kept for running four in parallel (17 Dec).
 - **Squads in pairs** (owner, 17 Dec): the owner wants Terror 1 and 2, Beast 1 and 2 and Governor 1 and 2, to send in parallel.
-  Two full marches use almost all the Infantry (99,710 of 105,861), so Beast marches are mostly Cavalry and Archers.
+  One Terror or Governor squad and both Beast squads fit at full size; two Terror or Governor squads use 99,710 of the Infantry.
 - **Gathering needs one hero:** only the matching hero's skill speeds it up; the others add unused capacity (inferred, 17 Dec).
   The owner does not want iron and stone squads (17 Dec).
 
@@ -201,7 +201,7 @@ Take one tap at a time and look at the screen before the next one.
 
 | Action | Taps |
 | :--- | :--- |
-| Join a rally (task 12) | Skull (≈ 421, 372) → War → Rally tab → green **+** on the rally card (≈ 410, 281) → the march screen opens with `Ter` loaded → **Deploy** (≈ 351, 957) |
+| Join a rally (task 12) | Skull (≈ 421, 372) → War → Rally tab → green **+** on the rally card (≈ 410, 281) → the march screen opens with the first squad (`Te1`) loaded → **Deploy** (≈ 351, 957) |
 | Alliance help (task 2) | The hand (≈ 340, 899), straight after the screenshot that shows it |
 | Mail (task 11) | Envelope (≈ 421, 848; at y 890 the tap hits the chat bar). The X at the top right (≈ 434, 57) closes Mail and the chat |
 | Heal (task 4) | The green **+** above the infirmary → **Heal**. Never **Finish** |
@@ -249,7 +249,7 @@ Take one tap at a time and look at the screen before the next one.
 
 - **What to play:** only the tasks in `play_tasks.md`, added from the owner's own words.
   - Help and join rallies first, at once (20 Nov).
-  - Join with `Ter`; if its heroes are busy, join with what is free.
+  - Join with the first squad, `Te1` (the owner said `Ter`, its old name); if its heroes are busy, join with what is free.
 - **When to play:** check every 30 seconds with the watcher (20 Nov). When the owner says "when done, stop playing"
   (20 Nov), finish the current task and stop the watcher.
 - **Merging:** split data updates into small chunks and merge each one (20 Nov).
