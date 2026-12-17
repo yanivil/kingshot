@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `hero.md`: Hero Stats panels of Zoe and Howard (17 Dec); the Att card now compares their march stats.
 - `profile.md`: new Pets section (five pets, 17 Dec) and upgrade materials from the Backpack; `hero.md`: shards and book counts.
   Cards: Quinn to 5-Star, Cheetah advance, Taming Marks; the gear card now waits for materials. `CLAUDE.md` and
   `learned.md`: where to read pets and materials.

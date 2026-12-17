@@ -199,8 +199,8 @@
       "priority": 3,
       "type": "Formations",
       "what": "Att: put Zoe in place of Howard",
-      "summary": "Zoe is in no march. Her skills add damage (+20% squad Attack, 50% chance of +40% damage); Howard's only protect. Att keeps its 99,750 troops, and Howard stays free for Ter.",
-      "why": "Att is the attack preset (Jabel lead, Howard, Quinn). Zoe (Mythic Infantry, Lv 73) brings the same troop capacity as Howard (+13,190) and the same class. Her march skills are offensive: Charisma +20% squad Attack, Infinite Arsenal a 50% chance that enemies take 40% more damage, Sundering Wound a 20% chance of 32% damage per turn for 3 turns. Howard's are defensive: 16% less damage taken and 16% less enemy Attack. Their hero powers are close (752,700 against 776,500). It also leaves only Jabel shared between Ter and Att. Keep Howard in Att when you expect a counter-attack. Guides agree on the trio: the Bear event guide's free-to-play line for Generation 2 is Zoe, Jabel and Quinn (as Merlin's replacement), and the troop guide gives 50 / 20 / 30 for attacks on players, the split Att already has.",
+      "summary": "For attacking, Zoe gives your Infantry more Attack and Lethality, and her skills add damage. Howard protects better: keep him for defense and Ter. Att keeps its 99,750 troops.",
+      "why": "Att is the attack preset (Jabel lead, Howard, Quinn). Zoe (Mythic Infantry, Lv 73) brings the same troop capacity as Howard (+13,190) and the same class. Her march skills are offensive: Charisma +20% squad Attack, Infinite Arsenal a 50% chance that enemies take 40% more damage, Sundering Wound a 20% chance of 32% damage per turn for 3 turns. Howard's are defensive: 16% less damage taken and 16% less enemy Attack. Their hero powers are close (752,700 against 776,500). It also leaves only Jabel shared between Ter and Att. Keep Howard in Att when you expect a counter-attack. Guides agree on the trio: the Bear event guide's free-to-play line for Generation 2 is Zoe, Jabel and Quinn (as Merlin's replacement), and the troop guide gives 50 / 20 / 30 for attacks on players, the split Att already has. Their Hero Stats panels (17 Dec) show the march bonus for Infantry: Attack and Defense +129.37% with Zoe against +116.09% with Howard, Lethality +36.60% against +30.60%, Health +26.40% against +30.60%. So Zoe is the stronger attacker, and Howard the better protector, with slightly more hero power.",
       "changes": [
         {
           "where": "Att (Attack)",
@@ -243,7 +243,8 @@
         "hero.md, 17 Dec: Zoe's and Howard's march skills, capacity +13,190 each, hero power 752,700 and 776,500",
         "troops.md, Deploy screen of 17 Dec: Att Jabel, Howard, Quinn, 99,750 troops; Zoe in no preset",
         "kingshotguide.org Bear event guide (1 Mar 2026): Zoe, Jabel, Merlin, or Quinn in Merlin's place",
-        "kingshotguides.com troop setup guide (Aug 2025): 50 / 20 / 30 for PvP"
+        "kingshotguides.com troop setup guide (Aug 2025): 50 / 20 / 30 for PvP",
+        "hero.md, Hero Stats panels of 17 Dec: Zoe and Howard, Expedition values"
       ],
       "cost": "None",
       "confidence": [
@@ -255,7 +256,7 @@
         "Zoe",
         "Howard"
       ],
-      "note": "Verified: the skills, capacities and presets. Inferred: that her damage skills are worth more than Howard's protection in an attack."
+      "note": "Verified: the march stats, skills, capacities and presets. Inferred: that more damage matters more than protection in an attack; no battle with Zoe has been compared."
     },
     {
       "id": "quinn-5-star",
