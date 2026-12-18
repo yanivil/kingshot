@@ -22,6 +22,7 @@ with ✓.
 
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
+| `WEEWOO2GETHER` | Not recorded | Unverified: found by the automated gift-code check on 18 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-18 |
 
 ## Expired Codes
 
