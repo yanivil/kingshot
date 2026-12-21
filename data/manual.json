@@ -132,34 +132,6 @@
   },
   "recommendations": [
     {
-      "id": "sg-stage5-construction-speedups",
-      "priority": 2,
-      "type": "Events",
-      "what": "18 Dec: use the construction speedups on Town Center 25",
-      "summary": "You chose 18 Dec. By guides each minute scores 30 points: 51 h 48 min give 93,240 and leave about 4 h 43 min of the upgrade, so it can finish the same morning.",
-      "why": "You want all your speedups in construction, and chose 18 Dec over keeping them for KvK (17 Dec). Strongest Governor stage 5 runs that day (UTC); two guides list 30 points for each minute of construction, research or training speedup. Town Center 25 had 2 days 22 h 5 min left on 17 Dec at 10:26 UTC, so 56 h 31 min will be left at 00:00 UTC. You have 2 days 2 h 8 min of construction and 1 h 40 min of general speedups: 3,108 minutes, 93,240 points. If the third target is 100,000 as in stage 4, you are 6,760 short: 3 h 46 min of your 5 h 10 min of training speedups cover it.",
-      "steps": [
-        "From 02:00 Israel time on 18 Dec: open Events → Strongest Governor and check that speedups score in stage 5. Read the targets.",
-        "Use all construction speedups on the Town Center, then the general ones. No gems.",
-        "If the next target is 100,000, use 3 h 46 min of training speedups on Archer training.",
-        "About 4 h 43 min stay: ask the alliance for help and let it finish."
-      ],
-      "evidence": [
-        "profile.md, 17 Dec 10:25 UTC: construction speedups 2 days 2 h 8 min, general 1 h 40 min, training 5 h 10 min; Town Center 25 had 2 days 22 h 5 min left",
-        "Side panel, 17 Dec 21:01 UTC: Town Center 25 has 2 days 11 h 30 min left, on schedule",
-        "profile.md Events, 17 Dec: stage 4 targets 9,500, 68,000, 100,000 and 190,000",
-        "kingshotmastery.com (May 2026) and kingshotguide.org (Sep 2025) Strongest Governor guides: stage 5, 30 points a minute"
-      ],
-      "cost": "All construction (2 days 2 h 8 min) and general (1 h 40 min) speedups",
-      "confidence": [
-        "Verified",
-        "Inferred",
-        "Unverified"
-      ],
-      "heroes": [],
-      "note": "Verified: the speedups and the upgrade. Inferred: the time left on 18 Dec, without alliance help. Unverified: the scoring, and that stage 5 has the same targets as stage 4. New speedups earned after this can wait for 28 Dec."
-    },
-    {
       "id": "tc26-tier9",
       "priority": 3,
       "type": "City",
@@ -168,7 +140,7 @@
       "why": "All your troops are Tier 8. By the guide's tables a camp trains Tier 9 at Lv 26 and Tier 10 at Lv 30, and each needs the Town Center at the same level. Town Center 26 costs 100M bread, 100M wood, 21M stone and 5.2M iron; you have 1.28B, 1.29B, 260M and 80M with the items. Town Center 26 to 30 take about 149 days at the base speed, so Tier 9 is the goal for now and Tier 10 a long one. Research can go on in its own queue; speedups go to buildings.",
       "steps": [
         "Now: Building Queue 1 is idle. Open the Range and, if it is below Lv 24, upgrade it.",
-        "After Town Center 25 (18 Dec with the speedups): Embassy to 25 and Range to 25, one in each queue.",
+        "After Town Center 25: Embassy to 25 and Range to 25, one in each queue.",
         "Then Town Center 26.",
         "After it: the Range to 26 first, for Tier 9 Archers."
       ],
@@ -253,6 +225,93 @@
         "Chenko"
       ],
       "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes."
+    },
+    {
+      "id": "mystic-trial-ratios",
+      "priority": 4,
+      "type": "Formations",
+      "what": "Mystic Trial: the troop split for each room",
+      "summary": "Your alliance's ratios match the guides. Today and tomorrow it is the Coliseum: 50 / 10 / 40, with Jabel, Zoe and Quinn. In four rooms heroes do not count.",
+      "why": "Each room tests one part of the account and has its own best split. The counts below are for the guide's 100,000 march; if your screen shows another size, keep the same shares. Only the Coliseum and Radiant Spire let you choose heroes: there, take your strongest combat heroes, Jabel, Zoe and Quinn (Go1, 35.1M on 17 Dec). Jabel and Zoe also have widgets, which the Coliseum counts. The other rooms lend Level 10 troops, so neither your heroes nor your own troops matter there.",
+      "changes": [
+        {
+          "where": "Coliseum (Mon–Tue)",
+          "before": [],
+          "after": [
+            "50,000 Infantry",
+            "10,000 Cavalry",
+            "40,000 Archers"
+          ]
+        },
+        {
+          "where": "Forest of Life (Wed–Thu)",
+          "before": [],
+          "after": [
+            "50,000 Infantry",
+            "15,000 Cavalry",
+            "35,000 Archers"
+          ]
+        },
+        {
+          "where": "Crystal Cave (Wed–Thu)",
+          "before": [],
+          "after": [
+            "60,000 Infantry",
+            "20,000 Cavalry",
+            "20,000 Archers"
+          ]
+        },
+        {
+          "where": "Knowledge Nexus (Fri–Sat)",
+          "before": [],
+          "after": [
+            "50,000 Infantry",
+            "20,000 Cavalry",
+            "30,000 Archers"
+          ]
+        },
+        {
+          "where": "Molten Fort (Fri–Sat)",
+          "before": [],
+          "after": [
+            "60,000 Infantry",
+            "15,000 Cavalry",
+            "25,000 Archers"
+          ]
+        },
+        {
+          "where": "Radiant Spire (Sun)",
+          "before": [],
+          "after": [
+            "50,000 Infantry",
+            "15,000 Cavalry",
+            "35,000 Archers"
+          ]
+        }
+      ],
+      "steps": [
+        "Coliseum: Jabel, Zoe and Quinn; 50,000 / 10,000 / 40,000.",
+        "If the Coliseum is lost: the alliance says 45 / 20 / 35; the guides try 55 / 15 / 30.",
+        "Wednesday to Sunday: set the split of that day's room from the table.",
+        "Only a loss uses one of the five daily attempts, so a retry costs little."
+      ],
+      "evidence": [
+        "Alliance chat, 21 Dec: the same six ratios and 45 / 20 / 35 after a Coliseum loss (sent by the account owner)",
+        "kingshotmastery.com Mystic Trial guide (31 Oct 2026) and kingshotguide.com zone table (Aug 2026)",
+        "troops.md, 17 Dec: Go1 Jabel, Zoe, Quinn, 35,053,908; hero.md: Jabel's and Zoe's widgets"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Jabel",
+        "Zoe",
+        "Quinn"
+      ],
+      "note": "Verified: your heroes and widgets. Inferred: the hero choice. Unverified: the ratios, the rooms' days and the 100,000 march; not yet tried in the game."
     },
     {
       "id": "defense-preset-tab8",
@@ -351,7 +410,7 @@
       "priority": 8,
       "type": "Gear",
       "ready": false,
-      "waitingFor": "Town Center 25 (18 Dec with the speedups), which opens the charms by guides, and 28 Dec, KvK preparation day 1.",
+      "waitingFor": "Town Center 25, which opens the charms by guides (2 days 11 h left on 17 Dec, 21:00 UTC, before any speedups), and 28 Dec, KvK preparation day 1.",
       "what": "Governor Charms: wait for KvK, Archers first",
       "summary": "By guides all 18 charms reach Lv 1 for 90 Guides and 90 Designs, and each scores 43,750 KvK points. Raise 5 on 28 Dec, 7 on 30 Dec and 6 on 31 Dec.",
       "why": "Charms add Lethality and Health, and a charm's first level gives the most (+9% by the tables). It adds 625 score at 70 points each: 43,750 points, so 5, 7 and 6 charms nearly reach the last chest of those three days alone or with the other items. The order follows the experienced player: Archers, Infantry, Cavalry. After that 291 and 175 are left: two Archer charms to Lv 3 cost 200 and 110 and add 8,750 score, 612,500 points more.",
@@ -407,7 +466,7 @@
         "Quinn",
         "Howard"
       ],
-      "note": "Verified: the shards and stars. Inferred: 100 shards for the last step. Unverified: the date and the points. If you need Quinn stronger sooner, 20 Dec (Strongest Governor stage 7) gives the same points for yourself only.",
+      "note": "Verified: the shards and stars. Inferred: 100 shards for the last step. Unverified: the date and the points.",
       "ready": false,
       "waitingFor": "29 Dec, KvK preparation day 2. Hero shards are on the alliance's KvK save list."
     },
@@ -766,7 +825,7 @@
       "hasData": false,
       "source": null,
       "asOf": null,
-      "note": null
+      "note": "Rooms, days and the troop split of each room: learned.md section 2d (alliance and guides, 21 Dec, Unverified). Not read in the game."
     },
     {
       "name": "Governor Gear",

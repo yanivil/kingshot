@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Mystic Trial: the alliance's troop split for each room (21 Dec), which matches the guides, in `learned.md` section 2d and a new card;
+  the Mystic Trial feature note points there. The 18 Dec speedup card is removed (its day has passed).
 - `troops.md`, `lineups.md`: Bear Hunt squad `Bea` saved again on 17 Dec with 1,000 / 5,000 / 93,750 at the owner's request; 296,191 troops; tab 8
   is locked again.
 - `lineups.md`: Arena attack squad read from a replay on 17 Dec: Chenko and Howard in front, Jabel, Diana and Quinn behind, 4,512,072.
