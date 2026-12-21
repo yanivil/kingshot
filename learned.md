@@ -230,6 +230,26 @@ What scores in KvK preparation ([KvK prep guide](https://kingshotmastery.com/gui
   first-level charm gives 43,750 points for 5 and 5, and all 18 cost only 90 and 90. Charms open at Town Center 25: wait for 28 Dec.
 - **Intel Missions:** leave the 16:00 UTC batch of the day before days 1, 3 and 5, and do it after the reset.
 
+## 2d. Mystic Trial (21 Dec 2026)
+
+The alliance shared a ratio for each room on 21 Dec, and the guides give the same ones
+([Mystic Trial guide](https://www.kingshotmastery.com/guides/mystic-trial), 31 Oct 2026;
+[zone table](https://www.kingshotguide.com/en/database/mystic-trial-zone-formations), Aug 2026). Unverified.
+
+| Room | Open (UTC) | What it tests | Infantry / Cavalry / Archers | Heroes |
+| :--- | :--- | :--- | :---: | :--- |
+| Coliseum | Mon–Tue | Heroes, hero gear, widgets | 50 / 10 / 40 | Chosen |
+| Forest of Life | Wed–Thu | Pets | 50 / 15 / 35 | Not used |
+| Crystal Cave | Wed–Thu | Governor Charms | 60 / 20 / 20 | Not used |
+| Knowledge Nexus | Fri–Sat | Research | 50 / 20 / 30 | Not used |
+| Molten Fort | Fri–Sat | Governor Gear | 60 / 15 / 25 | Not used |
+| Radiant Spire | Sun | Everything | 50 / 15 / 35 | Chosen |
+
+- **Troops:** every room except Radiant Spire lends Level 10 troops, so your own troops do not matter there; Radiant Spire uses your
+  own army (guide). The guide's Coliseum march is 100,000: 50,000 / 10,000 / 40,000.
+- **After a loss:** the alliance says 45 / 20 / 35 for the Coliseum; the guides try 55 / 15 / 30 or 55 / 10 / 35 first.
+- **Attempts:** five a day in each open room, renewed at 00:00 UTC; only a loss uses one (guide).
+
 ## 3. Playing on the phone
 
 Taps are in the 1000-px-high preview frame used by `scripts/phone.sh` (multiply by 3.12 for the 1440 × 3120 screen).
