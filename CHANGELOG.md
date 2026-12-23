@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `troops.md`, `lineups.md`: read again on 23 Dec: 308,796 troops, march capacity 101,530, all seven squads, Arena attack and defense, Barricades
+  and Guard Station.
 - `profile.md`: read again on 23 Dec: Town Center 25, power 39,011,642, new Governor Charms table (18 of 18), gear, research, backpack, pets
   and the events of 21–27 Dec, with the KvK Matchmaking Phase on 26–27 Dec. Feature notes follow.
 - `codes.md`: the five codes found on 18–20 Dec were tried in the game on 23 Dec: four had expired, one was already used.
