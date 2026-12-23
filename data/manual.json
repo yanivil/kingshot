@@ -721,7 +721,7 @@
       "source": "profile.md",
       "section": "Research Building",
       "asOf": "2026-10-22",
-      "note": "Academy Lv 24; Tech Bonus Overview read on 17 Dec (all research totals). Current research on 17 Dec: Picket Lines V."
+      "note": "Academy Lv 25; Tech Bonus Overview read on 23 Dec (all research totals). Current research on 23 Dec: Leathercraft IV."
     },
     {
       "name": "Heroes",
@@ -838,7 +838,7 @@
       "source": "profile.md",
       "section": "^Governor Gear$",
       "asOf": "2026-10-21",
-      "note": "6 of 6 slots equipped (17 Dec): four Rare and two Uncommon 1-Star pieces; Infantry and Cavalry Attack and Defense +29.75%, Archers +34.00%; gear power 2,244,000 (profile.md)."
+      "note": "6 of 6 slots equipped (23 Dec): five Rare and one Uncommon 1-Star piece; Cavalry Attack and Defense +29.75%, Infantry and Archers +34.00%; gear power 2,346,000 without charms (profile.md)."
     },
     {
       "name": "Governor Charms",
@@ -846,11 +846,11 @@
         "type": "tc",
         "level": 25
       },
-      "state": null,
-      "hasData": false,
+      "state": "Active",
+      "hasData": true,
       "source": null,
-      "asOf": null,
-      "note": null
+      "asOf": "2026-12-23",
+      "note": "All 18 placed (23 Dec): 8 at Lv. 2 and 10 at Lv. 1. Lethality and Health: Infantry +72%, Archers +60%, Cavalry +54%; 4,361,000 power (profile.md)."
     },
     {
       "name": "Pets",
@@ -862,7 +862,7 @@
       "hasData": true,
       "source": "profile.md",
       "asOf": null,
-      "note": "Five pets read on 17 Dec: Squads' Attack and Defense +32.21% in all. Four wait at an Advance step.",
+      "note": "Five pets read on 23 Dec: Squads' Attack and Defense +34.25% in all. Four wait at an Advance step; the Cheetah is at Lv. 43.",
       "section": "^Pets$"
     },
     {
@@ -882,7 +882,7 @@
       "hasData": true,
       "source": "profile.md",
       "asOf": null,
-      "note": "Calendar of 14–20 Dec (read 17 Dec), with the Strongest Governor scoring, and the kingshotmastery.com server timeline and event calendar (17 Dec, Unverified).",
+      "note": "Calendar of 21–27 Dec (read 23 Dec), with the Officer Project scoring and the KvK matchmaking dates, and the kingshotmastery.com server timeline (17 Dec, Unverified).",
       "section": "^Events"
     },
     {
