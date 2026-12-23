@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `hero.md`: read again on 23 Dec: new hero Hilde (17 heroes), Quinn 5-Star, Jabel Lv. 75, six skills raised, gear and shards;
+  `data/manual.json`: Drill Camp with 10 slots.
 - `troops.md`, `lineups.md`: read again on 23 Dec: 308,796 troops, march capacity 101,530, all seven squads, Arena attack and defense, Barricades
   and Guard Station.
 - `profile.md`: read again on 23 Dec: Town Center 25, power 39,011,642, new Governor Charms table (18 of 18), gear, research, backpack, pets
