@@ -192,54 +192,6 @@
       "note": "Verified: levels, queues and stock. Inferred: that the Range follows the Barracks table. Unverified: the requirements and costs, until the Town Center's own Upgrade screen shows them."
     },
     {
-      "id": "bea-full-march",
-      "priority": 4,
-      "type": "Formations",
-      "what": "Bea: 1,780 more Archers fill the march",
-      "summary": "Your march capacity grew to 101,530, but Bea still holds the fixed counts of 17 Dec: 99,750. Set 1,000 / 5,000 / 95,530.",
-      "why": "Bea is the only squad saved by quantity; the other six are saved by ratio and grew by themselves. The 1,780 places come from the research Regimental Expansion IV (+1,700) and one more hero level each for Jabel and Zoe (+80).",
-      "changes": [
-        {
-          "where": "Tab 7 (Bea)",
-          "rows": [
-            {
-              "label": "Troops",
-              "before": [
-                "1,000 Infantry",
-                "5,000 Cavalry",
-                "93,750 Archers"
-              ],
-              "after": [
-                "1,000 Infantry",
-                "5,000 Cavalry",
-                "95,530 Archers"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "Avatar → Squad → Formations → tab 7.",
-        "Set Archers to 95,530; leave 1,000 Infantry and 5,000 Cavalry.",
-        "Save.",
-        "Repeat when the capacity grows again."
-      ],
-      "evidence": [
-        "Deploy screen, 23 Dec: Bea 99,750 of 101,530; 97,211 Elite Archers at home"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred"
-      ],
-      "heroes": [
-        "Jabel",
-        "Zoe",
-        "Quinn"
-      ],
-      "note": "Verified: the counts and the capacity. Inferred: how the 1,780 split. Bea then takes almost all your Archers: 95,530 of 97,211."
-    },
-    {
       "id": "own-rally-go1-bea",
       "priority": 4,
       "type": "Formations",
@@ -281,12 +233,12 @@
       ],
       "steps": [
         "Starting a Terror rally: choose Go1 (tab 5).",
-        "Starting a Bear rally: choose Bea (tab 7), 1,000 / 5,000 / 95,530 once it is filled.",
+        "Starting a Bear rally: choose Bea (tab 7), 1,000 / 5,000 / 95,530.",
         "Joining any rally: choose Te1 (Chenko first), then Te2 (Yeonwoo first) for a second. Never Jabel first: Rally Flag only cuts damage taken.",
         "Bea takes almost all your Archers. To join other Bear rallies too, send it with fewer."
       ],
       "evidence": [
-        "troops.md, 23 Dec: Go1 41,855,822, Bea 39,871,257, Te1 39,200,642",
+        "troops.md, 23 Dec: Go1 41,855,822, Bea 40,578,942, Te1 39,200,642",
         "hero.md, 23 Dec: march skills",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner): only the first hero counts when joining",
         "Bear Hunt guides: a rally's leader brings all three heroes' skills"

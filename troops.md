@@ -107,17 +107,17 @@ Standing forces are **Tier VIII (Elite)** units across the three military branch
 | **Elite Archer** | VIII | 30,447 | 97,211 | 30% | 2026-12-23 |
 
 ### Formation 7: Bear Hunt (`Bea`) — Event Preset
-* **Formation Power:** 39,871,257 (Deploy screen, 23 Dec; 34,282,669 on 17 Dec) _(2026-12-23)_
-* **Total Troops:** 99,750 / 101,530 (1,780 places free: the counts are fixed, and the capacity grew) _(2026-12-23)_
+* **Formation Power:** 40,578,942 (Deploy screen, 23 Dec, after the change; 39,871,257 before it, 34,282,669 on 17 Dec) _(2026-12-23)_
+* **Total Troops:** 101,530 / 101,530 (Full March) _(2026-12-23)_
 * **Assigned Heroes:** Jabel (Lv. 75, Cavalry Lead), Zoe (Lv. 74, Infantry), Quinn (Lv. 74, Archer) _(2026-12-23)_
-* **Tactical Objective:** Bear Hunt, almost only Archers, as an experienced player does (Unverified); for your own rally. In someone else's rally put Chenko first (`Te1`). Tab 7, saved by quantity on 17 Dec at the account owner's request (10 / 20 / 70 until then). _(2026-12-17)_
+* **Tactical Objective:** Bear Hunt, almost only Archers, as an experienced player does (Unverified); for your own rally. In someone else's rally put Chenko first (`Te1`). Tab 7, saved by quantity on 23 Dec at the account owner's request (93,750 Archers until then). Its counts are fixed: raise the Archers when the capacity grows. _(2026-12-23)_
 * **Alternative to:** `Go1`: the same three heroes, so only one of the two can go out at a time _(2026-12-17)_
 
 | Branch | Unit Tier | Deployed Count | Available Count | Troop Ratio % | Updated |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Elite Infantry** | VIII | 1,000 | 113,768 | 1% | 2026-12-23 |
 | **Elite Cavalry** | VIII | 5,000 | 96,917 | 5% | 2026-12-23 |
-| **Elite Archer** | VIII | 93,750 | 97,211 | 92% | 2026-12-23 |
+| **Elite Archer** | VIII | 95,530 | 97,211 | 94% | 2026-12-23 |
 
 The Deploy screen shows tabs `Te1`, `Te2`, `Be1`, `Be2`, `Go1`, `Go2` and `Bea`, then locked tabs (23 Dec, as on the evening of 17 Dec). Tab 8 was unlocked and empty on the morning of 17 Dec; the VIP badge has been grey since, so VIP time may have run out (inferred). The first six replaced `Ter`, `Iro`, `Sto`, `Woo`, `Bre` and `Att` on 17 Dec. A squad takes one hero of each troop type: once an Infantry hero is in, the hero list shows no other Infantry hero. A name has 1 to 3 letters or numbers, and a squad is saved by troop quantity or by troop ratio. Available counts here are all troops owned; on 17 Dec about 118,000 were out on four marches while the squads were saved. The lead is the hero in the first slot, which carries a badge. _(2026-12-17)_
 
