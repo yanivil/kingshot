@@ -166,6 +166,8 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
 - **Gift codes:**
   - Avatar → Settings → Gift Code. The screen keeps no history.
   - An expired code says "Cannot be redeemed outside of redemption period!" (HELLOWORLD25, 20 Nov).
+  - The answer shows for only about a second: take several quick screenshots right after Redeem (23 Dec). The box can close by
+    itself, so look before tapping its X: behind it is Privacy Policy, which opens the browser.
   - "Redemption limit reached!" or "Redeemed" with no rewards: presumably already used on this account (inferred;
     5 of the 9 codes tried on 30 Nov). "Gift Code not found!": not a code (THANKS, 30 Nov).
   - Codes live only a few days: of the 9 codes found from 21 to 27 Nov, none gave rewards on 30 Nov. Since 2 Dec

@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `codes.md`: the five codes found on 18–20 Dec were tried in the game on 23 Dec: four had expired, one was already used.
 - Mystic Trial: the alliance's troop split for each room (21 Dec), which matches the guides, in `learned.md` section 2d and a new card;
   the Mystic Trial feature note points there. The 18 Dec speedup card is removed (its day has passed).
 - `troops.md`, `lineups.md`: Bear Hunt squad `Bea` saved again on 17 Dec with 1,000 / 5,000 / 93,750 at the owner's request; 296,191 troops; tab 8
