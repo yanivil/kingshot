@@ -137,9 +137,9 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
 - **Barricades:**
   - They fight only in Rebel Invasions: "Assigned hero will fight alongside the governor in Rebel Invasion."
   - Barricade 1 is the wall gate right of the Town Center. Barricade 2 is the gate below the Arena and the Guard Station.
-  - The gate by the cliff is not a Barricade.
+  - The gate by the cliff is not a Barricade. The city map names each Barricade when its labels show, with its level (10) below.
 - **Guard Station:** it defends the city. Its box "Garrisoned heroes cannot be deployed" is unticked, so its heroes can
-  still march.
+  still march. The box is in Guard Station → City Defense, right under the three hero cards (23 Dec).
 
 ### Resources, rallies and other screens
 
@@ -161,6 +161,12 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - On 20 Nov, 2 silver keys gave "Recruit 2 times".
 - **Strongest Governor:** the list icon beside the stage name shows what scores. Stage 4, Combat Training: 23 points for
   each Lv. 8 troop trained, 30 for Lv. 9, 39 for Lv. 10 (17 Dec).
+- **Officer Project** (23–24 Dec, again from 27 Dec): 17 points for each Lv. 8 troop trained, 22 for Lv. 9, 30 for Lv. 10; a promotion scores
+  the difference; 6,000 for a Forgehammer, 12,000 for a Widget, 70 for each point of Governor Charm score. A guide says the one that
+  begins on a Sunday counts Charm Designs and Governor Gear instead ([event page](https://kingshotmastery.com/events/officer-project-event), Unverified).
+- **Training:** one Tier 8 troop takes 40 seconds with the bonuses of 23 Dec (113 without); a full batch in the Stable is 605. A camp cannot
+  train while it is being upgraded.
+- **Calendar:** a tap on an event's bar shows its name and exact dates; swipe the tab row right to reach Calendar (23 Dec).
 - **Mail:** inside an opened battle report, the spot of **Read & Claim All** is the **Share** button.
 - **Alliance tech:** the tech with the thumbs-up changes place. On 20 Nov it was at (374, 765), not (374, 850).
 - **Gift codes:**
@@ -210,9 +216,9 @@ An experienced player in the same kingdom answered the owner's questions. The na
 - **Governor Gear:** three pieces of a tier give Defense, six give Attack (the guides agree).
 - **Hero gear:** Archer helmet and boots for Bear Hunt; Infantry chest and gloves for the Arena and attacks on players.
 - **Joining a rally:** only the hero in the first slot counts. Attack: Chenko, Amane, Yeonwoo, Amadeus, Hilde. Defending a building:
-  Saul, Howard, Gordon, Hilde. Of these the account does not have Amadeus or Hilde.
+  Saul, Howard, Gordon, Hilde. Of these the account does not have Amadeus; Hilde was recruited by 23 Dec (Lv 1, 1-Star).
 - **Ratios:** 50 / 20 / 30 is the good standard. Bear Hunt: 1,000 Infantry, 5,000 Cavalry, the rest Archers.
-- **Best attack heroes now:** Marlin, Amadeus and Hilde; none is recruited here.
+- **Best attack heroes now:** Marlin, Amadeus and Hilde; only Hilde is recruited (by 23 Dec).
 - **Gems:** Petra, for an account that does not defend buildings often.
 - **Infantry die more often**, so keep extra once the rallies have enough Archers.
 
@@ -229,7 +235,11 @@ What scores in KvK preparation ([KvK prep guide](https://kingshotmastery.com/gui
 - **Charms are worth the most** (worked out, inferred). By the [cost table](https://kingshotguide.org/data-center/governor-charm-kingshot)
   Lv 1 costs 5 Charm Guides and 5 Charm Designs, Lv 2 40 and 15, Lv 3 60 and 40; by the
   [score table](https://www.kingshotguide.org/guide/kingshot-kvk-event) they add 625, 1,250 and 3,125 score, at 70 points each. So a
-  first-level charm gives 43,750 points for 5 and 5, and all 18 cost only 90 and 90. Charms open at Town Center 25: wait for 28 Dec.
+  first-level charm gives 43,750 points for 5 and 5, and all 18 cost only 90 and 90. Charms open at Town Center 25.
+  By 23 Dec all 18 were placed here, before KvK (8 at Lv 2). The stock fell by about what the cost table says. In the game a Lv 1 charm gives
+  205,700 power and +9% Lethality and Health, a Lv 2 charm 288,000 and +12%. The next Lv 2 needs 40 Guides and 15 Designs: 87,500 points.
+- **Forgehammers:** a mastery level costs 10 times its number, so Lv 4 costs 40 ([table](https://kingshotdata.com/?p=121)). **Widgets:** +1 costs 5
+  pieces, +2 10, +3 15; +2 opens the march skill ([widget guide](https://heaven-guardian.com/kingshot-widgets-guide/)). Both read 23 Dec, Unverified.
 - **Intel Missions:** leave the 16:00 UTC batch of the day before days 1, 3 and 5, and do it after the reset.
 
 ## 2d. Mystic Trial (21 Dec 2026)
@@ -303,6 +313,8 @@ Take one tap at a time and look at the screen before the next one.
 - **Wrong buildings:**
   - The Hero Recruitment building was taken for the Arena. Back was pressed and nothing was recruited.
   - The gate by the cliff was taken for a Barricade.
+- **23 Dec, tapping while the owner played:** the owner was on the phone while Claude tapped a building. A screen that changes without a tap means
+  the owner is playing: take two screenshots a few seconds apart before the first tap, and stop if they differ in more than timers.
 - **Wrong icon:** the key bubble was taken for a hammer (an upgrade). The owner pointed it out (20 Nov).
 
 ## 4. How the owner wants Claude to work
