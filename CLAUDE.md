@@ -45,6 +45,7 @@ the owner accepted that risk.
 - **The owner may be using the phone.** Before every tap, check that the game is in front
   (`adb shell dumpsys activity activities | grep topResumedActivity` must show `com.run.tower.defense`) and stop if it
   is not. Never record anything from another app; delete such a screenshot at once.
+  If the screen changes without your tap, the owner is playing: stop tapping (23 Dec).
 - **Owner's tasks** (the only taps beyond reading) are in `play_tasks.md`: for example, Confirm on the "Welcome back!"
   popup, the alliance-help handshake and the storehouse chest. Trying gift codes is task 15 and needs no OK for each code (owner, 2026-11-30).
 - **Back** on the city screen opens "Quit game?": press **Cancel**.
@@ -77,7 +78,7 @@ screenshot):
 | Wood, stone, iron, speedups, Hero XP | Backpack (~605, 3033) → chart button at the top right (Overview: Resources & Speedups) | `profile.md` |
 | Pets | Paw icon (~1326, 2284) → Beast Cage → Pet List → a pet (Stats and Refine tabs). Never press Use, Advance, Upgrade or Refine | `profile.md` |
 | Shards, skill books, gear, charm and pet materials | Backpack → **Other** tab. Never press Use | `profile.md`, `hero.md` |
-| Events | Events icon at the top right (~1323, 437) → Calendar tab; Hall of Governors tab | `profile.md` |
+| Events | Events icon at the top right (~1323, 437) → Calendar tab; Hall of Governors tab. Tap an event's bar for its exact dates | `profile.md` |
 | Server day, upcoming events and unlocks (KvK, pets, hero generations) | Not in the game: the kingshotmastery.com Server Timeline, https://kingshotmastery.com/tools/server-timeline?kingdom_num=2508#result (the owner asked to use it whenever possible, 2026-11-20). Read it with the built-in browser (`get_page_text`). Record its values as Unverified | `profile.md` (Kingdom Opened row, "Server timeline" table) |
 
 Never press on hero screens: Upgrade, Ascend, Quick Equip, Gear Enhancement, Mastery Forging; on buildings: Upgrade,
@@ -104,7 +105,7 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
   2026-11-18) is in `play_tasks.md`: speedups; gems, Roulette spins, hero shards; Mithril, Widgets, Forgehammers;
   Governor Charm and Governor Gear items; Taming Marks, pet food and items. They are spent when the alliance says. The
   next KvK prepares from 28 Dec to 1 Jan, battle 2 Jan (an experienced player in the kingdom and the event calendar, 17 Dec,
-  Unverified); which item scores on which day is in `learned.md`, section 2c. The owner chose to use
+  Unverified; the game's own calendar shows the Matchmaking Phase on 26–27 Dec); which item scores on which day is in `learned.md`, section 2c. The owner chose to use
   the construction and general speedups of 17 Dec on 18 Dec (Strongest Governor), not to keep them; those earned later can wait. The owner's plans of no speedups and no upgrades
   other than research until 2026-12-01 (told on 2026-11-18) ended on 1 Dec and were removed on 2 Dec. Remove a line
   once its date has passed or the owner says it no longer applies.
