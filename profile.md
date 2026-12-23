@@ -194,7 +194,7 @@ each bar begins and ends (inferred). _(2026-12-23)_
 | Event | Type | Days shown | Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
 | **Officer Project** | Event | 23–24 Dec | 0 points so far. Rewards at 5,900, 38,000, 76,000 (3,500 gems) and 150,000 points (6 Forgehammers, 5 + 5 Mythic books). Points: 17 for each Lv. 8 troop trained (22 for Lv. 9, 30 for Lv. 10; promotion scores the difference), 6,000 for a Forgehammer, 12,000 for a Widget, 70 for each point of Governor Charm score. Runs again from 27 Dec | 2026-12-23 |
-| **Kingdom of Power (KvK): Matchmaking Phase** | Event | 26–27 Dec | On its card: 2026-12-26 00:00 to 2026-12-27 24:00. The preparation from 28 Dec fits this | 2026-12-23 |
+| **Kingdom of Power (KvK): Matchmaking Phase** | Event | 26–27 Dec | On its card: 26 Dec 00:00 to 27 Dec 24:00. The preparation from 28 Dec fits this | 2026-12-23 |
 | **Swordland Showdown** | Event | 21–27 Dec | Tier B. Registration ends at 00:00 UTC on 25 Dec; Legion 1 fights on 27 Dec at 16:00 phone time; 0 / 40 combatants, at least 15 needed | 2026-12-23 |
 | **Armament Competition** | Event | 25–26 Dec | On its card | 2026-12-23 |
 | **Cesares Fury** | Event | 26–28 Dec | On its card | 2026-12-23 |

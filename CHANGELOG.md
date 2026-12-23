@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`: the KvK matchmaking dates no longer look like a reading date, which made the page say "Data as of 27 Dec".
 - Suggestion cards checked against the 23 Dec readings: six finished ones removed; new ones for the Officer Project, Bea, Hilde, Jabel's widget,
   Gordon and Amane, Hero XP and the Charmstone; KvK plan recalculated. `learned.md`, `CLAUDE.md`, `troops.md`: training batch, event dates, costs.
 - `hero.md`: read again on 23 Dec: new hero Hilde (17 heroes), Quinn 5-Star, Jabel Lv. 75, six skills raised, gear and shards;
