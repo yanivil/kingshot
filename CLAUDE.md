@@ -90,6 +90,7 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
   **Unverified** (from guides). Say which screen a value came from.
 - A value read on a screen gets the date of that reading, as `YYYY-MM-DD` in the `Updated` column or `_(YYYY-MM-DD)_`
   after the value. Keep the old value in the note ("764,215 on 5 Nov").
+- Write a future date as "27 Dec", never as `YYYY-MM-DD`: the generator takes the newest such date as the reading date (23 Dec).
 - When a value changes, explain the change from what the screens show (promotion previews, gear, skill levels) and
   label any unexplained part as inferred.
 - Follow the existing formats in each file; the generator parses them. After editing, run
