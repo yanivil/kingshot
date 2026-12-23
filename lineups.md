@@ -111,4 +111,4 @@ the 20 Nov hero screens (884,890, 671,099 and 682,725). _(2026-11-20)_
 | **Beast 2** | `Be2` | Fahd (Lv. 74) | Amane (Lv. 74) | Seth (Lv. 74) | 30% Inf / 40% Cav / 30% Arc | 35,113,223 | 2026-12-23 |
 | **Governor 1** | `Go1` | Jabel (Lv. 75) | Zoe (Lv. 74) | Quinn (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 41,855,822 | 2026-12-23 |
 | **Governor 2** | `Go2` | Chenko (Lv. 74) | Howard (Lv. 74) | Saul (Lv. 74) | 50% Inf / 20% Cav / 30% Arc | 39,200,642 | 2026-12-23 |
-| **Bear Hunt** | `Bea` | Jabel (Lv. 75) | Zoe (Lv. 74) | Quinn (Lv. 74) | 1% Inf / 5% Cav / 92% Arc | 39,871,257 | 2026-12-23 |
+| **Bear Hunt** | `Bea` | Jabel (Lv. 75) | Zoe (Lv. 74) | Quinn (Lv. 74) | 1% Inf / 5% Cav / 94% Arc | 40,578,942 | 2026-12-23 |

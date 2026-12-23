@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- The Bea squad was filled in the game (95,530 Archers, 101,530 in all) at the owner's request; its card is removed.
 - `profile.md`: the KvK matchmaking dates no longer look like a reading date, which made the page say "Data as of 27 Dec".
 - Suggestion cards checked against the 23 Dec readings: six finished ones removed; new ones for the Officer Project, Bea, Hilde, Jabel's widget,
   Gordon and Amane, Hero XP and the Charmstone; KvK plan recalculated. `learned.md`, `CLAUDE.md`, `troops.md`: training batch, event dates, costs.
