@@ -133,6 +133,8 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - **Fight** starts a battle. Only the owner presses it.
 - **Finding the Arena:** it is the round building with a crown, right of the troop camps. In History a shield marks a defense and crossed swords
   your own attack; the camera button plays the replay, then **Exit** (17 Dec).
+- **Arena lineups (guide, 6 Dec, Unverified):** two in front, three behind; only Conquest skills count. Generation 2 without spending: Howard and
+  Zoe in front, Marlin, Jabel and Chenko behind ([Arena guide](https://kingshotmastery.com/guides/kingshot-arena-guide)).
 - **Squad power:** an Arena squad's power, attack or defense, is exactly the sum of its heroes' powers.
 - **Barricades:**
   - They fight only in Rebel Invasions: "Assigned hero will fight alongside the governor in Rebel Invasion."
@@ -140,6 +142,10 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - The gate by the cliff is not a Barricade. The city map names each Barricade when its labels show, with its level (10) below.
 - **Guard Station:** it defends the city. Its box "Garrisoned heroes cannot be deployed" is unticked, so its heroes can
   still march. The box is in Guard Station → City Defense, right under the three hero cards (23 Dec).
+- **Garrison (guide, 11 Dec, Unverified):** no fixed ratio; 60 / 15 / 25 or 70 / 10 / 20 are starting points. Defender widgets count there, rally
+  widgets do not ([garrison guide](https://heaven-guardian.com/kingshot-garrison-guide/)).
+- **Troop balance (23 Dec, inferred):** the army is 37 / 31 / 31, while attacks use 50 / 20 / 30. Infantry limits how many attack marches can go
+  out (two full ones); Cavalry is the surplus. Training speedups go to Archers or Infantry, not Cavalry.
 
 ### Resources, rallies and other screens
 

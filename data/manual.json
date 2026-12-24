@@ -164,6 +164,67 @@
       "note": "Verified: the points, the rewards and the Stable's batch. Inferred: that Barracks and Range train the same batch in the same time, and that points come with finished troops."
     },
     {
+      "id": "arena-zoe-front",
+      "priority": 2,
+      "type": "Formations",
+      "what": "Arena: try Zoe in front instead of Chenko",
+      "summary": "Zoe has about 28,100 Health against Chenko's 16,000 and makes the target take 25% more damage. Test the attack squad first; keep Gordon in defense until the test is done.",
+      "why": "The Arena squads date from before Zoe. A guide of 6 Dec puts Howard and Zoe in front for Generation 2, with Marlin, Jabel and Chenko behind; Marlin is not recruited, so Diana and Quinn stay. Zoe also heals 35% of max Health once and gives all heroes +6% Attack Speed. The squad's power drops by 53,002 (4,671,148 to 4,618,146), so it needs a test. Only Conquest skills count in the Arena.",
+      "changes": [
+        {
+          "where": "Arena attack",
+          "rows": [
+            {
+              "label": "Front",
+              "before": [
+                "Chenko",
+                "Howard"
+              ],
+              "after": [
+                "Zoe",
+                "Howard"
+              ]
+            },
+            {
+              "label": "Back",
+              "before": [
+                "Jabel",
+                "Diana",
+                "Quinn"
+              ],
+              "after": [
+                "Jabel",
+                "Diana",
+                "Quinn"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Arena → Challenge → Squad Settings: replace Chenko with Zoe, in the same front place.",
+        "Use the day's challenges on opponents of about your power (4.6M) and compare with the wins before.",
+        "If it wins at least as often, put Zoe in Gordon's place in the defense too; if not, change back."
+      ],
+      "evidence": [
+        "lineups.md, 23 Dec: both Arena squads and their power",
+        "hero.md: Zoe's Health 28,116 (17 Dec), Chenko's 16,008 (17 Nov); Conquest skills of 23 Dec",
+        "kingshotmastery.com Arena guide (6 Dec 2026): Generation 2 lineups"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred",
+        "Unverified"
+      ],
+      "heroes": [
+        "Zoe",
+        "Chenko",
+        "Howard"
+      ],
+      "note": "Verified: the squads, power and skills. Inferred: the new power, and Diana and Quinn in Marlin's place. Unverified: the lineup. Chenko's Health is an older reading and is higher now."
+    },
+    {
       "id": "tc26-tier9",
       "priority": 3,
       "type": "City",
