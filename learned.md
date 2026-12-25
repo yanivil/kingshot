@@ -128,6 +128,7 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - **Challenge** opens the Challenge List.
   - With "Daily challenges: 0", its swords buttons are grey and the Squad Settings screen does not open. The attack squad can then
     be read from a replay in Arena → **History**, which shows both squads.
+  - Leaving a replay early: pause, then **Retreat**, then **Exit**. It uses no challenge (25 Dec).
   - With a challenge left, Squad Settings shows the squad and its power. On 21 Nov the owner sent that screen: 3,682,672,
     exactly the sum of the five heroes' powers.
   - **Fight** starts a battle. Only the owner presses it.

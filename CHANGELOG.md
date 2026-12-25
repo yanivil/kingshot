@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Suggestion cards checked against the 25 Dec readings: Town Center 26 first (idle queue), Officer Project moved to 27–28 Dec, Arena test, KvK plan,
+  shards, gear, Hero XP and gems with the new stock.
 - `hero.md`, `data/manual.json`: heroes and Drill Camp read again on 25 Dec: Quinn Lv. 76, Gordon, Chenko and Yeonwoo Tier 5, Fahd Tier 4, Saul
   Tier 2, two Mythic pieces on Zoe, two skills raised, gear and shards.
 - `profile.md`, `troops.md`, `lineups.md`: read again on 25 Dec: power 39,765,545, 72,040 gems, 310,451 troops, march capacity 101,610, all seven

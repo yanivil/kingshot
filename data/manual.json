@@ -138,38 +138,40 @@
   },
   "recommendations": [
     {
-      "id": "officer-project-train",
+      "id": "tc26-tier9",
       "priority": 1,
-      "type": "Events",
-      "what": "Officer Project: keep Barracks and Range training",
-      "summary": "Ends 24 Dec, 24:00 UTC (25 Dec, 02:00 Israel time). Each Tier 8 troop gives 17 points: four full batches of 605 in each camp pass 76,000 points, worth 3,500 gems.",
-      "why": "You had 0 points on 23 Dec at 08:16 UTC. 76,000 points are 4,471 Tier 8 troops. A full Tier 8 batch in the Stable is 605 troops in 6 h 43 min, so eight batches give 82,280 points in about 27 hours of two camps. The Stable is being upgraded, so only the Barracks and the Range train. The gems also bring 35 Roulette spins closer (52,500). Forgehammers and Widgets score here too, but they are on the alliance's KvK save list.",
+      "type": "City",
+      "what": "Now: Town Center 26 in the idle building queue",
+      "summary": "Building Queue 1 is idle (25 Dec, 09:21 UTC). Try Town Center 26, the step to Tier 9 troops and Drill Camp slot 11. If the game asks for the Command Center first, start the Mill instead.",
+      "why": "All your troops are Tier 8. By the guide's tables a camp trains Tier 9 at Lv 26, and it needs the Town Center at the same level. Town Center 26 costs 100M bread, 100M wood, 21M stone and 5.2M iron; you have 1.30B, 1.31B, 267M and 88M with the items. A long upgrade that is still running on 28 Dec also gives your construction speedups something to score on in KvK. The Stable is now Lv 25; the Command Center takes the other queue until about 20:00 UTC on 26 Dec.",
       "steps": [
-        "When the batches running since 08:24 UTC end (2 h 43 min), start 605 Tier 8 Infantry and 605 Tier 8 Archers.",
-        "Start the next pair every 6 h 43 min: four pairs in all, the last before about 17:00 UTC on 24 Dec.",
-        "Collect the finished troops, then the rewards at 5,900, 38,000 and 76,000 points.",
-        "No speedups: the training ones are for KvK, 31 Dec."
+        "Town Center → Upgrade: read what it asks for.",
+        "If it can start, start it.",
+        "If it asks for the Command Center, use the queue for the Mill (if still Lv 24) and start Town Center 26 after 26 Dec, 20:00 UTC.",
+        "After Town Center 26: the Range to 26 first, for Tier 9 Archers, and Hilde in Drill Camp slot 11."
       ],
       "evidence": [
-        "Officer Project screen, 23 Dec: points and reward steps",
-        "Stable screen, 23 Dec, 08:24 UTC: 605 Elite Cavalry in 06:43:28",
-        "City map, 23 Dec, 08:24 UTC: Barracks and Range training, Stable upgrading"
+        "Side panel, 25 Dec, 09:21 UTC: Building Queue 1 idle, Command Center 1 day 10 h 46 min",
+        "City map, 25 Dec: Barracks, Range and Stable Lv 25",
+        "profile.md, 25 Dec: stock of bread, wood, stone and iron",
+        "kingshotguide.org Barracks and Town Center tables"
       ],
-      "cost": "Eight batches: about 2.4M bread, 2.2M wood, 460K stone, 106K iron",
+      "cost": "Town Center 26: 100M bread, 100M wood, 21M stone, 5.2M iron (guide)",
       "confidence": [
         "Verified",
-        "Inferred"
+        "Inferred",
+        "Unverified"
       ],
       "heroes": [],
-      "note": "Verified: the points, the rewards and the Stable's batch. Inferred: that Barracks and Range train the same batch in the same time, and that points come with finished troops."
+      "note": "Verified: the queues, levels and stock. Unverified: the requirements and costs, until the Town Center's own Upgrade screen shows them."
     },
     {
       "id": "arena-zoe-front",
       "priority": 2,
       "type": "Formations",
       "what": "Arena: try Zoe in front instead of Chenko",
-      "summary": "Zoe has about 28,100 Health against Chenko's 16,000 and makes the target take 25% more damage. Test the attack squad first; keep Gordon in defense until the test is done.",
-      "why": "The Arena squads date from before Zoe. A guide of 6 Dec puts Howard and Zoe in front for Generation 2, with Marlin, Jabel and Chenko behind; Marlin is not recruited, so Diana and Quinn stay. Zoe also heals 35% of max Health once and gives all heroes +6% Attack Speed. The squad's power drops by 53,002 (4,671,148 to 4,618,146), so it needs a test. Only Conquest skills count in the Arena.",
+      "summary": "Zoe is now stronger than Chenko (904,377 against 898,362), with far more Health, and makes the target take 25% more damage. Two challenges were left on 25 Dec: test it there.",
+      "why": "A guide of 6 Dec puts Howard and Zoe in front for Generation 2, with Marlin, Jabel and Chenko behind; Marlin is not recruited, so Diana and Quinn stay. Since 23 Dec Zoe has two Mythic pieces, so the attack squad's power now rises by 6,015 (4,757,071 to 4,763,086). Zoe heals 35% of max Health once and gives all heroes +6% Attack Speed. Your attack won its last three fights, against 4.2M to 4.3M; the defense lost its last three, against 4.7M to 5.0M.",
       "changes": [
         {
           "where": "Arena attack",
@@ -203,12 +205,12 @@
       ],
       "steps": [
         "Arena → Challenge → Squad Settings: replace Chenko with Zoe, in the same front place.",
-        "Use the day's challenges on opponents of about your power (4.6M) and compare with the wins before.",
-        "If it wins at least as often, put Zoe in Gordon's place in the defense too; if not, change back."
+        "Use the challenges left today, against 4.3M or more.",
+        "If it wins, put Zoe in Gordon's place in the defense too (4,773,496 to 4,763,086); if not, change back."
       ],
       "evidence": [
-        "lineups.md, 23 Dec: both Arena squads and their power",
-        "hero.md: Zoe's Health 28,116 (17 Dec), Chenko's 16,008 (17 Nov); Conquest skills of 23 Dec",
+        "lineups.md, 25 Dec: both Arena squads, their power and the last six fights",
+        "hero.md, 25 Dec: powers, gear and Conquest skills; Zoe's Health 28,116 (17 Dec), Chenko's 16,008 (17 Nov)",
         "kingshotmastery.com Arena guide (6 Dec 2026): Generation 2 lineups"
       ],
       "cost": "None",
@@ -225,40 +227,40 @@
       "note": "Verified: the squads, power and skills. Inferred: the new power, and Diana and Quinn in Marlin's place. Unverified: the lineup. Chenko's Health is an older reading and is higher now."
     },
     {
-      "id": "tc26-tier9",
+      "id": "officer-project-train",
       "priority": 3,
-      "type": "City",
-      "what": "Town Center 26 on 25 Dec, for Tier 9 troops",
-      "summary": "The Embassy reaches Lv 25 on 25 Dec, about 04:00 UTC. By guides it is the last thing Town Center 26 needs: your Range is already Lv 25.",
-      "why": "All your trained troops are Tier 8. By the guide's tables a camp trains Tier 9 at Lv 26 and Tier 10 at Lv 30, and each needs the Town Center at the same level. Town Center 26 costs 100M bread, 100M wood, 21M stone and 5.2M iron; you have 1.30B, 1.32B, 265M and 86M with the items. Both building queues are busy until then: the Embassy until about 03:50 UTC and the Stable until about 04:35 UTC on 25 Dec.",
+      "type": "Events",
+      "what": "Officer Project again, 27–28 Dec: three camps training",
+      "summary": "If the points are as last time, 76,000 give 3,500 gems. Three full batches of 605 Tier 8 in all three camps make 92,565 points, without speedups.",
+      "why": "The calendar shows the event again on 27–28 Dec. Each Tier 8 troop gave 17 points on 23 Dec, so 76,000 points are 4,471 troops. A full batch of 605 takes 6 h 43 min, and the Stable is ready again, so three rounds in three camps (5,445 troops) take about 20 hours. 28 Dec is also KvK day 1.",
       "steps": [
-        "25 Dec, when the Embassy is done: Town Center → Upgrade, and check what it still asks for.",
-        "Start Town Center 26 in that queue.",
-        "When the Stable is done: the Mill to Lv 25, which the quest asks for.",
-        "After Town Center 26: the Range to 26 first, for Tier 9 Archers."
+        "27 Dec, after 00:00 UTC: collect the finished troops and start 605 Tier 8 in each camp.",
+        "Repeat twice, every 6 h 43 min.",
+        "Check the point list first, then collect the rewards at 5,900, 38,000 and 76,000.",
+        "No speedups: the training ones are for KvK, 31 Dec."
       ],
       "evidence": [
-        "Side panel and city map, 23 Dec: Embassy 1 day 19 h 53 min at 07:59 UTC, Stable 1 day 20 h 12 min at 08:24 UTC; Barracks and Range Lv 25",
-        "profile.md, 23 Dec: stock of bread, wood, stone and iron",
-        "kingshotguide.org Barracks and Town Center tables",
-        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
+        "Events calendar, 25 Dec: the bar covers 27–28 Dec",
+        "Officer Project screen, 23 Dec: points and reward steps",
+        "Stable screen, 23 Dec: 605 Elite Cavalry in 06:43:28"
       ],
-      "cost": "Town Center 26: 100M bread, 100M wood, 21M stone, 5.2M iron (guide)",
+      "cost": "Nine batches: about 2.7M bread, 2.5M wood, 520K stone, 120K iron",
       "confidence": [
         "Verified",
-        "Inferred",
-        "Unverified"
+        "Inferred"
       ],
       "heroes": [],
-      "note": "Verified: levels, queues and stock. Inferred: that the Range follows the Barracks table. Unverified: the requirements and costs, until the Town Center's own Upgrade screen shows them."
+      "note": "Verified: the dates, and the points and rewards of 23 Dec. Inferred: that they are the same again, and that all camps train equally fast.",
+      "ready": false,
+      "waitingFor": "27 Dec, 00:00 UTC (02:00 Israel time), when the event starts again."
     },
     {
       "id": "own-rally-go1-bea",
       "priority": 4,
       "type": "Formations",
       "what": "Your own rally: Go1 or Bea; joining others: Te1",
-      "summary": "In a rally you start, all three heroes count: send Go1 (41.9M) at a Terror and Bea at the Bear. When you join, only the first hero counts: Te1 has Chenko first.",
-      "why": "A rally you start and a rally you join differ. By a guide the leader's three heroes and all their skills count, so Jabel, Zoe and Quinn (41,855,822) do more than Chenko, Howard and Saul (39,200,642). When you join, only the first hero's first skill counts: Chenko gives all squads +20% Lethality.",
+      "summary": "In a rally you start, all three heroes count: send Go1 (43.0M) at a Terror and Bea at the Bear. When you join, only the first hero counts: Te1 has Chenko first.",
+      "why": "A rally you start and a rally you join differ. By a guide the leader's three heroes and all their skills count, so Jabel, Zoe and Quinn (42,981,528) do more than Chenko, Howard and Saul (39,964,791). When you join, only the first hero's first skill counts: Chenko gives all squads +20% Lethality.",
       "changes": [
         {
           "where": "Your own Terror rally",
@@ -284,9 +286,9 @@
                 "30,447 Archers"
               ],
               "after": [
-                "50,765 Infantry",
-                "20,306 Cavalry",
-                "30,459 Archers"
+                "50,805 Infantry",
+                "20,322 Cavalry",
+                "30,483 Archers"
               ]
             }
           ]
@@ -294,13 +296,13 @@
       ],
       "steps": [
         "Starting a Terror rally: choose Go1 (tab 5).",
-        "Starting a Bear rally: choose Bea (tab 7), 1,000 / 5,000 / 95,530.",
+        "Starting a Bear rally: choose Bea (tab 7), 1,000 / 5,000 / 95,530; 80 more Archers fit since Quinn is Lv 76.",
         "Joining any rally: choose Te1 (Chenko first), then Te2 (Yeonwoo first) for a second. Never Jabel first: Rally Flag only cuts damage taken.",
         "Bea takes almost all your Archers. To join other Bear rallies too, send it with fewer."
       ],
       "evidence": [
-        "troops.md, 23 Dec: Go1 41,855,822, Bea 40,578,942, Te1 39,200,642",
-        "hero.md, 23 Dec: march skills",
+        "troops.md, 25 Dec: Go1 42,981,528, Bea 41,332,356, Te1 39,964,791",
+        "hero.md, 25 Dec: march skills",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner): only the first hero counts when joining",
         "Bear Hunt guides: a rally's leader brings all three heroes' skills"
       ],
@@ -323,8 +325,8 @@
       "priority": 4,
       "type": "Formations",
       "what": "Mystic Trial: the troop split for each room",
-      "summary": "Your alliance's ratios match the guides. Wed–Thu: Forest of Life 50 / 15 / 35 and Crystal Cave 60 / 20 / 20. In four of the six rooms heroes do not count.",
-      "why": "Each room tests one part of the account and has its own best split. The counts below are for the guide's 100,000 march; if your screen shows another size, keep the same shares. Only the Coliseum and Radiant Spire let you choose heroes: there, take your strongest combat heroes, Jabel, Zoe and Quinn (Go1, 41.9M on 23 Dec). Jabel and Zoe also have widgets, which the Coliseum counts. Crystal Cave tests Governor Charms: all 18 of yours are placed since Town Center 25. The other rooms lend Level 10 troops, so neither your heroes nor your own troops matter there.",
+      "summary": "Your alliance's ratios match the guides. Fri–Sat: Knowledge Nexus 50 / 20 / 30 and Molten Fort 60 / 15 / 25. Sun: Radiant Spire 50 / 15 / 35. In four of the six rooms heroes do not count.",
+      "why": "Each room tests one part of the account and has its own best split. The counts below are for the guide's 100,000 march; if your screen shows another size, keep the same shares. Only the Coliseum and Radiant Spire let you choose heroes: there, take your strongest combat heroes, Jabel, Zoe and Quinn (Go1, 43.0M on 25 Dec). Jabel and Zoe also have widgets, which the Coliseum counts. Crystal Cave tests Governor Charms: all 18 of yours are placed since Town Center 25. The other rooms lend Level 10 troops, so neither your heroes nor your own troops matter there.",
       "changes": [
         {
           "where": "Coliseum (Mon–Tue)",
@@ -405,34 +407,36 @@
       "note": "Verified: your heroes and widgets. Inferred: the hero choice. Unverified: the ratios, the rooms' days and the 100,000 march; not yet tried in the game."
     },
     {
-      "id": "hero-gear-quinn",
+      "id": "hero-gear-zoe-chest",
       "priority": 5,
       "type": "Gear",
-      "what": "Hero gear: Quinn's helmet and boots first",
-      "summary": "Do not spread gear XP. Archer helmet and boots give the most in Bear Hunt: Quinn's are Epic +30. Then Zoe's armor, her last Rare piece.",
-      "why": "Helmet and boots carry a hero's Lethality: Quinn's gave +24.03% Archer Lethality on 17 Nov. An experienced player puts the Archer helmet and boots first for Bear Hunt and progress, and the Infantry chest and gloves first for the Arena and attacks on players. Zoe's gauntlets became Epic +30 since 17 Dec, so the armor is the only Rare piece left. The Backpack holds metal plates, 19 × 100 and 72 × 10, which look like 2,620 hero gear XP.",
+      "what": "Hero gear: a better chest piece for Zoe",
+      "summary": "Quinn is all Epic +30 and Zoe has two Mythic pieces now. Zoe's Rare chest is the weakest piece in Go1 and Bea. The next gear XP goes into Quinn's helmet and boots.",
+      "why": "Zoe's helmet is Mythic +26 and the gauntlets Mythic +38, but the Stonewall Shroud is still Rare +30. An experienced player puts the Infantry chest and gloves first for the Arena and attacks on players, and the Archer helmet and boots first for Bear Hunt. The gear plates are used up (about 110 XP left). A Mythic Cavalry helmet +24 sits on Hilde, who is Lv 1 and in no squad; Fahd (Be2) still has a Rare one.",
       "steps": [
-        "Put the plates into Quinn's Berserker's Faceplate, then the Berserker's Boots.",
-        "Then a better chest piece for Zoe than the Rare Stonewall Shroud.",
-        "Keep the 30 Forgehammers and the Mithril for KvK."
+        "Give Zoe the first Epic or Mythic Infantry chest piece you get.",
+        "Free now: move Hilde's Mythic helmet to Fahd.",
+        "New plates: Quinn's Berserker's Faceplate, then the Berserker's Boots.",
+        "Keep the 17 Forgehammers and the Mithril for KvK."
       ],
       "evidence": [
-        "hero.md, 23 Dec: Quinn's Faceplate and Boots Epic +30; Zoe's Shroud Rare +30, Gloves Epic +30, Helm +32",
-        "profile.md Upgrade materials, 23 Dec: metal plates, 30 Forgehammers, 1 Mithril",
+        "hero.md, 25 Dec: gear of Quinn, Zoe, Hilde and Fahd",
+        "profile.md Upgrade materials, 25 Dec: metal plates 1 × 100 and 1 × 10, 17 Forgehammers, 1 Mithril",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
-      "cost": "2,620 hero gear XP (inferred)",
+      "cost": "None now",
       "confidence": [
         "Verified",
         "Inferred",
         "Unverified"
       ],
       "heroes": [
-        "Quinn",
         "Zoe",
-        "Jabel"
+        "Quinn",
+        "Hilde",
+        "Fahd"
       ],
-      "note": "Verified: the pieces and levels. Inferred: that the plates are gear XP. Unverified: the order."
+      "note": "Verified: the pieces and levels. Inferred: that the plates are gear XP and that a Mythic +24 helmet beats a Rare +30 one. Unverified: the order."
     },
     {
       "id": "defense-preset-tab8",
@@ -440,7 +444,7 @@
       "type": "Formations",
       "what": "Save a defense march in tab 8, once it is open",
       "summary": "For reinforcing an ally's city or holding a building: Howard, Gordon and Quinn cut the damage you take and add Health. Guides give 60 / 20 / 20 for defense; all your squads are for attack.",
-      "why": "Your six squads attack or hunt. Howard (20% less damage taken, 16% less enemy Attack), Quinn (16% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 61,800 + 3 × 13,230 = 101,490. An experienced player names Howard, with Saul, Gordon and Hilde, for the first slot when you reinforce a building, where only that hero counts.",
+      "why": "Your six squads attack or hunt. Howard (20% less damage taken, 16% less enemy Attack), Quinn (20% less damage taken) and Gordon (Health +20%, Attack +20%) are your most protective march skills, one hero of each type. Capacity is 61,800 + 2 × 13,230 + 13,310 = 101,570. An experienced player names Howard, with Saul, Gordon and Hilde, for the first slot when you reinforce a building, where only that hero counts.",
       "changes": [
         {
           "where": "Tab 8 (defense)",
@@ -460,7 +464,7 @@
               "after": [
                 "60,894 Infantry",
                 "20,298 Cavalry",
-                "20,298 Archers"
+                "20,378 Archers"
               ]
             }
           ]
@@ -468,12 +472,12 @@
       ],
       "steps": [
         "Avatar → Squad → Formations → tab 8.",
-        "Add Howard, Gordon and Quinn; set 60,894 Infantry, 20,298 Cavalry and 20,298 Archers.",
+        "Add Howard, Gordon and Quinn; set 60,894 Infantry, 20,298 Cavalry and 20,378 Archers.",
         "Save by ratio as Def."
       ],
       "evidence": [
-        "troops.md, 23 Dec: tab 8 locked; 113,768 Infantry",
-        "hero.md, 23 Dec: march skills of Howard, Gordon and Quinn",
+        "troops.md, 25 Dec: tab 8 locked; 115,023 Infantry",
+        "hero.md, 25 Dec: march skills of Howard, Gordon and Quinn",
         "kingshotguides.com troop setup guide (Aug 2025): 60 / 20 / 20 for defense",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
@@ -490,7 +494,7 @@
       ],
       "note": "Verified: the skills and the lock. Inferred: why it is locked. Inferred: the capacity. Unverified: the ratio. Its heroes are also in Te1, Te2, Go1 and Go2, so it goes out instead of them.",
       "ready": false,
-      "waitingFor": "Tab 8 still shows a lock (23 Dec). It was open on the morning of 17 Dec; the VIP badge is grey, so VIP time may have run out."
+      "waitingFor": "Tab 8 still shows a lock (25 Dec). It was open on the morning of 17 Dec; the VIP badge is grey, so VIP time may have run out."
     },
     {
       "id": "kvk-prep-plan",
@@ -499,19 +503,19 @@
       "ready": false,
       "waitingFor": "28 Dec, 00:00 UTC (02:00 Israel time), when KvK preparation starts.",
       "what": "KvK prep: what to use on each day",
-      "summary": "28 Dec Intel Missions; 29 Dec Gordon's and Amane's shards; 30 Dec Taming Marks; 31 Dec training speedups on Tier 8 Archers; 1 Jan Jabel's widget and gear.",
-      "why": "Each preparation day scores other items, so an item used on the wrong day is lost for your chests and for the kingdom. All 18 charms and Quinn's 5-Star are already done, so the days now rest on shards, speedups and Jabel's widget. By the guide's points that reaches the first chest on 28 and 30 Dec, and the second on 29 and 31 Dec.",
+      "summary": "28 Dec Intel Missions and speedups; 29 Dec Amane's shards and research speedups; 30 Dec Taming Marks; 31 Dec training speedups on Tier 8 Archers, up to the last chest; 1 Jan Jabel's widget.",
+      "why": "Each preparation day scores other items, so an item used on the wrong day is lost for your chests and for the kingdom. Since 23 Dec the training speedups grew to 3 days 8 h, which puts the last chest of 31 Dec in reach, and 25 Common Taming Marks and an Advanced one came in. Gordon's and Chenko's shards are used already, so 29 Dec is now the weakest day.",
       "steps": [
-        "28 Dec (first chest 30,000): 4 Intel Missions, 24,000; construction and general speedups, 4 h 40 min, 8,400.",
-        "29 Dec (second chest 120,000): Gordon's 88 and Amane's 26 own shards, 139,080. Keep gathering.",
-        "30 Dec (first chest 80,000): 12 Intel Missions, 72,000; 9 Taming Marks, 10,350.",
-        "31 Dec (second chest 150,000): 2 days 7 h of training speedups make about 4,970 Tier 8 Archers, 174,000; three batches that end that day, 63,500 more.",
-        "1 Jan (first chest 40,000, second 130,000): Jabel's widget to +2, 80,000; the Charmstone to Rare, 108,000, if the materials are there.",
+        "28 Dec (first chest 30,000): 4 Intel Missions, 24,000; construction and general speedups, 24 h 37 min, 44,310. In all 68,310.",
+        "29 Dec (first chest 40,000): Amane's 29 own shards, 35,380, once one more shard is there; 11 h 30 min of research speedups. Keep gathering.",
+        "30 Dec (first chest 80,000): 12 Intel Missions, 72,000; 25 Common and 1 Advanced Taming Marks, 43,750. In all 115,750.",
+        "31 Dec (last chest 300,000): 3 days 8 h of training speedups make about 7,230 Tier 8 Archers, 253,050; three batches that end that day, 63,525. In all 316,575.",
+        "1 Jan (first chest 40,000): Jabel's widget to +2, 80,000; the Charmstone to Rare, 108,000, if the materials are there.",
         "A charm from Lv 1 to Lv 2 gives 87,500 on 28, 30 or 31 Dec: it needs 40 Charm Guides, you have 8.",
         "Leave the 16:00 UTC Intel Missions of 27, 29 and 31 Dec for after the reset."
       ],
       "evidence": [
-        "profile.md, 23 Dec: speedups and upgrade materials; hero.md, 23 Dec: shards",
+        "profile.md, 25 Dec: speedups and upgrade materials; hero.md, 25 Dec: shards",
         "Stable screen, 23 Dec: 40 seconds for one Tier 8 troop",
         "profile.md Events, 23 Dec: the game's calendar shows KvK matchmaking on 26–27 Dec; the preparation dates 28 Dec – 1 Jan are from the server tracker (Unverified)",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
@@ -524,63 +528,62 @@
         "Unverified"
       ],
       "heroes": [
-        "Gordon",
         "Amane",
         "Jabel"
       ],
       "note": "Verified: your stock. Inferred: the sums. Unverified: the dates and points. Look at the event's own list each day first; if the alliance gives another plan, follow the alliance."
     },
     {
-      "id": "kvk-shards-gordon-amane",
+      "id": "kvk-shards-amane",
       "priority": 9,
       "type": "Heroes",
       "ready": false,
       "waitingFor": "29 Dec, KvK preparation day 2. Hero shards are on the alliance's KvK save list.",
-      "what": "29 Dec: Gordon and Amane up with 26 general shards",
-      "summary": "KvK counts a hero's own shards, 1,220 points each by a guide. Gordon's 88 and Amane's 26 give 139,080 points, the second chest; 26 of your 91 general Epic shards fill the rest.",
-      "why": "Gordon is the closest: 88 of 100 for 4-Star Tier 5. Amane (26 of 40 for 3-Star Tier 3) gives all squads +20% Attack as first hero of a joined rally. Fahd (30 of 40) and Yeonwoo (13 of 40) are also in reach, but with them the day stays under the last chest of 270,000. The 65 general shards left are one short of Chenko's next step (34 of 100).",
+      "what": "29 Dec: Amane up; one more Epic shard needed",
+      "summary": "Amane has 29 shards and you have 10 general Epic ones: 39 of the 40 for 3-Star Tier 3. Amane's own 29 give 35,380 KvK points by a guide. Use no general Epic shard before.",
+      "why": "Gordon and Chenko were raised to Tier 5 since 23 Dec, with Yeonwoo and Fahd, so Amane is the closest Epic hero left. Amane gives all squads +20% Attack as first hero of a joined rally. KvK counts a hero's own shards only. Diana is already 5-Star, so the 241 spare Diana shards cannot be used here. Olive also stands at 96 of 100 with 4 general Rare shards: that step is ready.",
       "steps": [
-        "29 Dec, from 02:00 Israel time: check in the event that Epic hero shards score.",
-        "Heroes → Gordon → the arrow beside the stars: redeem 12 general shards, then Ascend.",
-        "The same for Amane with 14."
+        "Collect one more Epic shard, of Amane or general, by 29 Dec.",
+        "29 Dec, from 02:00 Israel time: check in the event that hero shards score.",
+        "Heroes → Amane → the arrow beside the stars: redeem the general shards, then Ascend.",
+        "The same day: Olive with 96 own and 4 general Rare shards."
       ],
       "evidence": [
-        "hero.md, 23 Dec: Gordon 88 shards, Amane 26; step costs 100 and 40 on 17 Nov",
-        "profile.md Upgrade materials, 23 Dec: 91 general Epic shards",
-        "profile.md Events, 23 Dec: the game's calendar shows KvK matchmaking on 26–27 Dec; the preparation dates 28 Dec – 1 Jan are from the server tracker (Unverified)",
+        "hero.md, 25 Dec: Amane 29 shards, Olive 96; step costs 40 and 100 on 17 Nov",
+        "profile.md Upgrade materials, 25 Dec: general shards, 10 Epic and 4 Rare",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day"
       ],
-      "cost": "88 Gordon, 26 Amane and 26 general Epic shards",
+      "cost": "29 Amane and 11 general Epic shards; 96 Olive and 4 general Rare shards",
       "confidence": [
         "Verified",
         "Inferred",
         "Unverified"
       ],
       "heroes": [
-        "Gordon",
-        "Amane"
+        "Amane",
+        "Olive"
       ],
-      "note": "Verified: the shards and stars. Inferred: the choice of heroes. Unverified: the points and dates. Quinn did this step already."
+      "note": "Verified: the shards and stars. Inferred: that a Rare hero step costs 100. Unverified: the points and dates; the guide gives no points for Rare shards."
     },
     {
       "id": "taming-marks-cheetah",
       "priority": 10,
       "type": "Pets",
       "what": "30 Dec: use the Taming Marks on the Cheetah",
-      "summary": "The Cheetah's refined stats average 3.90% of a possible 6.03%. By a guide your 9 Common marks score 10,350 KvK points on 30 Dec.",
-      "why": "Refining raises a pet's Lethality and Health for all marches. The Cheetah has both the highest limit (6.03%) and the most room. The guide lists 1,150 points for a Common mark on day 3, Pet Training: 9 × 1,150 = 10,350. With 12 Intel Missions that is the first chest of the day (80,000). The experienced player also says to save the refining items for KvK.",
+      "summary": "The Cheetah's refined stats average 3.90% of a possible 6.03%. By a guide your 25 Common marks and 1 Advanced mark score 43,750 KvK points on 30 Dec.",
+      "why": "Refining raises a pet's Lethality and Health for all marches. The Cheetah has both the highest limit (6.03%) and the most room. The guide lists 1,150 points for a Common mark on day 3, Pet Training: 25 × 1,150 = 28,750, and 15,000 for an Advanced one. With 12 Intel Missions that is 115,750, past the first chest of the day (80,000). The experienced player also says to save the refining items for KvK.",
       "steps": [
         "On 30 Dec check that Taming Marks score.",
-        "Beast Cage → Cheetah → Refine: use the Common marks.",
+        "Beast Cage → Cheetah → Refine: use the Common marks, then the Advanced one.",
         "If a refine offers lower values, keep the old ones."
       ],
       "evidence": [
-        "profile.md Pets, 23 Dec: refined stats; 9 Common Taming Marks, no Advanced one",
+        "profile.md Pets, 23 Dec: refined stats; 25 Dec: 25 Common Taming Marks, 1 Advanced",
         "profile.md Events, 23 Dec: the game's calendar shows KvK matchmaking on 26–27 Dec; the preparation dates 28 Dec – 1 Jan are from the server tracker (Unverified)",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
-      "cost": "9 Common Taming Marks",
+      "cost": "25 Common and 1 Advanced Taming Marks",
       "confidence": [
         "Verified",
         "Unverified"
@@ -598,14 +601,14 @@
       "waitingFor": "1 Jan, KvK preparation day 5. Widgets are on the alliance's KvK save list.",
       "what": "1 Jan: Jabel's widget to +2 with 10 pieces",
       "summary": "Banner of Faith is +1. By a guide +2 costs 10 pieces: you have Jabel's 9 and 1 general one. On 1 Jan they score 8,000 each, 80,000 points, the first KvK chest.",
-      "why": "Jabel leads Go1 and Bea. By a guide the step from +1 to +2 opens the widget's march skill, so it helps every rally you start. The same day gives 4,000 points for a Forgehammer, but a guide puts one mastery level at 10 times its number: your lowest Mythic pieces are at Lv 3, so the next level costs 40 and you have 30.",
+      "why": "Jabel leads Go1 and Bea. By a guide the step from +1 to +2 opens the widget's march skill, so it helps every rally you start. The same day gives 4,000 points for a Forgehammer, but a guide puts one mastery level at 10 times its number: your lowest Mythic pieces are at Lv 3, so the next level costs 40 and you have 17.",
       "steps": [
         "On 1 Jan check that Widgets score.",
         "Heroes → Jabel → Gear → Banner of Faith: check the cost, then upgrade with 9 + 1 pieces.",
         "If you reach 40 Forgehammers by then: Jabel's breastplate from Mastery Lv. 3 to Lv. 4, 160,000 points."
       ],
       "evidence": [
-        "profile.md Upgrade materials, 23 Dec: 9 Jabel widget pieces, 1 general, 30 Forgehammers",
+        "profile.md Upgrade materials, 25 Dec: 9 Jabel widget pieces, 1 general, 17 Forgehammers",
         "heaven-guardian.com widget guide: +1 to +2 costs 10; +2 opens the march skill",
         "kingshotdata.com mastery table: Lv 4 costs 40 Forgehammers",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
@@ -670,9 +673,9 @@
         "Keep the 28 general Mythic shards for now."
       ],
       "evidence": [
-        "Drill Camp screen, 23 Dec: 10 slots full, slot 11 needs Town Center 26",
-        "hero.md, 23 Dec: Hilde Lv 1, 1-Star; Edwin Lv 1",
-        "troops.md, 23 Dec: Be1 88,325",
+        "Drill Camp screen, 25 Dec: 10 slots full, slot 11 needs Town Center 26",
+        "hero.md, 25 Dec: Hilde Lv 1, 1-Star; Edwin Lv 1",
+        "troops.md, 25 Dec: Be1 88,325",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
       ],
       "cost": "None",
@@ -693,40 +696,37 @@
       "priority": 13,
       "type": "Heroes",
       "ready": false,
-      "waitingFor": "About 1.3M Hero XP for Quinn (inferred); 1.18M in stock on 23 Dec.",
-      "what": "Hero XP: Quinn to Lv 75, then the other instructors",
-      "summary": "Jabel is Lv 75; Quinn, Chenko, Diana and Olive are Lv 74 and hold the Drill Camp at 74. When all four reach 75, the ten slotted heroes follow for free.",
-      "why": "The Drill Camp lifts its heroes to the lowest of the five instructors. One level costs about 1.3M Hero XP each, between the 1.1M to Lv 74 and the 1.5M to Lv 76, so the four need about 5.2M; you have 1.18M. Quinn comes first: in Go1, Bea, the Arena and the Guard Station. Do not raise Jabel to 76 before that.",
+      "waitingFor": "1.3M Hero XP for the first step; 346.95K in stock on 25 Dec.",
+      "what": "Hero XP: Chenko, Diana and Olive to Lv 75",
+      "summary": "Quinn is Lv 76 and Jabel 75; Chenko, Diana and Olive hold the Drill Camp at 74. When these three reach 75, the ten slotted heroes follow for free.",
+      "why": "The Drill Camp lifts its heroes to the lowest of the five instructors. The step to Lv 75 costs 1.3M Hero XP each, 3.9M in all; you have 346.95K. Do not raise Quinn (1.7M) or Jabel (1.5M) before that: ten heroes gain a level for these 3.9M.",
       "steps": [
-        "Save Hero XP for Quinn.",
-        "Then Chenko, Diana and Olive; the camp rises only when the last one is done."
+        "Chenko first (Te1 and Go2), then Diana, then Olive; the camp rises only when the last one is done."
       ],
       "evidence": [
-        "Drill Camp screen, 23 Dec: Level Minimum 74",
-        "Jabel's Upgrade button, 23 Dec: 859,386 / 1.5M; Backpack: 323K more in items"
+        "Drill Camp screen, 25 Dec: Level Minimum 74",
+        "Upgrade buttons, 25 Dec: 278,957 / 1.3M for Chenko, Diana and Olive; Backpack: 68K more in items"
       ],
-      "cost": "About 5.2M Hero XP",
+      "cost": "3.9M Hero XP",
       "confidence": [
-        "Verified",
-        "Inferred"
+        "Verified"
       ],
       "heroes": [
-        "Quinn",
         "Chenko",
         "Diana",
         "Olive"
       ],
-      "note": "Verified: levels and stock. Inferred: the cost of Lv 75, which was not read."
+      "note": "Verified: levels, costs and stock."
     },
     {
       "id": "gear-amulet-rare",
       "priority": 14,
       "type": "Gear",
       "ready": false,
-      "waitingFor": "7,000 Satin and 70 Gilded Threads (guide); you have 5,628 and 24 (23 Dec).",
+      "waitingFor": "7,000 Satin and 70 Gilded Threads (guide); you have 6,584 and 24 (25 Dec).",
       "what": "Governor Gear: the Charmstone to Rare",
       "summary": "Five of six pieces are Rare. The Charmstone adds +4.25% Attack and Defense to Cavalry and, by a guide, completes the six-piece Rare set: +3% Attack for all troops.",
-      "why": "The amulet is the last Uncommon piece, at +12.75% against +17.00% for a Rare one. By guides three pieces of one tier give all troops Defense and six give Attack: +2% at the green tier, +3% at the blue one. You are 1,372 Satin and 46 Gilded Threads short. If the materials are there before 1 Jan, wait for that day: a Rare step then scores 3,000 × 36 = 108,000 KvK points by guides.",
+      "why": "The amulet is the last Uncommon piece, at +12.75% against +17.00% for a Rare one. By guides three pieces of one tier give all troops Defense and six give Attack: +2% at the green tier, +3% at the blue one. You are 416 Satin and 46 Gilded Threads short. If the materials are there before 1 Jan, wait for that day: a Rare step then scores 3,000 × 36 = 108,000 KvK points by guides.",
       "changes": [
         {
           "where": "Amulet (Cavalry)",
@@ -744,7 +744,7 @@
         "Do not star the five Rare pieces before that."
       ],
       "evidence": [
-        "profile.md, 23 Dec: five Rare pieces at +17.00%, the Charmstone at +12.75%; Satin 5,628, Gilded Threads 24",
+        "profile.md, 23 Dec: five Rare pieces at +17.00%, the Charmstone at +12.75%; Satin 6,584, Gilded Threads 24 (25 Dec)",
         "heaven-guardian.com Governor Gear guide (1 Dec 2026): three- and six-piece bonuses",
         "kingshot.net Governor Gear table: Rare 0-star 7K Satin, 70 Threads, 408K power, 17.00% (power and bonus match your screens)",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
@@ -764,16 +764,17 @@
       "priority": 15,
       "type": "Events",
       "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker. The gems are there: 47,226 with the items (23 Dec).",
+      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker. The gems are there: 76,068 with the items (25 Dec).",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "Two sources name Petra as the hero to save for. You have 47,226 gems with the items: 31 spins. A guide calls 35 spins (52,500) the best value: 5,274 more are needed.",
-      "why": "You have 42,107 gems and 5,119 more in Backpack items. The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The 3,500 gems of the Officer Project leave 1,774 to find. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
+      "summary": "You have 76,068 gems with the items: enough for the 35 spins (52,500) a guide calls the best value, with 23,568 left. Two sources name Petra as the hero to save for.",
+      "why": "You have 72,040 gems and 4,028 more in Backpack items. The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
       "steps": [
-        "Do not spin the Roulette now, and do not spend gems on Finish buttons; leave the gem items in the Backpack.",
-        "After 4 Jan, check Events → Hero Roulette for Petra, and spin with 52,500 gems."
+        "Keep 52,500 gems for Petra; leave the gem items in the Backpack, and do not spend gems on Finish buttons.",
+        "After 4 Jan, check Events → Hero Roulette for Petra, and spin 35 times.",
+        "Only if the alliance asks for points on 29 Dec: the other 23,568 pay 15 spins (22,500), 120,000 KvK points by a guide, the second chest."
       ],
       "evidence": [
-        "profile.md, 23 Dec: 42,107 gems and 5,119 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "profile.md, 25 Dec: 72,040 gems and 4,028 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
         "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
         "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)",
