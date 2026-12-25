@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`, `troops.md`, `lineups.md`: read again on 25 Dec: power 39,765,545, 72,040 gems, 310,451 troops, march capacity 101,610, all seven
+  squads, Arena and Guard Station, pets, backpack, research and events. The Barricades were not opened.
 - `data/manual.json`, `learned.md`: lineup review of 24 Dec: new card to test Zoe in the Arena front row; Arena and garrison guide notes, troop balance.
 - The Bea squad was filled in the game (95,530 Archers, 101,530 in all) at the owner's request; its card is removed.
 - `profile.md`: the KvK matchmaking dates no longer look like a reading date, which made the page say "Data as of 27 Dec".
