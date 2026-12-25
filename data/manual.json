@@ -62,22 +62,22 @@
   },
   "heroes": {
     "Jabel": {
-      "gearNote": "The power of two pieces (Mythic +30, Epic +32) and of the widget Banner of Faith +1 was not read on 23 Dec.",
+      "gearNote": "The power of two pieces (Mythic +30, Epic +32) and of the widget Banner of Faith +1 was not read on 25 Dec.",
       "notes": [
-        "Lv 75 since Town Center 25; the next level costs 1.5M Hero XP and the city has 859,386 (23 Dec).",
-        "All six skills are at Lv 5, the highest level (17 and 23 Dec).",
-        "Mythic Judicator's Armet +32 (Mastery Lv. 4) and Mythic breastplate +30 (Mastery Lv. 3); Epic gauntlets +30 and boots +32 (23 Dec)."
+        "Lv 75 since Town Center 25; the next level costs 1.5M Hero XP and the city has 278,957 (25 Dec).",
+        "All six skills are at Lv 5, the highest level (17, 23 and 25 Dec).",
+        "Mythic Judicator's Armet +32 (Mastery Lv. 4) and Mythic breastplate +30 (Mastery Lv. 3); Epic gauntlets +30 and boots +32 (25 Dec)."
       ]
     },
     "Chenko": {
-      "gearNote": "Mythic Judicator's Armet +30 (Mastery Lv. 3); Epic breastplate and boots +30; Rare gauntlets +30 (23 Dec)."
+      "gearNote": "Mythic Judicator's Armet +30 (Mastery Lv. 3); Epic breastplate and boots +30; Rare gauntlets +30 (25 Dec)."
     },
     "Seth": {
-      "gearNote": "All four pieces Epic Praetorian's +30 (23 Dec)."
+      "gearNote": "All four pieces Epic Praetorian's +30 (25 Dec)."
     },
     "Saul": {
       "notes": [
-        "All six skills are at Lv 4, the cap until 4-Star (23 Dec).",
+        "All six skills are at Lv 4, the cap until 4-Star (25 Dec).",
         "Skill book names are inferred from the icons; the screens show only the counts."
       ]
     },
@@ -88,7 +88,7 @@
     }
   },
   "drillCamp": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-25",
     "instructors": [
       {
         "hero": "Jabel",
@@ -104,7 +104,7 @@
       },
       {
         "hero": "Quinn",
-        "level": 74
+        "level": 76
       },
       {
         "hero": "Diana",
@@ -134,7 +134,7 @@
       }
     ],
     "testHero": "Edwin",
-    "_instructorNote": "From the Drill Camp screen of 23 Dec: the instructors show Lv 75, 74, 74, 74 and 74 left to right (Jabel, Chenko, Olive, Quinn, Diana), so the Level Minimum is 74. The 10 open slots hold Amane, Helga, Howard, Gordon, Yeonwoo, Zoe, Forrest, Saul, Seth and Fahd, all Lv 74. Slot 11 shows Town Center Lv. 26. Edwin and Hilde (Lv 1) are in neither list. On 17 Dec the Level Minimum was 73 with 9 slots."
+    "_instructorNote": "From the Drill Camp screen of 25 Dec: Quinn shows Lv 76, Jabel 75, Diana, Olive and Chenko 74, so the Level Minimum is 74. The 10 open slots hold Amane, Helga, Howard, Gordon, Yeonwoo, Zoe, Forrest, Saul, Seth and Fahd, all Lv 74, as on 23 Dec. Slot 11 shows Town Center Lv. 26. Edwin and Hilde (Lv 1) are in neither list."
   },
   "recommendations": [
     {
