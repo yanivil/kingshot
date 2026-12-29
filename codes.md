@@ -23,6 +23,7 @@ with ✓.
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
 | `SANTAHEARD` | Not recorded | Unverified: found by the automated gift-code check on 25 Dec, listed on 3 trackers (boostbot.org, kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-25 |
+| `SAUL1228` | Not recorded | Unverified: found by the automated gift-code check on 28 Dec, listed on 3 trackers (boostbot.org, kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-28 |
 
 ## Expired Codes
 
