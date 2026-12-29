@@ -27,9 +27,9 @@ Combat Attributes", promotion previews and gear stat sums below keep their 17 No
 | **Zoe** | SSR / Mythic | Infantry | Lv. 74 | 3-Star (Tier 2) | Governor 1 (`Go1`), Bear Hunt (`Bea`), Drill slot | **Warrior Buffer:** squad Attack (+20%), 50% chance of +40% damage taken by enemies | 2026-12-25 |
 | **Hilde** | SSR / Mythic | Cavalry | Lv. 1 | 1-Star (Tier 0) | In no squad; not in the Drill Camp | **Support Healer:** heals friendly heroes; squad Attack (+6%) & Defense (+4%), 25% chance of 140% damage | 2026-12-25 |
 | **Howard** | SR / Epic | Infantry | Lv. 74 | 4-Star (Tier 4) | Arena (Front), Barricade 1, Guard Station, Terror 1 (`Te1`), Governor 2 (`Go2`) | **Main Tank:** Frontline shields, AoE knockback & squad mitigation | 2026-12-25 |
-| **Diana** | SR / Epic | Archer | Lv. 74 | 5-Star | Arena (Back-C), Barricade 2, Beast 1 (`Be1` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-25 |
+| **Diana** | SR / Epic | Archer | Lv. 75 | 5-Star | Arena (Back-C), Barricade 2, Beast 1 (`Be1` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-29 |
 | **Quinn** | SR / Epic | Archer | Lv. 76 | 5-Star | Arena (Back-R), Barricade 1, Guard Station, Governor 1 (`Go1`), Bear Hunt (`Bea`) | **Heavy Sniper:** Massive burst sniper & troop buffer | 2026-12-25 |
-| **Chenko** | SR / Epic | Cavalry | Lv. 74 | 4-Star (Tier 5) | Arena Offense (Front-L), Barricade 2 (Slot 2), Terror 1 (`Te1` Lead), Governor 2 (`Go2` Lead) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-25 |
+| **Chenko** | SR / Epic | Cavalry | Lv. 75 | 4-Star (Tier 5) | Arena Offense (Front-L), Barricade 2 (Slot 2), Terror 1 (`Te1` Lead), Governor 2 (`Go2` Lead) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-29 |
 | **Gordon** | SR / Epic | Cavalry | Lv. 74 | 4-Star (Tier 5) | Arena Defense (Front-R), Barricade 2 (Slot 1), Terror 2 (`Te2`) | **Combat Chef & Healer:** Team healing, +20% squad ATK & +20% squad HP | 2026-12-25 |
 | **Fahd** | SR / Epic | Cavalry | Lv. 74 | 3-Star (Tier 4) | Beast 2 (`Be2` Lead), Drill slot 10 | **Defensive Bruiser:** Frontline brawler & enemy debuffer | 2026-12-25 |
 | **Amane** | SR / Epic | Archer | Lv. 74 | 3-Star (Tier 2) | Beast 2 (`Be2`), Infirmary (Exorcism) / Drill slot | **Infirmary & Ranged Support:** Backline archery DPS & healing speed | 2026-12-25 |
@@ -212,7 +212,7 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 * **Hero Name:** Chenko _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Offensive Bruiser (Crossed Swords / Horse) _(2026-10-25)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; a Drill Camp instructor; Upgrade button 278,957 / 1.3M Hero XP to Lv. 75; the same on 23 Dec) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (the owner's Drill Camp screenshot, 29 Dec; a Drill Camp instructor; Lv. 74 on 25 Dec, when the Upgrade button showed 1.3M Hero XP) _(2026-12-29)_
 * **Star Tier:** **4-Star (Tier 5)** (Shards: 8 / 100 to 5-Star promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; 4-Star (Tier 4) on 23 Dec) _(2026-12-25)_
 * **Total Hero Power:** **898,362** (hero screen, 25 Dec; +39,920 since the 858,442 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
 * **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
@@ -378,7 +378,7 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 * **Hero Name:** Diana _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-25)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; a Drill Camp instructor; Upgrade button 278,957 / 1.3M Hero XP to Lv. 75; the same on 23 Dec) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (the owner's Drill Camp screenshot, 29 Dec; a Drill Camp instructor; Lv. 74 on 25 Dec, when the Upgrade button showed 1.3M Hero XP) _(2026-12-29)_
 * **Star Tier:** **5-Star** (hero screen, 25 Dec, counted from the lit petals; 241 spare shards in the Backpack; the same on 23 Dec) _(2026-12-25)_
 * **Total Hero Power:** **915,931** (hero screen, 25 Dec; +16,425 since the 899,506 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
 * **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
