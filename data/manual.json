@@ -88,7 +88,7 @@
     }
   },
   "drillCamp": {
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-29",
     "instructors": [
       {
         "hero": "Jabel",
@@ -96,7 +96,7 @@
       },
       {
         "hero": "Chenko",
-        "level": 74
+        "level": 75
       },
       {
         "hero": "Olive",
@@ -108,7 +108,7 @@
       },
       {
         "hero": "Diana",
-        "level": 74
+        "level": 75
       }
     ],
     "slotsTotal": 15,
@@ -134,7 +134,7 @@
       }
     ],
     "testHero": "Edwin",
-    "_instructorNote": "From the Drill Camp screen of 25 Dec: Quinn shows Lv 76, Jabel 75, Diana, Olive and Chenko 74, so the Level Minimum is 74. The 10 open slots hold Amane, Helga, Howard, Gordon, Yeonwoo, Zoe, Forrest, Saul, Seth and Fahd, all Lv 74, as on 23 Dec. Slot 11 shows Town Center Lv. 26. Edwin and Hilde (Lv 1) are in neither list."
+    "_instructorNote": "From the owner's Drill Camp screenshot of 29 Dec: Quinn shows Lv 76, Jabel, Diana and Chenko 75, Olive 74, so the Level Minimum is still 74 and Olive alone holds it. The 10 open slots hold the same heroes as on 25 Dec, all Lv 74. Slot 11 still shows Town Center Lv. 26."
   },
   "recommendations": [
     {
@@ -227,6 +227,73 @@
       "note": "Verified: the squads, power and skills. Inferred: the new power, and Diana and Quinn in Marlin's place. Unverified: the lineup. Chenko's Health is an older reading and is higher now."
     },
     {
+      "id": "drill-seth-hilde",
+      "priority": 2,
+      "type": "Heroes",
+      "ready": true,
+      "what": "Drill Camp: take out Seth, put in Hilde",
+      "summary": "Seth is the hero you lose least with: his skills help iron only and give squads nothing. Hilde goes from Lv 1 to 74 in his slot and takes his place in Be2.",
+      "why": "Of the ten slotted heroes only Seth and Forrest have no squad bonus: their two development skills help iron and wood. Seth is the weaker one (4-Star Tier 2 against Tier 3; power 646,753 against 679,488 on 25 Dec). Hilde gives all squads Attack +6% and Defense +4%, plus a 25% chance of 140% damage. Be2 keeps its size, but it then has no Infantry hero.",
+      "changes": [
+        {
+          "where": "Drill Camp",
+          "rows": [
+            {
+              "label": "Slot 9",
+              "before": [
+                "Seth"
+              ],
+              "after": [
+                "Hilde"
+              ]
+            }
+          ]
+        },
+        {
+          "where": "Tab 4 (Be2)",
+          "rows": [
+            {
+              "label": "Heroes",
+              "before": [
+                "Fahd",
+                "Amane",
+                "Seth"
+              ],
+              "after": [
+                "Fahd",
+                "Amane",
+                "Hilde"
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "When Be2 is home: Heroes → Drill Camp → Seth's slot, take Seth out.",
+        "Put Hilde in. If the slot is locked for a while after the removal, wait: a site lists 24 hours.",
+        "Formations → tab 4 (Be2): Hilde in Seth's place, same troops.",
+        "When Town Center 26 opens slot 11, put Seth back."
+      ],
+      "evidence": [
+        "The owner's Drill Camp screenshot, 29 Dec: ten slots full at Lv 74, slot 11 needs Town Center 26",
+        "hero.md, 25 Dec: skills, stars and power of Seth, Forrest and Hilde",
+        "learned.md: Fahd fell from Lv 73 to 1 when taken out, 17 Dec"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred"
+      ],
+      "heroes": [
+        "Seth",
+        "Hilde",
+        "Forrest",
+        "Fahd",
+        "Amane"
+      ],
+      "note": "Verified: the slots, and Hilde's Lv 1 on 25 Dec. Inferred: Hilde's capacity at Lv 74 (13,230, like the others) and that Seth falls back to a low level. Unverified: the 24 hours."
+    },
+    {
       "id": "officer-project-train",
       "priority": 3,
       "type": "Events",
@@ -253,6 +320,31 @@
       "note": "Verified: the dates, and the points and rewards of 23 Dec. Inferred: that they are the same again, and that all camps train equally fast.",
       "ready": false,
       "waitingFor": "27 Dec, 00:00 UTC (02:00 Israel time), when the event starts again."
+    },
+    {
+      "id": "hero-xp-instructors-75",
+      "priority": 3,
+      "type": "Heroes",
+      "ready": false,
+      "waitingFor": "1.3M Hero XP for Olive; the stock was not read on 29 Dec.",
+      "what": "Hero XP: Olive to Lv 75 lifts ten heroes",
+      "summary": "Olive is the last instructor at Lv 74. One level for Olive, 1.3M Hero XP, takes all ten slotted heroes to Lv 75 for free.",
+      "why": "The Drill Camp lifts its heroes to the lowest of the five instructors. Diana and Chenko reached 75 since 25 Dec, so 1.3M is all that is missing. Do not raise Quinn, Jabel, Diana or Chenko before that.",
+      "steps": [
+        "Heroes → Olive → Upgrade to Lv 75, as soon as you have 1.3M Hero XP."
+      ],
+      "evidence": [
+        "The owner's Drill Camp screenshot, 29 Dec: Olive 74, the others 75 and 76",
+        "Olive's Upgrade button, 25 Dec: 1.3M to Lv 75"
+      ],
+      "cost": "1.3M Hero XP",
+      "confidence": [
+        "Verified"
+      ],
+      "heroes": [
+        "Olive"
+      ],
+      "note": "Verified: levels, costs and stock."
     },
     {
       "id": "own-rally-go1-bea",
@@ -626,99 +718,6 @@
       "note": "Verified: the pieces and levels. Inferred: that the general piece works for Jabel. Unverified: the costs, points and date."
     },
     {
-      "id": "drill-slot11-hilde",
-      "priority": 12,
-      "type": "Heroes",
-      "ready": false,
-      "waitingFor": "Town Center 26, which opens Drill Camp slot 11.",
-      "what": "Drill Camp slot 11: Hilde, then into Be1",
-      "summary": "Hilde is new and Lv 1. Slot 11 opens at Town Center 26 and lifts Hilde to Lv 74 for no XP. Hilde then replaces Edwin in Be1: about 13,165 more troops.",
-      "why": "All ten open slots hold heroes of your squads, so none is free now. Be1 is your smallest march (88,325 against 101,490) because Edwin is Lv 1 and brings only 65 troops. Hilde is Cavalry like Edwin, and gives squads Attack +6% and Defense +4%, while Edwin's march skills help stone gathering. An experienced player names Hilde for the first slot in attack and in defense, but that needs more stars first.",
-      "changes": [
-        {
-          "where": "Tab 3 (Be1)",
-          "rows": [
-            {
-              "label": "Heroes",
-              "before": [
-                "Diana",
-                "Edwin",
-                "Forrest"
-              ],
-              "after": [
-                "Diana",
-                "Hilde",
-                "Forrest"
-              ]
-            },
-            {
-              "label": "Troops",
-              "before": [
-                "26,497 Infantry",
-                "35,330 Cavalry",
-                "26,498 Archers"
-              ],
-              "after": [
-                "30,447 Infantry",
-                "40,596 Cavalry",
-                "30,447 Archers"
-              ]
-            }
-          ]
-        }
-      ],
-      "steps": [
-        "After Town Center 26: Heroes → Drill Camp → slot 11 → Hilde.",
-        "Then Formations → tab 3 (Be1): Diana, Hilde, Forrest, 30,447 / 40,596 / 30,447.",
-        "Keep the 28 general Mythic shards for now."
-      ],
-      "evidence": [
-        "Drill Camp screen, 25 Dec: 10 slots full, slot 11 needs Town Center 26",
-        "hero.md, 25 Dec: Hilde Lv 1, 1-Star; Edwin Lv 1",
-        "troops.md, 25 Dec: Be1 88,325",
-        "An experienced player in the kingdom, 17 Dec (asked by the account owner)"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred"
-      ],
-      "heroes": [
-        "Hilde",
-        "Edwin",
-        "Diana",
-        "Forrest"
-      ],
-      "note": "Verified: the slots, levels and skills. Inferred: Hilde's capacity at Lv 74 (13,230, like the others)."
-    },
-    {
-      "id": "hero-xp-instructors-75",
-      "priority": 13,
-      "type": "Heroes",
-      "ready": false,
-      "waitingFor": "1.3M Hero XP for the first step; 346.95K in stock on 25 Dec.",
-      "what": "Hero XP: Chenko, Diana and Olive to Lv 75",
-      "summary": "Quinn is Lv 76 and Jabel 75; Chenko, Diana and Olive hold the Drill Camp at 74. When these three reach 75, the ten slotted heroes follow for free.",
-      "why": "The Drill Camp lifts its heroes to the lowest of the five instructors. The step to Lv 75 costs 1.3M Hero XP each, 3.9M in all; you have 346.95K. Do not raise Quinn (1.7M) or Jabel (1.5M) before that: ten heroes gain a level for these 3.9M.",
-      "steps": [
-        "Chenko first (Te1 and Go2), then Diana, then Olive; the camp rises only when the last one is done."
-      ],
-      "evidence": [
-        "Drill Camp screen, 25 Dec: Level Minimum 74",
-        "Upgrade buttons, 25 Dec: 278,957 / 1.3M for Chenko, Diana and Olive; Backpack: 68K more in items"
-      ],
-      "cost": "3.9M Hero XP",
-      "confidence": [
-        "Verified"
-      ],
-      "heroes": [
-        "Chenko",
-        "Diana",
-        "Olive"
-      ],
-      "note": "Verified: levels, costs and stock."
-    },
-    {
       "id": "gear-amulet-rare",
       "priority": 14,
       "type": "Gear",
@@ -764,17 +763,17 @@
       "priority": 15,
       "type": "Events",
       "ready": false,
-      "waitingFor": "Generation 3 heroes, 4 Jan 2027 by the server tracker. The gems are there: 76,068 with the items (25 Dec).",
+      "waitingFor": "52,500 gems and Generation 3 heroes, 4 Jan 2027 by the server tracker; 6,277 gems on 29 Dec.",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "You have 76,068 gems with the items: enough for the 35 spins (52,500) a guide calls the best value, with 23,568 left. Two sources name Petra as the hero to save for.",
-      "why": "You have 72,040 gems and 4,028 more in Backpack items. The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
+      "summary": "Your gems went from 72,040 on 25 Dec to 6,277 on 29 Dec. The 35 spins a guide advises for Petra cost 52,500, so saving starts again: about 46,200 to go, less the gem items.",
+      "why": "You have 6,277 gems (29 Dec); 4,028 more were in Backpack items on 25 Dec. The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often. A spin also scores 8,000 KvK points on 29 and 30 Dec by a guide, but Petra comes only after that.",
       "steps": [
-        "Keep 52,500 gems for Petra; leave the gem items in the Backpack, and do not spend gems on Finish buttons.",
-        "After 4 Jan, check Events → Hero Roulette for Petra, and spin 35 times.",
-        "Only if the alliance asks for points on 29 Dec: the other 23,568 pay 15 spins (22,500), 120,000 KvK points by a guide, the second chest."
+        "Leave the gem items in the Backpack, and do not spend gems on Finish buttons.",
+        "After 4 Jan, check Events → Hero Roulette for Petra; spin 35 times once you have 52,500."
       ],
       "evidence": [
-        "profile.md, 25 Dec: 72,040 gems and 4,028 in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
+        "The owner's Drill Camp screenshot, 29 Dec: 6,277 gems",
+        "profile.md, 25 Dec: 4,028 gems in items; Server timeline: Generation 3 on 4 Jan 2027 (Unverified)",
         "kingshotguides.com low-spender guide (Oct 2025): skip the Roulette until Petra",
         "kingshotguides.com gem guide (Jun 2025): 1,500 gems a spin, rewards at 5 / 15 / 35 / 70 / 120",
         "An experienced player in the kingdom, 17 Dec (asked by the account owner)",

@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Drill Camp of 29 Dec: Diana and Chenko Lv. 75, gems 6,277; cards: Hilde for Seth in the Drill Camp, Olive to Lv. 75, gems.
 - Suggestion cards checked against the 25 Dec readings: Town Center 26 first (idle queue), Officer Project moved to 27–28 Dec, Arena test, KvK plan,
   shards, gear, Hero XP and gems with the new stock.
 - `hero.md`, `data/manual.json`: heroes and Drill Camp read again on 25 Dec: Quinn Lv. 76, Gordon, Chenko and Yeonwoo Tier 5, Fahd Tier 4, Saul
