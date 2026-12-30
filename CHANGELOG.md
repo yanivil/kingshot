@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `hero.md`, `data/manual.json`: heroes and Drill Camp read again on 30 Dec: all instructors Lv. 75, Hilde 2-Star Tier 4 with Revelation +1,
+  Jabel, Howard and Zoe Tier 5, Olive, Seth and Amane Tier 3, nine skills raised, gear.
 - `profile.md`, `troops.md`, `lineups.md`: read again on 30 Dec: power 40,762,053, 318,984 troops, march capacity 105,110, all seven squads,
   Arena, pets, events and what scores on KvK days 3 to 5. Not read: speedups, books and shards, Barricades, Guard Station, research levels.
 - Drill Camp of 29 Dec: Diana and Chenko Lv. 75, gems 6,277; cards: Hilde for Seth in the Drill Camp, Olive to Lv. 75, gems.

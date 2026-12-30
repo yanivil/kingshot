@@ -12,32 +12,33 @@ Book counts in skill rows ("a/b … Books") are the shared stock of that book ty
 
 The **Redeem** count on a promotion screen is likewise a shared stock of shards per rarity: shards redeemed for one hero are gone for the others of the same rarity (confirmed by the account owner, 2026-10-27). How many hero shards one Redeem shard gives is not recorded.
 
-**25 Dec reading.** Levels, stars (counted from the lit petals), power, capacity, escorts, gear levels and skill levels are from
-the hero screens of 2026-12-25 (09:11–09:13 UTC). Shards and skill books are from the Backpack's Other tab of the same day. The Hero Stats panels and single gear pieces were not opened, so the "Overall
-Combat Attributes", promotion previews and gear stat sums below keep their 17 Nov or 17 Dec dates. Names of gear pieces new since
-17 Nov are inferred from their class and rarity, and powers marked "inferred" are those read before for the same rarity and level. _(2026-12-25)_
+**30 Dec reading.** Levels, stars (counted from the lit petals), power, capacity, escorts, gear levels and skill levels are from
+the hero screens of 2026-12-30 (06:17–06:20 UTC). Shards and skill books were not read again: those counts are from the Backpack's Other tab
+of 25 Dec. The Hero Stats panels and single gear pieces were not opened, so the "Overall Combat Attributes", promotion previews and gear stat
+sums below keep their 17 Nov or 17 Dec dates. Names of gear pieces new since 17 Nov are inferred from their class and rarity, and powers
+marked "inferred" are those read before for the same rarity and level. _(2026-12-30)_
 
 ## Active Hero Roster
 
 | Hero | Rarity | Class | Level | Stars / Ascension | Primary Assignments | Combat & Strategic Role | Updated |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| **Jabel (Jable)** | SSR / Mythic | Cavalry | Lv. 75 | 4-Star (Tier 4) | Arena (Back-L), Barricade 1, Guard Station, Governor 1 (`Go1` Lead), Bear Hunt (`Bea` Lead) | **Core Carry:** Primary burst damage dealer & rally leader | 2026-12-25 |
-| **Saul** | SSR / Mythic | Archer | Lv. 74 | 3-Star (Tier 2) | Terror 1 (`Te1`), Governor 2 (`Go2`), City Construction, Drill slot 8 | **Master Engineer:** Construction speed (+12%) & cost reduction (-12%), squad DEF (+8%) & HP (+12%), squad Lethality (+20%) | 2026-12-25 |
-| **Helga** | SSR / Mythic | Infantry | Lv. 74 | 1-Star (Tier 0) | Terror 2 (`Te2`), Drill slot | **Valkyrie Tank:** Frontline stag charge AoE knockback & squad damage reduction | 2026-12-25 |
-| **Zoe** | SSR / Mythic | Infantry | Lv. 74 | 3-Star (Tier 2) | Governor 1 (`Go1`), Bear Hunt (`Bea`), Drill slot | **Warrior Buffer:** squad Attack (+20%), 50% chance of +40% damage taken by enemies | 2026-12-25 |
-| **Hilde** | SSR / Mythic | Cavalry | Lv. 1 | 1-Star (Tier 0) | In no squad; not in the Drill Camp | **Support Healer:** heals friendly heroes; squad Attack (+6%) & Defense (+4%), 25% chance of 140% damage | 2026-12-25 |
-| **Howard** | SR / Epic | Infantry | Lv. 74 | 4-Star (Tier 4) | Arena (Front), Barricade 1, Guard Station, Terror 1 (`Te1`), Governor 2 (`Go2`) | **Main Tank:** Frontline shields, AoE knockback & squad mitigation | 2026-12-25 |
-| **Diana** | SR / Epic | Archer | Lv. 75 | 5-Star | Arena (Back-C), Barricade 2, Beast 1 (`Be1` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-29 |
-| **Quinn** | SR / Epic | Archer | Lv. 76 | 5-Star | Arena (Back-R), Barricade 1, Guard Station, Governor 1 (`Go1`), Bear Hunt (`Bea`) | **Heavy Sniper:** Massive burst sniper & troop buffer | 2026-12-25 |
-| **Chenko** | SR / Epic | Cavalry | Lv. 75 | 4-Star (Tier 5) | Arena Offense (Front-L), Barricade 2 (Slot 2), Terror 1 (`Te1` Lead), Governor 2 (`Go2` Lead) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-29 |
-| **Gordon** | SR / Epic | Cavalry | Lv. 74 | 4-Star (Tier 5) | Arena Defense (Front-R), Barricade 2 (Slot 1), Terror 2 (`Te2`) | **Combat Chef & Healer:** Team healing, +20% squad ATK & +20% squad HP | 2026-12-25 |
-| **Fahd** | SR / Epic | Cavalry | Lv. 74 | 3-Star (Tier 4) | Beast 2 (`Be2` Lead), Drill slot 10 | **Defensive Bruiser:** Frontline brawler & enemy debuffer | 2026-12-25 |
-| **Amane** | SR / Epic | Archer | Lv. 74 | 3-Star (Tier 2) | Beast 2 (`Be2`), Infirmary (Exorcism) / Drill slot | **Infirmary & Ranged Support:** Backline archery DPS & healing speed | 2026-12-25 |
-| **Yeonwoo** | SR / Epic | Archer | Lv. 74 | 3-Star (Tier 5) | Terror 2 (`Te2` Lead), Development, Drill slot | **Research Specialist:** Research speed (+12%) & +20% squad lethality | 2026-12-25 |
-| **Forrest** | Rare (Blue) | Infantry | Lv. 74 | 4-Star (Tier 3) | Beast 1 (`Be1`) | **Lumber Specialist:** Sawmill production (+25%) & gathering speed (+25%) | 2026-12-25 |
-| **Olive** | Rare (Blue) | Archer | Lv. 74 | 4-Star (Tier 2) | In no squad; Drill instructor; bread gathering by hand | **Food Specialist:** Mill production (+25%) & gathering speed (+20%) | 2026-12-25 |
-| **Seth** | Rare (Blue) | Infantry | Lv. 74 | 4-Star (Tier 2) | Beast 2 (`Be2`), Drill slot | **Iron Specialist:** Mine production (+25%) & gathering speed (+25%) | 2026-12-25 |
-| **Edwin** | Rare (Blue) | Cavalry | Lv. 1 | 4-Star (Tier 2) | Beast 1 (`Be1`) | **Stone Specialist:** Quarry production (+25%) & gathering speed (+20%) | 2026-12-25 |
+| **Jabel (Jable)** | SSR / Mythic | Cavalry | Lv. 75 | 4-Star (Tier 5) | Arena (Back-L), Barricade 1, Guard Station, Governor 1 (`Go1` Lead), Bear Hunt (`Bea` Lead) | **Core Carry:** Primary burst damage dealer & rally leader | 2026-12-30 |
+| **Saul** | SSR / Mythic | Archer | Lv. 75 | 3-Star (Tier 2) | Terror 1 (`Te1`), Governor 2 (`Go2`), City Construction, Drill slot 8 | **Master Engineer:** Construction speed (+12%) & cost reduction (-12%), squad DEF (+8%) & HP (+12%), squad Lethality (+20%) | 2026-12-30 |
+| **Helga** | SSR / Mythic | Infantry | Lv. 75 | 1-Star (Tier 0) | Terror 2 (`Te2`), Drill slot | **Valkyrie Tank:** Frontline stag charge AoE knockback & squad damage reduction | 2026-12-30 |
+| **Zoe** | SSR / Mythic | Infantry | Lv. 75 | 3-Star (Tier 5) | Arena Offense (Front-R), Governor 1 (`Go1`), Bear Hunt (`Bea`), Drill slot | **Warrior Buffer:** squad Attack (+20%), 50% chance of +40% damage taken by enemies | 2026-12-30 |
+| **Hilde** | SSR / Mythic | Cavalry | Lv. 1 | 2-Star (Tier 4) | In no squad; not in the Drill Camp | **Support Healer:** heals friendly heroes; squad Attack (+9%) & Defense (+6%), 25% chance of 160% damage | 2026-12-30 |
+| **Howard** | SR / Epic | Infantry | Lv. 75 | 4-Star (Tier 5) | Arena Defense (Front-L), Barricade 1, Guard Station, Terror 1 (`Te1`), Governor 2 (`Go2`) | **Main Tank:** Frontline shields, AoE knockback & squad mitigation | 2026-12-30 |
+| **Diana** | SR / Epic | Archer | Lv. 75 | 5-Star | Arena (Back-C), Barricade 2, Beast 1 (`Be1` Lead) | **Beast Hunt Specialist:** Stamina reduction (-20%, old preview) & hunting march speed | 2026-12-30 |
+| **Quinn** | SR / Epic | Archer | Lv. 75 | 5-Star | Arena (Back-R), Barricade 1, Guard Station, Governor 1 (`Go1`), Bear Hunt (`Bea`) | **Heavy Sniper:** Massive burst sniper & troop buffer | 2026-12-30 |
+| **Chenko** | SR / Epic | Cavalry | Lv. 75 | 4-Star (Tier 5) | Barricade 2 (Slot 2), Terror 1 (`Te1` Lead), Governor 2 (`Go2` Lead) | **Offensive Bruiser:** Frontline defense (+62.5%), +20% squad lethality & -16% dmg | 2026-12-30 |
+| **Gordon** | SR / Epic | Cavalry | Lv. 75 | 4-Star (Tier 5) | Arena Offense (Front-L), Arena Defense (Front-R), Barricade 2 (Slot 1), Terror 2 (`Te2`) | **Combat Chef & Healer:** Team healing, +20% squad ATK & +20% squad HP | 2026-12-30 |
+| **Fahd** | SR / Epic | Cavalry | Lv. 75 | 3-Star (Tier 4) | Beast 2 (`Be2` Lead), Drill slot 10 | **Defensive Bruiser:** Frontline brawler & enemy debuffer | 2026-12-30 |
+| **Amane** | SR / Epic | Archer | Lv. 75 | 3-Star (Tier 3) | Beast 2 (`Be2`), Infirmary (Exorcism) / Drill slot | **Infirmary & Ranged Support:** Backline archery DPS & healing speed | 2026-12-30 |
+| **Yeonwoo** | SR / Epic | Archer | Lv. 75 | 3-Star (Tier 5) | Terror 2 (`Te2` Lead), Development, Drill slot | **Research Specialist:** Research speed (+12%) & +20% squad lethality | 2026-12-30 |
+| **Forrest** | Rare (Blue) | Infantry | Lv. 75 | 4-Star (Tier 3) | Beast 1 (`Be1`) | **Lumber Specialist:** Sawmill production (+25%) & gathering speed (+25%) | 2026-12-30 |
+| **Olive** | Rare (Blue) | Archer | Lv. 75 | 4-Star (Tier 3) | In no squad; Drill instructor; bread gathering by hand | **Food Specialist:** Mill production (+25%) & gathering speed (+20%) | 2026-12-30 |
+| **Seth** | Rare (Blue) | Infantry | Lv. 1 | 4-Star (Tier 3) | Beast 2 (`Be2`) | **Iron Specialist:** Mine production (+25%) & gathering speed (+25%) | 2026-12-30 |
+| **Edwin** | Rare (Blue) | Cavalry | Lv. 1 | 4-Star (Tier 2) | Beast 1 (`Be1`) | **Stone Specialist:** Quarry production (+25%) & gathering speed (+20%) | 2026-12-30 |
 
 ## Heroes Not Yet Recruited
 
@@ -45,20 +46,20 @@ Heroes shown in the hero list but not recruited. They are not in the roster abov
 
 | Hero | Rarity | Class | Shards | Shown Power | Notes | Updated |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Amadeus** | SSR / Mythic | Infantry | 0 / 20 to recruit | 20,550 | Combat specialist (crossed swords); still grey in the hero list on 25 Dec | 2026-12-25 |
-| **Marlin** | SSR / Mythic | Archer | 0 / 10 to recruit | 19,800 | Combat specialist (crossed swords); still grey in the hero list on 25 Dec. New since 28 Oct, like Zoe and Hilde (recruited by 17 and 23 Dec) | 2026-12-25 |
+| **Amadeus** | SSR / Mythic | Infantry | 0 / 20 to recruit | 20,550 | Combat specialist (crossed swords); still grey in the hero list on 30 Dec | 2026-12-30 |
+| **Marlin** | SSR / Mythic | Archer | 0 / 10 to recruit | 19,800 | Combat specialist (crossed swords); still grey in the hero list on 30 Dec. New since 28 Oct, like Zoe and Hilde (recruited by 17 and 23 Dec) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Jabel (Jable)
 
 * **Hero Name:** Jabel _(2026-11-17)_
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Cavalry Combat Specialist (Crossed Swords) _(2026-10-27)_
-* **Current Level:** **Lv. 75** (hero screen, 25 Dec; a Drill Camp instructor; Upgrade button 278,957 / 1.5M Hero XP to Lv. 76; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 4)** (Shards: 69 / 100 to Tier 5 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **1,184,857** (hero screen, 25 Dec; the same as on 23 Dec) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 25 Dec, at Lv. 75) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **1,234,757** (hero screen, 30 Dec; +49,900 since the 1,184,857 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -103,38 +104,38 @@ Post-promotion values below are the current value plus the increase the game sho
   *Conquest:* Hero +60 ATK / +60 DEF / +600 HP (Escort +20 / +20 / +200)  
   *Expedition:* +5.00% Cavalry Lethality & +5.00% Cavalry Health  
   *Exclusive Skill:* **Crimson Spirit Lv. 1**
-* **Gauntlets:** **Crusader's Gauntlets (+30, Epic Purple)** — 49,275 Power (from the same rarity and level read before, inferred). Level and rarity read from the icon. _(2026-12-25)_
-* **Helmet:** **Judicator's Armet (+32, Mythic Orange)** — power not read on 25 Dec. Level and rarity read from the icon. The icon shows Mastery **Lv. 4**. _(2026-12-25)_
-* **Armor:** **Judicator's Breastplate (+30, Mythic Orange)** — power not read on 25 Dec. Level and rarity read from the icon. The icon shows Mastery **Lv. 3**; it replaced the Crusader's Breastplate (+30, Epic) of 17 Nov. _(2026-12-25)_
-* **Boots:** **Crusader's Battle Boots (+32, Epic Purple)** — power not read on 25 Dec. Level and rarity read from the icon. _(2026-12-25)_
+* **Gauntlets:** **Crusader's Gauntlets (+30, Epic Purple)** — 49,275 Power (from the same rarity and level read before, inferred). Level and rarity read from the icon. _(2026-12-30)_
+* **Helmet:** **Judicator's Armet (+32, Mythic Orange)** — power not read on 30 Dec. Level and rarity read from the icon. The icon shows Mastery **Lv. 4**. _(2026-12-30)_
+* **Armor:** **Judicator's Breastplate (+30, Mythic Orange)** — power not read on 30 Dec. Level and rarity read from the icon. The icon shows Mastery **Lv. 3**; it replaced the Crusader's Breastplate (+30, Epic) of 17 Nov. _(2026-12-30)_
+* **Boots:** **Crusader's Battle Boots (+32, Epic Purple)** — power not read on 30 Dec. Level and rarity read from the icon. _(2026-12-30)_
 
 ### 4. Exploration Skills (PvP, Arena & Campaign)
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Gallant Throw** | Active (Top) | **Lv. 5** | Throws a spear that pierces defenses, dealing **Attack * 252% AoE damage** and pinning the targets for 1.5s (levels: 180% / 198% / 216% / 234% / 252%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Brave the Storm** | Passive (Mid) | **Lv. 5** | Strikes target enemy dealing **210% Attack damage** (210% is the 25 Oct preview for Lv. 5; the Lv. 5 panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
-| **Persistence** | Passive (Bot) | **Lv. 5** | Increases Attack Speed when Health drops below 50% (the Lv. 5 value was not opened; **50%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Gallant Throw** | Active (Top) | **Lv. 5** | Throws a spear that pierces defenses, dealing **Attack * 252% AoE damage** and pinning the targets for 1.5s (levels: 180% / 198% / 216% / 234% / 252%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Brave the Storm** | Passive (Mid) | **Lv. 5** | Strikes target enemy dealing **210% Attack damage** (210% is the 25 Oct preview for Lv. 5; the Lv. 5 panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
+| **Persistence** | Passive (Bot) | **Lv. 5** | Increases Attack Speed when Health drops below 50% (the Lv. 5 value was not opened; **50%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Rally Flag** | Top | **Lv. 5** | **40% chance** of reducing incoming damage taken by **50%** for all squads (40% is the 25 Oct preview for Lv. 5; the Lv. 5 panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
-| **Hero's Domain** | Mid | **Lv. 5** | **50% chance** of granting all squads **+50% more damage** when attacking (+50% is the old Lv. 5 preview; the panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Youthful Rage** | Bot | **Lv. 5** | Passively increases all squads' **Lethality** (the Lv. 5 value was not opened; **+20%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Rally Flag** | Top | **Lv. 5** | **40% chance** of reducing incoming damage taken by **50%** for all squads (40% is the 25 Oct preview for Lv. 5; the Lv. 5 panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
+| **Hero's Domain** | Mid | **Lv. 5** | **50% chance** of granting all squads **+50% more damage** when attacking (+50% is the old Lv. 5 preview; the panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Youthful Rage** | Bot | **Lv. 5** | Passively increases all squads' **Lethality** (the Lv. 5 value was not opened; **+20%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Howard
 
 * **Hero Name:** Howard _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords / Shield) _(2026-10-25)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 4)** (Shards: 47 / 100 to Tier 5 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **824,613** (hero screen, 25 Dec; +2,265 since the 822,348 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **867,493** (hero screen, 30 Dec; +42,880 since the 824,613 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -177,10 +178,10 @@ All 4 pieces match the native **Infantry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+32** | Not read on 25 Dec | — | — | Not read on 25 Dec (+30 on 23 Dec) | 2026-12-25 |
-| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+26 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+32** | Not read on 30 Dec | — | — | Not read on 30 Dec (+30 on 23 Dec) | 2026-12-30 |
+| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+26 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -204,7 +205,7 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Defenders' Edge** | Top | **Lv. 5** | Guards the troops with his shield, **reducing damage taken by 20% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-25 |
+| **Defenders' Edge** | Top | **Lv. 5** | Guards the troops with his shield, **reducing damage taken by 20% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
 | **Weaken** | Bot | **Lv. 4** | His intimidating presence **reduces total Enemy Squads' Attack by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals) | 2026-12-25 |
 
 ## In-Depth Hero Profile: Chenko
@@ -212,12 +213,12 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 * **Hero Name:** Chenko _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Offensive Bruiser (Crossed Swords / Horse) _(2026-10-25)_
-* **Current Level:** **Lv. 75** (the owner's Drill Camp screenshot, 29 Dec; a Drill Camp instructor; Lv. 74 on 25 Dec, when the Upgrade button showed 1.3M Hero XP) _(2026-12-29)_
-* **Star Tier:** **4-Star (Tier 5)** (Shards: 8 / 100 to 5-Star promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; 4-Star (Tier 4) on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **898,362** (hero screen, 25 Dec; +39,920 since the 858,442 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 29 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 8 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **901,322** (hero screen, 30 Dec; +2,960 since the 898,362 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -260,10 +261,10 @@ All 4 pieces match the native **Cavalry** troop class synergy (the Mythic Judica
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+30** | 98,550 (17 Nov, before Mastery Lv. 3) | ATK: +288 / HP: +1,440 | ATK: +96 / HP: +480 | +30.60% Cavalry Lethality | 2026-12-25 |
-| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+26 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+30 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+30 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+30** | 98,550 (17 Nov, before Mastery Lv. 3) | ATK: +288 / HP: +1,440 | ATK: +96 / HP: +480 | +30.60% Cavalry Lethality | 2026-12-30 |
+| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+26 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+30 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+30 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -295,12 +296,12 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 * **Hero Name:** Gordon _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Support Bruiser (Crossed Swords / Horse) _(2026-10-25)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 5)** (Shards: 26 / 100 to 5-Star promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; 4-Star (Tier 4) on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **914,787** (hero screen, 25 Dec; +39,920 since the 874,867 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 26 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **917,747** (hero screen, 30 Dec; +2,960 since the 914,787 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -343,10 +344,10 @@ All 4 pieces match the native **Cavalry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+30** | Not read on 25 Dec | — | — | Not read on 25 Dec (+25 on 17 Nov); the icon shows Mastery Lv. 3 | 2026-12-25 |
-| **Gauntlets** | **Crusader's Gauntlets** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+21 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+30** | Not read on 30 Dec | — | — | Not read on 30 Dec (+25 on 17 Nov); the icon shows Mastery Lv. 3 | 2026-12-30 |
+| **Gauntlets** | **Crusader's Gauntlets** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+21 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -378,12 +379,12 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 * **Hero Name:** Diana _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-25)_
-* **Current Level:** **Lv. 75** (the owner's Drill Camp screenshot, 29 Dec; a Drill Camp instructor; Lv. 74 on 25 Dec, when the Upgrade button showed 1.3M Hero XP) _(2026-12-29)_
-* **Star Tier:** **5-Star** (hero screen, 25 Dec, counted from the lit petals; 241 spare shards in the Backpack; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **915,931** (hero screen, 25 Dec; +16,425 since the 899,506 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **180,675** (49,275 + 49,275 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 29 Dec) _(2026-12-30)_
+* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **918,891** (hero screen, 30 Dec; +2,960 since the 915,931 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **180,675** (49,275 + 49,275 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -426,10 +427,10 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +30 on 23 Dec) | 2026-12-25 |
-| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+25 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +30 on 23 Dec) | 2026-12-30 |
+| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+25 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Nov) | 2026-12-30 |
 
 ### 4. Exploration Skills (PvP, Arena & Campaign)
 
@@ -443,20 +444,20 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Skill Name | Slot | Current Level | Strategic & March Utility | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Iron Constitution** | Top | **Lv. 5** | Reduces Governor **Stamina Cost by 20%** on beast hunts (the old Lv. 5 preview; the panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Quick Paced** | Bot | **Lv. 5** | Increases **Hunting March Speed** (the Lv. 5 value was not opened; **80%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Iron Constitution** | Top | **Lv. 5** | Reduces Governor **Stamina Cost by 20%** on beast hunts (the old Lv. 5 preview; the panel was not opened). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Quick Paced** | Bot | **Lv. 5** | Increases **Hunting March Speed** (the Lv. 5 value was not opened; **80%** is the old Lv. 4 preview). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Quinn
 
 * **Hero Name:** Quinn _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-27)_
-* **Current Level:** **Lv. 76** (hero screen, 25 Dec; a Drill Camp instructor; Upgrade button 278,957 / 1.7M Hero XP to Lv. 77; Lv. 74 on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **5-Star** (hero screen, 25 Dec, counted from the lit petals; 34 spare shards in the Backpack; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **933,308** (hero screen, 25 Dec; +27,313 since the 905,995 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,310 Troops** (25 Dec, at Lv. 76; worked out from the march capacity of 101,610, inferred) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; Lv. 76 on 25 and 29 Dec, so a Level Reset probably paid for another instructor (inferred); Lv. 76 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **935,316** (hero screen, 30 Dec; +2,008 since the 933,308 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -499,10 +500,10 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+25 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+24 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Berserker's Leatherwear** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +30 on 23 Dec) | 2026-12-25 |
-| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+25 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+24 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Berserker's Leatherwear** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +30 on 23 Dec) | 2026-12-30 |
+| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -526,20 +527,20 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sixth Sense** | Top | **Lv. 5** | Senses danger ahead, **reducing damage taken by 20% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 23 Dec) | 2026-12-25 |
-| **Precision Shot** | Bot | **Lv. 4** | Gives all soldiers a 50% chance of dealing **40% more damage** when attacking (levels: 10% / 20% / 30% / 40% / 50%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Sixth Sense** | Top | **Lv. 5** | Senses danger ahead, **reducing damage taken by 20% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 23 Dec) | 2026-12-30 |
+| **Precision Shot** | Bot | **Lv. 5** | Gives all soldiers a 50% chance of dealing **50% more damage** when attacking (levels: 10% / 20% / 30% / 40% / 50%). | **Capped at Lv. 5** (the highest level; read on the skill icon, 30 Dec; Lv. 4 on 25 Dec) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Seth
 
 * **Hero Name:** Seth _(2026-11-17)_
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Infantry Economy Specialist / Iron Gathering (Shield / Hammer) _(2026-10-24)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 2)** (Shards: 94 / 100 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **646,753** (hero screen, 25 Dec; the same as on 23 Dec) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred; 146,085 on 17 Nov; the same levels on 23 Dec; again on 25 Dec) _(2026-12-25)_
+* **Current Level:** **Lv. 1** (hero screen, 30 Dec; taken out of the Drill Camp on 29 Dec; the next level costs 480 Hero XP; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **574,473** (hero screen, 30 Dec; -72,280 since the 646,753 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
+* **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred; 146,085 on 17 Nov; the same levels on 23 Dec; again on 25 Dec; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat & Gathering Attributes (Base + Gear)
 
@@ -582,10 +583,10 @@ All 4 pieces match the native **Infantry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+21 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+24 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+21 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+24 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -601,27 +602,27 @@ Gear power is 38,850 + 38,850 + 39,825 + 28,560 = 146,085 (145,110 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Hammer Burn** | Active (Top) | **Lv. 5** | Swings his hammer forward in a devastating arc, dealing **Attack * 280% damage** (levels: 200% / 220% / 240% / 260% / 280%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
-| **Armor Enhancement** | Passive (Bot) | **Lv. 5** | Upgraded armor **reduces his damage taken by 30%** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Hammer Burn** | Active (Top) | **Lv. 5** | Swings his hammer forward in a devastating arc, dealing **Attack * 280% damage** (levels: 200% / 220% / 240% / 260% / 280%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
+| **Armor Enhancement** | Passive (Bot) | **Lv. 5** | Upgraded armor **reduces his damage taken by 30%** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Burnished Iron** | Top | **Lv. 5** | His passion for iron mining increases the **Town's Iron Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
-| **Craftsmanship** | Bot | **Lv. 5** | Increases his **Iron Mining Speed in the Wilderness by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Burnished Iron** | Top | **Lv. 5** | His passion for iron mining increases the **Town's Iron Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
+| **Craftsmanship** | Bot | **Lv. 5** | Increases his **Iron Mining Speed in the Wilderness by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Olive
 
 * **Hero Name:** Olive _(2026-11-17)_
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Economy Specialist / Food & Bread Gathering (Bow / Hammer) _(2026-10-21)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; a Drill Camp instructor; Upgrade button 278,957 / 1.3M Hero XP to Lv. 75; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 2)** (Shards: 96 / 100 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **610,177** (hero screen, 25 Dec; the same as on 23 Dec) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **164,250** (49,275 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; 107,070 on 17 Nov; the same levels on 23 Dec; again on 25 Dec) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **645,623** (hero screen, 30 Dec; +35,446 since the 610,177 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **164,250** (49,275 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; 107,070 on 17 Nov; the same levels on 23 Dec; again on 25 Dec; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat & Gathering Attributes (Base + Gear)
 
@@ -664,10 +665,10 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+15 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+4 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+24 on 17 Nov) | 2026-12-25 |
+| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+15 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+4 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+24 on 17 Nov) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -683,27 +684,27 @@ Gear power is 38,850 + 22,800 + 16,860 + 28,560 = 107,070 (91,650 on 5 Nov). Cha
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Rain of Arrows** | Active (Top) | **Lv. 5** | A hail of arrows deals **Attack * 252% AoE damage** around the target (levels: 180% / 198% / 216% / 234% / 252%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
-| **Target Lock** | Passive (Bot) | **Lv. 5** | Paints a bullseye on a target, **raising damage inflicted on it by 30%** for that attack (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-25 |
+| **Rain of Arrows** | Active (Top) | **Lv. 5** | A hail of arrows deals **Attack * 252% AoE damage** around the target (levels: 180% / 198% / 216% / 234% / 252%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
+| **Target Lock** | Passive (Bot) | **Lv. 5** | Paints a bullseye on a target, **raising damage inflicted on it by 30%** for that attack (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon) | 2026-12-30 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Green Thumb** | Top | **Lv. 5** | Her baking skills increase the **Town's Mill Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Forager's Luck** | Bot | **Lv. 4** | Increases her **Bread Gathering Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 77/75 Rare Development Books) | 2026-12-25 |
+| **Green Thumb** | Top | **Lv. 5** | Her baking skills increase the **Town's Mill Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Forager's Luck** | Bot | **Lv. 5** | Increases her **Bread Gathering Speed in the Wilderness by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon, 30 Dec; Lv. 4 on 25 Dec) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Forrest
 
 * **Hero Name:** Forrest _(2026-11-17)_
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Economy Specialist / Wood Gathering (Shield / Hammer) _(2026-10-21)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 3)** (Shards: 41 / 100 to Tier 4 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **679,488** (hero screen, 25 Dec; the same as on 23 Dec) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 41 / 100 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **681,893** (hero screen, 30 Dec; +2,405 since the 679,488 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat & Gathering Attributes (Base + Gear)
 
@@ -746,10 +747,10 @@ All 4 pieces match the native **Infantry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+33** | Not read on 25 Dec | — | — | Not read on 25 Dec (+17 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+21 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+19 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +32 on 17 Dec) | 2026-12-25 |
+| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+33** | Not read on 30 Dec | — | — | Not read on 30 Dec (+17 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+21 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+19 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +32 on 17 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -765,27 +766,27 @@ Gear power is 24,010 + 26,550 + 37,890 + 24,010 = 112,460 (112,460 on 5 Nov). No
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Axe Whirl** | Active (Top) | **Lv. 5** | His axe pirouette deals **Attack * 110% damage per 0.5s** to nearby enemies for 3s (levels: 80% / 88% / 96% / 104% / 110%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Razor Sharp** | Passive (Bot) | **Lv. 5** | His sharpened axe deals **30% more damage per second** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Axe Whirl** | Active (Top) | **Lv. 5** | His axe pirouette deals **Attack * 110% damage per 0.5s** to nearby enemies for 3s (levels: 80% / 88% / 96% / 104% / 110%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Razor Sharp** | Passive (Bot) | **Lv. 5** | His sharpened axe deals **30% more damage per second** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Woodland Inheritor** | Top | **Lv. 5** | His lumberjack skills increase the **Town's Sawmill Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
-| **Master Woodcutter** | Bot | **Lv. 5** | Increases **Wood Gathering Speed in the Wilderness by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-25 |
+| **Woodland Inheritor** | Top | **Lv. 5** | His lumberjack skills increase the **Town's Sawmill Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
+| **Master Woodcutter** | Bot | **Lv. 5** | Increases **Wood Gathering Speed in the Wilderness by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Edwin
 
 * **Hero Name:** Edwin _(2026-11-17)_
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Economy Specialist / Stone Gathering & Quarrying (Horse / Hammer) _(2026-10-23)_
-* **Current Level:** **Lv. 1** (hero screen, 25 Dec; in neither list of the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **4-Star (Tier 2)** (Shards: 63 / 100 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 100 is the 17 Nov cost at 4-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **522,406** (hero screen, 25 Dec; the same as on 23 Dec) _(2026-12-25)_
-* **Troop Capacity Boost:** **+65 Troops** (hero screen, 25 Dec, at Lv. 1) _(2026-12-25)_
-* **Escort Guards:** **2 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 1** (hero screen, 30 Dec; not in the Drill Camp; the same on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 63 / 100 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **522,406** (hero screen, 30 Dec; the same as on 25 Dec) _(2026-12-30)_
+* **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
+* **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat & Gathering Attributes (Base + Gear)
 
@@ -828,10 +829,10 @@ All 4 pieces match the native **Cavalry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Crusader's Armet** | Cavalry | **Epic** | **+31** | Not read on 25 Dec | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+15 on 17 Nov) | 2026-12-25 |
-| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +30 on 17 Dec) | 2026-12-25 |
-| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+21 on 17 Dec) | 2026-12-25 |
+| **Helmet** | **Crusader's Armet** | Cavalry | **Epic** | **+31** | Not read on 30 Dec | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+15 on 17 Nov) | 2026-12-30 |
+| **Armor** | **Crusader's Breastplate** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +30 on 17 Dec) | 2026-12-30 |
+| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+21 on 17 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -847,14 +848,14 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Shrapnel Load** | Active (Top) | **Lv. 5** | A homemade explosive deals **Attack * 196% AoE damage** to the target and nearby enemies (levels: 140% / 154% / 168% / 182% / 196%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-25 |
+| **Shrapnel Load** | Active (Top) | **Lv. 5** | A homemade explosive deals **Attack * 196% AoE damage** to the target and nearby enemies (levels: 140% / 154% / 168% / 182% / 196%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
 | **Detonate** | Passive (Bot) | **Lv. 4** | His explosives have a **20% chance of stunning** the targets for **1s** (chance: 10% / 15% / 15% / 20% / 20%; stun: 0.5 / 0.5 / 1 / 1 / 1.5s). | **In Progress** (40/75 Rare Conquest Books to Lv. 5) | 2026-12-25 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Demolitions Expert** | Top | **Lv. 5** | His knowledge of minerals increases the **Town's Quarry Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-25 |
+| **Demolitions Expert** | Top | **Lv. 5** | His knowledge of minerals increases the **Town's Quarry Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
 | **Stone Mining** | Bot | **Lv. 4** | Increases his **Stone Mining Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 77/75 Rare Development Books) | 2026-12-25 |
 
 ## In-Depth Hero Profile: Yeonwoo
@@ -862,12 +863,12 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 * **Hero Name:** Yeonwoo _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Archer Development Specialist / Dual-Blade Duelist (Bow / Hammer) _(2026-10-23)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **3-Star (Tier 5)** (Shards: 0 / 40 to 4-Star promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star; 3-Star (Tier 4) on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **601,002** (hero screen, 25 Dec; +43,073 since the 557,929 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **164,250** (49,275 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 5)** (Shards: 0 / 40 to 4-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **607,490** (hero screen, 30 Dec; +6,488 since the 601,002 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **164,250** (49,275 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat & Development Attributes (Base + Gear)
 
@@ -910,10 +911,10 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Dec) | 2026-12-25 |
-| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+26 on 17 Dec) | 2026-12-25 |
-| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+27 on 17 Dec) | 2026-12-25 |
-| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +30 on 23 Dec) | 2026-12-25 |
+| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Dec) | 2026-12-30 |
+| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+26 on 17 Dec) | 2026-12-30 |
+| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+27 on 17 Dec) | 2026-12-30 |
+| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +30 on 23 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -929,28 +930,28 @@ Gear power is 40,815 + 22,800 + 19,950 + 21,630 = 105,195 (87,900 on 5 Nov). Cha
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Petalbloom** | Active (Top) | **Lv. 4** | Arcs Petalbloom outward in three waves dealing **Attack * 100%, 162.5% and 195% damage**, the third as AoE (2nd wave: 125% / 137.5% / 150% / 162.5% / 175%; 3rd wave: 150% / 165% / 180% / 195% / 210%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Dec) | 2026-12-25 |
-| **Falling Swallow** | Passive (Mid) | **Lv. 4** | Deals **Attack * 130% damage** and **reduces the target's Attack Speed by 45%** for 2s (damage: 100% / 110% / 120% / 130% / 140%; speed: 30% / 35% / 40% / 45% / 50%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 23 Dec) | 2026-12-25 |
-| **Twin Fangs** | Passive (Bot) | **Lv. 3** | Her unusual duel form **increases her Attack by 16%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
+| **Petalbloom** | Active (Top) | **Lv. 4** | Arcs Petalbloom outward in three waves dealing **Attack * 100%, 162.5% and 195% damage**, the third as AoE (2nd wave: 125% / 137.5% / 150% / 162.5% / 175%; 3rd wave: 150% / 165% / 180% / 195% / 210%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Dec) | 2026-12-30 |
+| **Falling Swallow** | Passive (Mid) | **Lv. 4** | Deals **Attack * 130% damage** and **reduces the target's Attack Speed by 45%** for 2s (damage: 100% / 110% / 120% / 130% / 140%; speed: 30% / 35% / 40% / 45% / 50%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 23 Dec) | 2026-12-30 |
+| **Twin Fangs** | Passive (Bot) | **Lv. 4** | Her unusual duel form **increases her Attack by 20%** (levels: 8% / 12% / 16% / 20% / 24%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 25 Dec) | 2026-12-30 |
 
 ### 5. Expedition & Development Skills (Army Warfare & Academy Research)
 
 | Skill Name | Slot | Current Level | Squad Effect & Development Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **On Guard** | Top | **Lv. 4** | Her sword skills increase **all Squads' total Lethality by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-25 |
-| **Well-Traveled** | Bot | **Lv. 4** | Her travels increase **Research Speed by 12%** (levels: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-25 |
+| **On Guard** | Top | **Lv. 4** | Her sword skills increase **all Squads' total Lethality by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-30 |
+| **Well-Traveled** | Bot | **Lv. 4** | Her travels increase **Research Speed by 12%** (levels: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Fahd
 
 * **Hero Name:** Fahd _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Combat Specialist / Defensive Bruiser (Horse / Crossed Swords) _(2026-10-23)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **3-Star (Tier 4)** (Shards: 2 / 40 to Tier 5 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star; 3-Star (Tier 3) on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **554,401** (hero screen, 25 Dec; +22,080 since the 532,321 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **147,825** (32,850 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; again on 25 Dec) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 4)** (Shards: 2 / 40 to Tier 5 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **557,361** (hero screen, 30 Dec; +2,960 since the 554,401 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **147,825** (32,850 + 32,850 + 32,850 + 49,275; worked out from the power of the same rarity and level read before, inferred; again on 25 Dec; the same pieces and levels on 30 Dec) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -993,10 +994,10 @@ All 4 pieces match the native **Cavalry** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Brigader's Armet** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Nov) | 2026-12-25 |
-| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+15 on 17 Dec) | 2026-12-25 |
-| **Armor** | **Brigader's Breastplate** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+20 on 17 Dec) | 2026-12-25 |
-| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+0 on 17 Dec) | 2026-12-25 |
+| **Helmet** | **Brigader's Armet** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Nov) | 2026-12-30 |
+| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+15 on 17 Dec) | 2026-12-30 |
+| **Armor** | **Brigader's Breastplate** | Cavalry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+20 on 17 Dec) | 2026-12-30 |
+| **Boots** | **Crusader's Battle Boots** | Cavalry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+0 on 17 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -1020,20 +1021,20 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Strategic & March Utility | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Desert Eclipse** | Top | **Lv. 4** | A rising cloud of sand **reduces Enemy Squads' Damage Dealt by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Pathfinder** | Bot | **Lv. 4** | Increases **Solo Hunting March Speed by 80%** (levels: 20% / 40% / 60% / 80% / 100%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Desert Eclipse** | Top | **Lv. 4** | A rising cloud of sand **reduces Enemy Squads' Damage Dealt by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Pathfinder** | Bot | **Lv. 4** | Increases **Solo Hunting March Speed by 80%** (levels: 20% / 40% / 60% / 80% / 100%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Amane
 
 * **Hero Name:** Amane _(2026-11-17)_
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Development Specialist / Umbrella Marksman (Bow / Hammer) _(2026-10-21)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **3-Star (Tier 2)** (Shards: 29 / 40 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **495,766** (hero screen, 25 Dec; +26,090 since the 469,676 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **519,606** (hero screen, 30 Dec; +23,840 since the 495,766 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 
 ### 1. Overall Combat & Development Attributes (Base + Gear)
 
@@ -1076,10 +1077,10 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Windbreaker Faceplate** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+11 on 23 Dec) | 2026-12-25 |
-| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+31** | Not read on 25 Dec | — | — | Not read on 25 Dec (+0 on 17 Dec) | 2026-12-25 |
-| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+16 on 23 Dec) | 2026-12-25 |
-| **Boots** | **Windbreaker Boots** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec (+24 on 23 Dec) | 2026-12-25 |
+| **Helmet** | **Windbreaker Faceplate** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+11 on 23 Dec) | 2026-12-30 |
+| **Gauntlets** | **Windbreaker Bracers** | Archer | **Rare** | **+31** | Not read on 30 Dec | — | — | Not read on 30 Dec (+0 on 17 Dec) | 2026-12-30 |
+| **Armor** | **Windbreaker Leatherwear** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+16 on 23 Dec) | 2026-12-30 |
+| **Boots** | **Windbreaker Boots** | Archer | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec (+24 on 23 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -1103,20 +1104,20 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Strategic & Settlement Utility | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Tri-Phalanx** | Top (Warfare) | **Lv. 4** | Her formation increases **all Squads' total Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Exorcism** | Bot (Development) | **Lv. 4** | Increases **Infirmary Healing Speed by 40%** (levels: 10% / 20% / 30% / 40% / 50%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Tri-Phalanx** | Top (Warfare) | **Lv. 4** | Her formation increases **all Squads' total Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Exorcism** | Bot (Development) | **Lv. 4** | Increases **Infirmary Healing Speed by 40%** (levels: 10% / 20% / 30% / 40% / 50%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Saul
 
 * **Hero Name:** Saul _(2026-11-17)_
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Archer Development Specialist / Master Engineer (Bow / Green Hammer) _(2026-10-24)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **3-Star (Tier 2)** (Shards: 0 / 40 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star; 3-Star (Tier 1) on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **675,560** (hero screen, 25 Dec; +43,125 since the 632,435 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 2)** (Shards: 0 / 40 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **679,260** (hero screen, 30 Dec; +3,700 since the 675,560 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **197,100** (49,275 + 49,275 + 49,275 + 49,275; worked out from the power of the same rarity and level read before, inferred; the same pieces and levels on 30 Dec) _(2026-12-30)_
 * **Exclusive Widget:** Locked — Rabbitgear Cannon (Unlock 0/5; 30,000 power; ATK 72 / DEF 60 / HP 450, escort ATK 24 / DEF 20 / HP 150; +5.00% Archer Lethality and +5.00% Archer Health; exclusive skill Fearless Advance) _(2026-10-23)_
 
 ### 1. Overall Combat & Development Attributes (Base + Gear)
@@ -1160,10 +1161,10 @@ All 4 pieces match the native **Archer** troop class synergy (the widget slot un
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (Rare +30 on 23 Dec) | 2026-12-25 |
-| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 | DEF: +144 / HP: +540 | DEF: +48 / HP: +180 | +15.30% Archer Health | 2026-12-25 |
-| **Armor** | **Berserker's Leatherwear** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+26 on 17 Nov) | 2026-12-25 |
-| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 | ATK: +174 / HP: +540 | ATK: +58 / HP: +180 | +15.30% Archer Lethality | 2026-12-25 |
+| **Helmet** | **Berserker's Faceplate** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (Rare +30 on 23 Dec) | 2026-12-30 |
+| **Gauntlets** | **Berserker's Bracers** | Archer | **Epic** | **+30** | 49,275 | DEF: +144 / HP: +540 | DEF: +48 / HP: +180 | +15.30% Archer Health | 2026-12-30 |
+| **Armor** | **Berserker's Leatherwear** | Archer | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+26 on 17 Nov) | 2026-12-30 |
+| **Boots** | **Berserker's Boots** | Archer | **Epic** | **+30** | 49,275 | ATK: +174 / HP: +540 | ATK: +58 / HP: +180 | +15.30% Archer Lethality | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -1179,29 +1180,29 @@ Gear power is 30,660 + 49,275 + 29,950 + 49,275 = 159,160 (133,725 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Rapid Fire** | Active (Top) | **Lv. 4** | Delivers multiple hits, each dealing **Attack * 70% damage** and stunning the target for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-25 |
-| **Final Prayer** | Passive (Mid) | **Lv. 4** | When Health is below 50%, **his Defense increases by 125%** (levels: 50% / 75% / 100% / 125% / 150%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Superior Techniques** | Passive (Bot) | **Lv. 4** | Increases his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Rapid Fire** | Active (Top) | **Lv. 4** | Delivers multiple hits, each dealing **Attack * 70% damage** and stunning the target for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-30 |
+| **Final Prayer** | Passive (Mid) | **Lv. 4** | When Health is below 50%, **his Defense increases by 125%** (levels: 50% / 75% / 100% / 125% / 150%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Superior Techniques** | Passive (Bot) | **Lv. 4** | Increases his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition & Development Skills (Army Warfare & City Construction)
 
 | Skill Name | Slot | Current Level | Strategic & City Utility | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Taskforce Training** | Top (Expedition) | **Lv. 4** | His training program increases **total Squads' Defense by 8% and Health by 12%** (Defense: 2% / 4% / 6% / 8% / 10%; Health: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-25 |
-| **Resourceful** | Mid (Development) | **Lv. 4** | Increases **Construction Speed by 12%** and **reduces Construction Costs by 12%** (both: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Positional Battler** | Bot (Expedition) | **Lv. 4** | Increases **total Squads' Lethality by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Taskforce Training** | Top (Expedition) | **Lv. 4** | His training program increases **total Squads' Defense by 8% and Health by 12%** (Defense: 2% / 4% / 6% / 8% / 10%; Health: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5) | 2026-12-30 |
+| **Resourceful** | Mid (Development) | **Lv. 4** | Increases **Construction Speed by 12%** and **reduces Construction Costs by 12%** (both: 3% / 6% / 9% / 12% / 15%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Positional Battler** | Bot (Expedition) | **Lv. 4** | Increases **total Squads' Lethality by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Helga
 
 * **Hero Name:** Helga _(2026-11-17)_
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Combat Specialist / Valkyrie Tank (Shield / Crossed Swords) _(2026-10-21)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **1-Star (Tier 0)** (Shards: 0 / 5 to Tier 1 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 5 is the 17 Nov cost at 1-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **425,925** (hero screen, 25 Dec; +41,870 since the 384,055 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **1-Star (Tier 0)** (Shards: 0 / 5 to Tier 1 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **439,445** (hero screen, 30 Dec; +13,520 since the 425,925 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 * **Exclusive Widget:** Locked — Bands of Tyre (gear screen shows a lock) _(2026-10-22)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
@@ -1245,10 +1246,10 @@ All 4 pieces match the native **Infantry** troop class synergy (the widget slot 
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+20 on 23 Dec) | 2026-12-25 |
-| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec (+19 on 23 Dec) | 2026-12-25 |
-| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+21** | 39,825 (inferred) | — | — | Not read on 25 Dec (+18 on 23 Dec) | 2026-12-25 |
-| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+32** | Not read on 25 Dec | — | — | Not read on 25 Dec (Rare +32 on 23 Dec) | 2026-12-25 |
+| **Helmet** | **Praetorian's Helm** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+20 on 23 Dec) | 2026-12-30 |
+| **Gauntlets** | **Praetorian's Gloves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+19 on 23 Dec) | 2026-12-30 |
+| **Armor** | **Praetorian's Shroud** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec (+21 on 25 Dec) | 2026-12-30 |
+| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+32** | Not read on 30 Dec | — | — | Not read on 30 Dec (Rare +32 on 23 Dec) | 2026-12-30 |
 
 #### Aggregate Stat Bonuses from Gear
 * **Expedition Troop Multipliers:**
@@ -1264,30 +1265,30 @@ Gear power is 38,850 + 37,890 + 36,945 + 24,010 = 137,695 (107,845 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Antler Assault** | Active (Top) | **Lv. 2** | An antler charge deals **Attack * 176% AoE damage**, knocking the targets back and stunning them for 1s (levels: 160% / 176% / 192% / 208% / 224%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Spear Charge** | Passive (Mid) | **Lv. 2** | Deals **Attack * 165% damage** to the target (levels: 150% / 165% / 180% / 195% / 210%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Fury** | Passive (Bot) | **Lv. 1 (Locked)** | When taking damage, a 10% chance of **raising her Attack by 4%** for 3s, stacking up to 5 times (levels: 4% / 6% / 8% / 10% / 12%). | **Locked** (Unlocks at 2-Star ascension; the screen says "To unlock: Ascend to 2-Star") | 2026-12-25 |
+| **Antler Assault** | Active (Top) | **Lv. 2** | An antler charge deals **Attack * 176% AoE damage**, knocking the targets back and stunning them for 1s (levels: 160% / 176% / 192% / 208% / 224%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-30 |
+| **Spear Charge** | Passive (Mid) | **Lv. 2** | Deals **Attack * 165% damage** to the target (levels: 150% / 165% / 180% / 195% / 210%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-30 |
+| **Fury** | Passive (Bot) | **Lv. 1 (Locked)** | When taking damage, a 10% chance of **raising her Attack by 4%** for 3s, stacking up to 5 times (levels: 4% / 6% / 8% / 10% / 12%). | **Locked** (Unlocks at 2-Star ascension; the screen says "To unlock: Ascend to 2-Star") | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Oath of Guardian** | Top | **Lv. 2** | A **16% chance of reducing damage taken by 50%** for all squads (chance: 8% / 16% / 24% / 32% / 40%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Echoes of Valhalla** | Mid | **Lv. 2** | Her horn increases **total Squads' Attack by 10%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Nature's Balance** | Bot | **Lv. 1 (Locked)** | Increases **total Squads' Lethality by 5%** (levels: 5% / 10% / 15% / 20% / 25%). | **Locked** (Unlocks at 2-Star ascension; the screen says "To unlock: Ascend to 2-Star") | 2026-12-25 |
+| **Oath of Guardian** | Top | **Lv. 2** | A **16% chance of reducing damage taken by 50%** for all squads (chance: 8% / 16% / 24% / 32% / 40%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-30 |
+| **Echoes of Valhalla** | Mid | **Lv. 2** | Her horn increases **total Squads' Attack by 10%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-30 |
+| **Nature's Balance** | Bot | **Lv. 1 (Locked)** | Increases **total Squads' Lethality by 5%** (levels: 5% / 10% / 15% / 20% / 25%). | **Locked** (Unlocks at 2-Star ascension; the screen says "To unlock: Ascend to 2-Star") | 2026-12-30 |
 
 ## In-Depth Hero Profile: Zoe
 
 * **Hero Name:** Zoe _(2026-12-17)_
 * **Rarity:** **SSR / Mythic** (Generation 2, from community guides, Unverified) _(2026-12-17)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords) _(2026-12-17)_
-* **Current Level:** **Lv. 74** (hero screen, 25 Dec; in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **3-Star (Tier 2)** (Shards: 6 / 40 to Tier 3 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 40 is the 17 Nov cost at 3-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **904,377** (hero screen, 25 Dec; +98,937 since the 805,440 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+13,230 Troops** (hero screen, 25 Dec, at Lv. 74) _(2026-12-25)_
-* **Escort Guards:** **10 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
-* **Exclusive Widget:** **The Unrighteous (+2)** (gear screen, 23 and 25 Dec; +1 on 17 Dec; its stats were not opened) _(2026-12-23)_
+* **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **1,024,125** (hero screen, 30 Dec; +119,748 since the 904,377 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
+* **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
+* **Exclusive Widget:** **The Unrighteous (+2)** (gear screen, 23, 25 and 30 Dec; +1 on 17 Dec; its stats were not opened) _(2026-12-30)_
 
 ### 1. Overall Combat Attributes (Base + Gear)
 
@@ -1312,39 +1313,39 @@ All 4 pieces match the native **Infantry** troop class synergy; level and rarity
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Mythic Infantry helmet (name not read)** | Infantry | **Mythic** | **+26** | Not read on 25 Dec | — | — | Not read on 25 Dec (Epic +32 on 23 Dec); the icon shows Mastery Lv. 1 | 2026-12-25 |
-| **Gauntlets** | **Mythic Infantry gauntlets (name not read)** | Infantry | **Mythic** | **+38** | Not read on 25 Dec | — | — | Not read on 25 Dec (Epic +30 on 23 Dec); the icon shows Mastery Lv. 2 | 2026-12-25 |
-| **Armor** | **Stonewall Shroud** | Infantry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 25 Dec | 2026-12-25 |
-| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 25 Dec | 2026-12-25 |
+| **Helmet** | **Mythic Infantry helmet (name not read)** | Infantry | **Mythic** | **+30** | Not read on 30 Dec | — | — | Not read on 30 Dec (+26 on 25 Dec); the icon shows Mastery Lv. 2 | 2026-12-30 |
+| **Gauntlets** | **Mythic Infantry gauntlets (name not read)** | Infantry | **Mythic** | **+38** | Not read on 30 Dec | — | — | Not read on 30 Dec (Epic +30 on 23 Dec); the icon shows Mastery Lv. 2 | 2026-12-30 |
+| **Armor** | **Stonewall Shroud** | Infantry | **Rare** | **+30** | 32,850 (inferred) | — | — | Not read on 30 Dec | 2026-12-30 |
+| **Boots** | **Praetorian's Greaves** | Infantry | **Epic** | **+30** | 49,275 (inferred) | — | — | Not read on 30 Dec | 2026-12-30 |
 
 ### 4. Exploration Skills (PvP, Arena & Campaign)
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Shield Strike** | Active (Top) | **Lv. 4** | Deals **Attack * 78% damage every 0.5s** and raises the damage the target takes by **25%** for 2s (damage: 60% / 66% / 72% / 78% / 84%; damage taken: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-25 |
-| **Agony Rush** | Passive (Mid) | **Lv. 4** | Regains **35% of max Health** once per battle when below 50% Health (levels: 20% / 25% / 30% / 35% / 40%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-25 |
-| **Holy Might** | Passive (Bot) | **Lv. 4** | Raises your heroes' **Attack Speed by 6%** (levels: 3% / 4% / 5% / 6% / 7%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Dec) | 2026-12-25 |
+| **Shield Strike** | Active (Top) | **Lv. 4** | Deals **Attack * 78% damage every 0.5s** and raises the damage the target takes by **25%** for 2s (damage: 60% / 66% / 72% / 78% / 84%; damage taken: 10% / 15% / 20% / 25% / 30%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-30 |
+| **Agony Rush** | Passive (Mid) | **Lv. 4** | Regains **35% of max Health** once per battle when below 50% Health (levels: 20% / 25% / 30% / 35% / 40%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-30 |
+| **Holy Might** | Passive (Bot) | **Lv. 4** | Raises your heroes' **Attack Speed by 6%** (levels: 3% / 4% / 5% / 6% / 7%). | **Capped at Lv. 4** (Requires 4-Star ascension for Lv. 5; Lv. 3 on 17 Dec) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sundering Wound** | Top | **Lv. 4** | Squads' attacks have a 20% chance of inflicting Sunder, **32% damage per turn for 3 turns** (levels: 8% / 16% / 24% / 32% / 40%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-25 |
-| **Charisma** | Mid | **Lv. 4** | Increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-25 |
-| **Infinite Arsenal** | Bot | **Lv. 4** | Squads' attacks have a 50% chance of raising the damage enemy squads take by **40%** (levels: 10% / 20% / 30% / 40% / 50%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-25 |
+| **Sundering Wound** | Top | **Lv. 4** | Squads' attacks have a 20% chance of inflicting Sunder, **32% damage per turn for 3 turns** (levels: 8% / 16% / 24% / 32% / 40%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-30 |
+| **Charisma** | Mid | **Lv. 4** | Increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-30 |
+| **Infinite Arsenal** | Bot | **Lv. 4** | Squads' attacks have a 50% chance of raising the damage enemy squads take by **40%** (levels: 10% / 20% / 30% / 40% / 50%). | **Capped at Lv. 4** (the screen says "To upgrade: ascend to 4-Star") | 2026-12-30 |
 
 ## In-Depth Hero Profile: Hilde
 
 * **Hero Name:** Hilde _(2026-12-23)_
 * **Rarity:** **SSR / Mythic** (Generation 2, from community guides, Unverified) _(2026-12-23)_
 * **Class & Role:** Cavalry Combat Specialist (Crossed Swords) _(2026-12-23)_
-* **Current Level:** **Lv. 1** (hero screen, 25 Dec; not in the Drill Camp; the same on 23 Dec) _(2026-12-25)_
-* **Star Tier:** **1-Star (Tier 0)** (Shards: 2 / 5 to Tier 1 promotion) (hero screen, 25 Dec, counted from the lit petals; shards from the Backpack; the 5 is the 17 Nov cost at 1-Star; the same on 23 Dec) _(2026-12-25)_
-* **Total Hero Power:** **192,300** (hero screen, 25 Dec; +78,540 since the 113,760 of 23 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-25)_
-* **Troop Capacity Boost:** **+65 Troops** (hero screen, 25 Dec, at Lv. 1) _(2026-12-25)_
-* **Escort Guards:** **2 Escorts** (hero screen, 25 Dec) _(2026-12-25)_
-* **Total Equipped Gear Power:** **Not recorded** (25 Dec: only the levels on the icons were read) _(2026-12-25)_
-* **Exclusive Widget:** Locked — Revelation (gear screen, 23 and 25 Dec) _(2026-12-23)_
+* **Current Level:** **Lv. 1** (hero screen, 30 Dec; not in the Drill Camp; the next level costs 480 Hero XP; the same on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **2-Star (Tier 4)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 1-Star (Tier 0) on 25 Dec) _(2026-12-30)_
+* **Total Hero Power:** **453,517** (hero screen, 30 Dec; +261,217 since the 192,300 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
+* **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
+* **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
+* **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
+* **Exclusive Widget:** **Revelation (+1)** (gear screen, 30 Dec; still locked on 25 Dec; its stats were not opened) _(2026-12-30)_
 
 Her Hero Stats panel and promotion preview were not opened on 23 Dec. _(2026-12-23)_
 
@@ -1354,23 +1355,23 @@ All four slots hold a piece; names are inferred from the class and rarity:
 
 | Slot | Item Name | Class Synergy | Rarity / Tier | Level | Item Power | Hero Stats (Conquest) | Escort Stats (Conquest) | Expedition Bonus | Updated |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+24** | Not read on 25 Dec | — | — | Not read on 25 Dec (Rare +0 on 23 Dec); the icon shows Mastery Lv. 1 | 2026-12-25 |
-| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+0** | Not read on 25 Dec | — | — | Not read on 25 Dec (empty on 23 Dec) | 2026-12-25 |
-| **Armor** | **Brigader's Breastplate** | Cavalry | **Rare** | **+0** | Not read on 25 Dec | — | — | Not read on 25 Dec | 2026-12-25 |
-| **Boots** | **Brigader's Battle Boots** | Cavalry | **Rare** | **+0** | Not read on 25 Dec | — | — | Not read on 25 Dec | 2026-12-25 |
+| **Helmet** | **Judicator's Armet** | Cavalry | **Mythic** | **+30** | Not read on 30 Dec | — | — | Not read on 30 Dec (+24 on 25 Dec); the icon shows Mastery Lv. 1 | 2026-12-30 |
+| **Gauntlets** | **Brigader's Gauntlets** | Cavalry | **Rare** | **+27** | Not read on 30 Dec | — | — | Not read on 30 Dec (+0 on 25 Dec) | 2026-12-30 |
+| **Armor** | **Brigader's Breastplate** | Cavalry | **Rare** | **+27** | Not read on 30 Dec | — | — | Not read on 30 Dec (+0 on 25 Dec) | 2026-12-30 |
+| **Boots** | **Brigader's Battle Boots** | Cavalry | **Rare** | **+28** | Not read on 30 Dec | — | — | Not read on 30 Dec (+0 on 25 Dec) | 2026-12-30 |
 
 ### 4. Exploration Skills (PvP, Arena & Campaign)
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Rejuvenating Plea** | Active (Top) | **Lv. 2** | Heals all friendly heroes for **Attack * 220%** (levels: 200% / 220% / 240% / 260% / 280%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Redeemer** | Passive (Mid) | **Lv. 2** | Heals the weakest friendly hero for **Attack * 110%** (levels: 100% / 110% / 120% / 130% / 140%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Intimidation** | Passive (Bot) | **Lv. 1 (Locked)** | Disables the target for 1s and deals **Attack * 140% damage** (levels: 140% / 154% / 168% / 182% / 196%). | **Locked** (Unlocks at 2-Star ascension) | 2026-12-25 |
+| **Rejuvenating Plea** | Active (Top) | **Lv. 3** | Heals all friendly heroes for **Attack * 240%** (levels: 200% / 220% / 240% / 260% / 280%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 2 on 25 Dec) | 2026-12-30 |
+| **Redeemer** | Passive (Mid) | **Lv. 3** | Heals the weakest friendly hero for **Attack * 120%** (levels: 100% / 110% / 120% / 130% / 140%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 2 on 25 Dec) | 2026-12-30 |
+| **Intimidation** | Passive (Bot) | **Lv. 3** | Disables the target for 1s and deals **Attack * 168% damage** (levels: 140% / 154% / 168% / 182% / 196%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 1, locked, on 25 Dec) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Noble Path** | Top | **Lv. 2** | Increases **total Squads' Attack by 6% and Defense by 4%** (Attack: 3% / 6% / 9% / 12% / 15%; Defense: 2% / 4% / 6% / 8% / 10%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Elixir of Strength** | Mid | **Lv. 2** | A 25% chance of dealing **140% damage** (levels: 120% / 140% / 160% / 180% / 200%). | **Capped at Lv. 2** (Requires 2-Star ascension for Lv. 3) | 2026-12-25 |
-| **Trial by Fire** | Bot | **Lv. 1 (Locked)** | An **8% chance of reducing damage taken by 50%** (chance: 8% / 16% / 24% / 32% / 40%). | **Locked** (Unlocks at 2-Star ascension) | 2026-12-25 |
+| **Noble Path** | Top | **Lv. 3** | Increases **total Squads' Attack by 9% and Defense by 6%** (Attack: 3% / 6% / 9% / 12% / 15%; Defense: 2% / 4% / 6% / 8% / 10%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 2 on 25 Dec) | 2026-12-30 |
+| **Elixir of Strength** | Mid | **Lv. 3** | A 25% chance of dealing **160% damage** (levels: 120% / 140% / 160% / 180% / 200%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 2 on 25 Dec) | 2026-12-30 |
+| **Trial by Fire** | Bot | **Lv. 3** | An **24% chance of reducing damage taken by 50%** (chance: 8% / 16% / 24% / 32% / 40%). | **Capped at Lv. 3** (Requires 3-Star ascension for Lv. 4; Lv. 1, locked, on 25 Dec) | 2026-12-30 |
