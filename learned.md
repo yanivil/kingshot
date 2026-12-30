@@ -100,7 +100,7 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
 - **Town Center 24** caps heroes at Lv 74: Jabel's, Diana's and Quinn's screens say the next level needs Town Center 25
   (17 Dec). One level from 73 to 74 costs 1.1M Hero XP.
 - **Leaving the Drill Camp:** a hero taken out of a slot goes back to their own level (Fahd, Lv 73 to Lv 1, when Zoe took
-  his slot; seen on 17 Dec).
+  his slot; seen on 17 Dec). The slot then stays locked for 24 hours (30 Dec: 8 h 53 min left at 06:16 UTC, Seth left it at about 15:10 on 29 Dec).
 - **Stars:** each star has six petals; a lit petal is one tier (17 Dec).
 - **Skill caps:** a skill's level is capped at the hero's stars plus one. Lv 5 needs 4 stars (guide).
 
@@ -112,7 +112,8 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - The gathering presets sent 55% of their capacity until 17 Dec, when the squads replaced them.
 - **One march per hero:** a hero can be in only one march at a time (community rule). `Te1` and `Go2` have the same
   heroes, so only one of them can go out; troops.md marks `Go2` "Alternative to: `Te1`".
-- **One hero of each type:** a squad takes one Infantry, one Cavalry and one Archer hero (seen on the Select Heroes list, 17 Dec).
+- **One hero of each type:** a squad takes one Infantry, one Cavalry and one Archer hero (seen on the Select Heroes list, 17 Dec). Check the
+  type before suggesting a swap: on 29 Dec a card put Hilde beside Fahd, both Cavalry, and had to be corrected.
 - **Saving a squad:** changing a hero resets the troops to a third each. A troop number is typed in its box and is cut to the room
   left, so lower the other types first. Save → choose the tab → name (1–3 letters or numbers) → quantity or ratio → Confirm.
   Only when the owner asks.
@@ -247,6 +248,9 @@ What scores in KvK preparation ([KvK prep guide](https://kingshotmastery.com/gui
   205,700 power and +9% Lethality and Health, a Lv 2 charm 288,000 and +12%. The next Lv 2 needs 40 Guides and 15 Designs: 87,500 points.
 - **Forgehammers:** a mastery level costs 10 times its number, so Lv 4 costs 40 ([table](https://kingshotdata.com/?p=121)). **Widgets:** +1 costs 5
   pieces, +2 10, +3 15; +2 opens the march skill ([widget guide](https://heaven-guardian.com/kingshot-widgets-guide/)). Both read 23 Dec, Unverified.
+- **Read in the game on 30 Dec (Verified):** the point lists of days 3, 4 and 5 are in `profile.md` ("KvK preparation: what scores"). They
+  correct the table above: Forgehammers, Widgets and Mithril score on day 4 too, and Taming Marks and Truegold on day 5 too. Find them in Events →
+  Kingdom of Power → Sub-phase Target: tap a day's number, or the list button beside the running day.
 - **Intel Missions:** leave the 16:00 UTC batch of the day before days 1, 3 and 5, and do it after the reset.
 
 ## 2d. Mystic Trial (21 Dec 2026)
