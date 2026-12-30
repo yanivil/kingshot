@@ -142,8 +142,8 @@ The site has other tools that have not been used yet: a KvK Tracker, an Event Ov
   - They fight only in Rebel Invasions: "Assigned hero will fight alongside the governor in Rebel Invasion."
   - Barricade 1 is the wall gate right of the Town Center. Barricade 2 is the gate below the Arena and the Guard Station.
   - The gate by the cliff is not a Barricade. The city map names each Barricade when its labels show, with its level (10) below.
-- **Guard Station:** it defends the city. Its box "Garrisoned heroes cannot be deployed" is unticked, so its heroes can
-  still march. The box is in Guard Station → City Defense, right under the three hero cards (23 Dec).
+- **Guard Station:** it defends the city. Its box "Garrisoned heroes cannot be deployed" decides whether its heroes can
+  march: unticked on 23 and 25 Dec, **ticked on 30 Dec** (not by Claude), so read it on every full reading. The box is in Guard Station → City Defense, right under the three hero cards (23 Dec).
 - **Garrison (guide, 11 Dec, Unverified):** no fixed ratio; 60 / 15 / 25 or 70 / 10 / 20 are starting points. Defender widgets count there, rally
   widgets do not ([garrison guide](https://heaven-guardian.com/kingshot-garrison-guide/)).
 - **Troop balance (23 Dec, inferred):** the army is 37 / 31 / 31, while attacks use 50 / 20 / 30. Infantry limits how many attack marches can go
