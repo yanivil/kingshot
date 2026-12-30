@@ -87,7 +87,7 @@ The three heroes who defend the city. The screen says: "Your City will burn for 
 
 * **Combined Hero Power:** 3.0M (Guard Station screen, 30 Dec; the hero powers add up to 3,037,566. 2.9M on 25 Dec) _(2026-12-30)_
 * **Status:** Intact, City Defense 20,000 / 20,000 (the screen says "City Defense maxed"; 15,000 / 15,000 on 20 Nov); the building is Level 7 _(2026-12-30)_
-* **Guards Locked:** Yes (30 Dec: the box "Garrisoned heroes cannot be deployed", right under the three heroes, is **ticked**; on 25 Dec it was not. By its text Jabel, Quinn and Howard cannot leave, so `Go1`, `Bea`, `Te1` and `Go2` cannot march complete; inferred, no march was tried) _(2026-12-30)_
+* **Guards Locked:** Yes (30 Dec: the box "Garrisoned heroes cannot be deployed", right under the three heroes, is **ticked**; on 25 Dec it was not. By its text Jabel, Quinn and Howard cannot leave, so `Go1`, `Bea`, `Te1` and `Go2` cannot march complete; inferred, no march was tried. The owner wants it so, 30 Dec) _(2026-12-30)_
 
 | Slot | Hero | Class | Rarity | Level | Hero Power (screen) | Updated |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
