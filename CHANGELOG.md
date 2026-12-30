@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `profile.md`, `troops.md`, `lineups.md`: read again on 30 Dec: power 40,762,053, 318,984 troops, march capacity 105,110, all seven squads,
+  Arena, pets, events and what scores on KvK days 3 to 5. Not read: speedups, books and shards, Barricades, Guard Station, research levels.
 - Drill Camp of 29 Dec: Diana and Chenko Lv. 75, gems 6,277; cards: Hilde for Seth in the Drill Camp, Olive to Lv. 75, gems.
 - Suggestion cards checked against the 25 Dec readings: Town Center 26 first (idle queue), Officer Project moved to 27–28 Dec, Arena test, KvK plan,
   shards, gear, Hero XP and gems with the new stock.
