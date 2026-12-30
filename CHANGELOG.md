@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `codes.md`: `KS2027` and `SAUL1228` redeemed on 30 Dec (500 gems each); `SANTAHEARD` had expired.
 - Suggestion cards checked against the 30 Dec readings: today's last KvK chest, idle camps and queues, Hilde into `Be1` (the 29 Dec card wrongly
   said `Be2`), Arena defense with Zoe, KvK days 4 and 5; Officer Project and Amane's shards removed. `learned.md`: slot cooldown, KvK points.
 - `hero.md`, `data/manual.json`: heroes and Drill Camp read again on 30 Dec: all instructors Lv. 75, Hilde 2-Star Tier 4 with Revelation +1,

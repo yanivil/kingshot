@@ -22,8 +22,6 @@ with ✓.
 
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
-| `SANTAHEARD` | Not recorded | Unverified: found by the automated gift-code check on 25 Dec, listed on 3 trackers (boostbot.org, kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-25 |
-| `SAUL1228` | Not recorded | Unverified: found by the automated gift-code check on 28 Dec, listed on 3 trackers (boostbot.org, kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-28 |
 
 ## Expired Codes
 
@@ -35,6 +33,9 @@ outside of redemption period!" for an expired code or "Redemption limit reached!
 
 | Gift Code | Redeemed | Rewards | Source / Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
+| `KS2027` | ✓ | 500 Gems (5 × 100), 50 min of 5-minute speedups (10), 200 VIP points (2 × 100), avatar frame for 3 days | Found on 30 Dec by running the gift-code check by hand (kingshot.net only). Redeemed in the game on 30 Dec: the Rewards window opened | 2026-12-30 |
+| `SAUL1228` | ✓ | 500 Gems (5 × 100), 50 min of 5-minute speedups (10), 200 VIP points (2 × 100), avatar frame for 3 days | Found by the automated gift-code check on 28 Dec (3 trackers). Redeemed in the game on 30 Dec: the Rewards window opened | 2026-12-30 |
+| `SANTAHEARD` | ✗ | Not recorded | Found by the automated gift-code check on 25 Dec (3 trackers). Tried in the game on 30 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-30 |
 | `WEEWOO2GETHER` | ✗ | Not recorded | Found by the automated gift-code check on 18 Dec (2 trackers). Tried in the game on 23 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-23 |
 | `UPDATE1219` | ✗ | Not recorded | Found by the automated gift-code check on 19 Dec (2 trackers). Tried in the game on 23 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-23 |
 | `VIP1219` | ✗ | Not recorded | Found by the automated gift-code check on 19 Dec (2 trackers). Tried in the game on 23 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-23 |
