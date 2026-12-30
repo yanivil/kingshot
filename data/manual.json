@@ -164,36 +164,6 @@
       "ready": true
     },
     {
-      "id": "guard-box",
-      "priority": 1,
-      "type": "Formations",
-      "ready": true,
-      "what": "Guard Station: the box now keeps 3 heroes at home",
-      "summary": "\"Garrisoned heroes cannot be deployed\" is ticked (30 Dec); on 25 Dec it was not. Jabel, Quinn and Howard cannot leave, so Go1, Go2, Te1 and Bea cannot march complete. Untick it to use them.",
-      "why": "The box keeps the three heroes in the city so they always defend it. Your four strongest squads use the same heroes, and Te1 is the squad for joining rallies. If you ticked it on purpose, for a night or for the KvK battle, leave it, and use Te2, Be1 and Be2 meanwhile.",
-      "steps": [
-        "Guard Station → City Defense: tap the box under the three heroes, so the tick goes away.",
-        "Tick it again when you want the city defended, for example during the KvK battle on 2 Jan.",
-        "Before the next rally, check that Te1 shows Howard as free."
-      ],
-      "evidence": [
-        "Guard Station screen, 30 Dec, 06:43 UTC: the box is ticked; Jabel, Quinn and Howard, 3.0M",
-        "Guard Station screens, 23 and 25 Dec: the box was not ticked",
-        "troops.md, 30 Dec: the heroes of Te1, Go1, Go2 and Bea"
-      ],
-      "cost": "None",
-      "confidence": [
-        "Verified",
-        "Inferred"
-      ],
-      "heroes": [
-        "Jabel",
-        "Quinn",
-        "Howard"
-      ],
-      "note": "Verified: the box and the heroes. Inferred from its text: that the squads are blocked; no march was tried."
-    },
-    {
       "id": "tc26-tier9",
       "priority": 2,
       "type": "City",
@@ -428,8 +398,8 @@
       "id": "own-rally-go1-bea",
       "priority": 5,
       "type": "Formations",
-      "what": "Your own rally: Go1 or Bea; joining others: Te1",
-      "summary": "In a rally you start, all three heroes count: send Go1 (45.8M) at a Terror and Bea at the Bear. When you join, only the first hero counts: Te1. Bea is 3,580 troops short: refill it.",
+      "what": "Rallies: Te2 for now; Go1, Bea and Te1 later",
+      "summary": "Jabel, Quinn and Howard stay home by your choice. Until you untick the Guard Station box, use Te2 (37.8M). After that: Go1 for your own Terror rally, Bea for the Bear, Te1 to join.",
       "why": "A rally you start and a rally you join differ. By a guide the leader's three heroes and all their skills count, so Jabel, Zoe and Quinn (45,777,496) do more than Chenko, Howard and Saul (41,826,773). When you join, only the first hero's first skill counts: Chenko gives all squads +20% Lethality.",
       "changes": [
         {
@@ -465,6 +435,7 @@
         }
       ],
       "steps": [
+        "While the box is ticked: Te2 (Yeonwoo, Gordon, Helga) for any rally; Be1 and Be2 for beasts.",
         "Starting a Terror rally: choose Go1 (tab 5).",
         "Starting a Bear rally: choose Bea (tab 7), now 1,000 / 5,000 / 95,530. The march holds 105,110: set 1,040 / 5,000 / 99,070, all your Archers.",
         "Joining any rally: choose Te1 (Chenko first), then Te2 (Yeonwoo first) for a second. Never Jabel first: Rally Flag only cuts damage taken.",
@@ -488,7 +459,9 @@
         "Quinn",
         "Chenko"
       ],
-      "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes. First untick the Guard Station box (see its own card)."
+      "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes.",
+      "ready": false,
+      "waitingFor": "The Guard Station box: you keep Jabel, Quinn and Howard at home on purpose (30 Dec), so Go1, Go2, Te1 and Bea wait until you untick it."
     },
     {
       "id": "mystic-trial-ratios",

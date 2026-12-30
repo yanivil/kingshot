@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- The Guard Station box is ticked on purpose (owner, 30 Dec): its card is removed, and rallies use `Te2` meanwhile.
 - Cards: the Guard Station box (new), KvK days 4 and 5 with the 30 Dec speedups, batches of 613. `CLAUDE.md`: the Bonus Overview screen and the rule
   that "fetch new data" reads every screen.
 - `profile.md`, `hero.md`, `lineups.md`, `troops.md`: the rest of the game read on 30 Dec: speedups, books and shards, the new "Bonus Overview" table,
