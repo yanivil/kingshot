@@ -62,33 +62,33 @@
   },
   "heroes": {
     "Jabel": {
-      "gearNote": "The power of two pieces (Mythic +30, Epic +32) and of the widget Banner of Faith +1 was not read on 25 Dec.",
+      "gearNote": "The power of two pieces (Mythic +30, Epic +32) and of the widget Banner of Faith +1 was not read on 30 Dec.",
       "notes": [
-        "Lv 75 since Town Center 25; the next level costs 1.5M Hero XP and the city has 278,957 (25 Dec).",
-        "All six skills are at Lv 5, the highest level (17, 23 and 25 Dec).",
-        "Mythic Judicator's Armet +32 (Mastery Lv. 4) and Mythic breastplate +30 (Mastery Lv. 3); Epic gauntlets +30 and boots +32 (25 Dec)."
+        "Lv 75, 4-Star Tier 5; the next level costs 1.5M Hero XP and the city has 1.3M (30 Dec).",
+        "All six skills are at Lv 5, the highest level (30 Dec).",
+        "Mythic Judicator's Armet +32 (Mastery Lv. 4) and Mythic breastplate +30 (Mastery Lv. 3); Epic gauntlets +30 and boots +32 (30 Dec)."
       ]
     },
     "Chenko": {
-      "gearNote": "Mythic Judicator's Armet +30 (Mastery Lv. 3); Epic breastplate and boots +30; Rare gauntlets +30 (25 Dec)."
+      "gearNote": "Mythic Judicator's Armet +30 (Mastery Lv. 3); Epic breastplate and boots +30; Rare gauntlets +30 (30 Dec)."
     },
     "Seth": {
-      "gearNote": "All four pieces Epic Praetorian's +30 (25 Dec)."
+      "gearNote": "All four pieces Epic Praetorian's +30 (30 Dec)."
     },
     "Saul": {
       "notes": [
-        "All six skills are at Lv 4, the cap until 4-Star (25 Dec).",
+        "All six skills are at Lv 4, the cap until 4-Star (30 Dec).",
         "Skill book names are inferred from the icons; the screens show only the counts."
       ]
     },
     "Hilde": {
       "notes": [
-        "Recruited between 17 and 23 Dec. Lv 1 and 1-Star: her skills stop at Lv 2 until 2-Star, and the third skill of each group is locked."
+        "Recruited between 17 and 23 Dec. Now 2-Star Tier 4 with all six skills at Lv 3 and Revelation +1, but still Lv 1 (30 Dec)."
       ]
     }
   },
   "drillCamp": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "instructors": [
       {
         "hero": "Jabel",
@@ -100,11 +100,11 @@
       },
       {
         "hero": "Olive",
-        "level": 74
+        "level": 75
       },
       {
         "hero": "Quinn",
-        "level": 76
+        "level": 75
       },
       {
         "hero": "Diana",
@@ -122,7 +122,6 @@
       "Zoe",
       "Forrest",
       "Saul",
-      "Seth",
       "Fahd"
     ],
     "lockedSlots": [
@@ -134,7 +133,7 @@
       }
     ],
     "testHero": "Edwin",
-    "_instructorNote": "From the owner's Drill Camp screenshot of 29 Dec: Quinn shows Lv 76, Jabel, Diana and Chenko 75, Olive 74, so the Level Minimum is still 74 and Olive alone holds it. The 10 open slots hold the same heroes as on 25 Dec, all Lv 74. Slot 11 still shows Town Center Lv. 26."
+    "_instructorNote": "From the Drill Camp screen of 30 Dec, 06:16 UTC: all five instructors show Lv 75, so the Level Minimum is 75. Nine slots hold Amane, Helga, Howard, Gordon, Yeonwoo, Zoe, Forrest, Saul and Fahd, all Lv 75. The ninth slot, Seth's until 29 Dec, shows a cooldown of 08:53:35, so it opens at about 15:10 UTC that day. Slot 11 shows Town Center Lv. 26."
   },
   "recommendations": [
     {
