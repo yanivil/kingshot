@@ -28,7 +28,7 @@ Standing forces are all **Tier VIII (Elite)** (Tier VII Brave on 24 Oct). Counts
 | **Available March Queues** | 4 / 4 | "March Queue 4/4" on the Troops Preview screen (30 Dec, as on every reading since 24 Oct; 2/4 on 22 Oct with most troops out, so the first number is free queues, inferred) | 2026-12-30 |
 | **Infirmary Hospital Capacity** | 83,800 | 271 / 83,800 injured (Troops Preview, 30 Dec; 0 on 25 Dec; 79,300 on 17 Dec, 75,800 on 21 Nov, 72,800 on 5 Nov, 38,600 on 24 Oct) | 2026-12-30 |
 | **Overall Account Power** | Not recorded (kept in profile.md only, so this copy cannot fall behind) | See profile.md | 2026-10-22 |
-| **Training Batch (Tier VIII)** | 605 troops in 6 h 43 min | Stable screen (Lv. 24), 23 Dec, 08:24 UTC: 605 Elite Cavalry in 06:43:28, 18:59:25 without bonuses: 40 seconds each instead of 113. Cost 295,240 bread, 278,905 wood, 57,475 stone, 13,310 iron | 2026-12-23 |
+| **Training Batch (Tier VIII)** | 613 troops in about 6 h 56 min | Training Capacity 613 and Training Speed +177.7% (Bonus Overview, 30 Dec); the time is worked out from 113 seconds a troop without bonuses (inferred). On 23 Dec the Stable screen showed 605 Elite Cavalry in 06:43:28 for 295,240 bread, 278,905 wood, 57,475 stone and 13,310 iron | 2026-12-30 |
 | **Town Center Level** | Level 25 | Governor Profile, 30 Dec (the same on 25 Dec; Level 24 on 30 Nov and 17 Dec, Level 23 on 18 Nov, Level 22 on 5 Nov) | 2026-12-30 |
 
 ## Saved March Formations

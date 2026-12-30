@@ -50,50 +50,50 @@ The 30 Dec screen shows the same five heroes in the same places as on 25 Dec, 23
 Two fully upgraded Barricades, garrisoned by heroes against Rebel Invasions (computer-controlled attacks). The game says so on each Barricade screen: "Assigned hero will fight alongside the governor in Rebel Invasion." _(2026-11-05)_ Community guides say Barricades are not used in PvP or Viking Vengeance: there, the three heroes in the **Guard Station** defend the city (kingshotguides.com Viking Vengeance guide, author's reply of 2025-09-03; read on 2026-11-05, not checked in the game). The Guard Station is recorded below.
 
 ### Barricade 1 (Primary Gate)
-* **Status:** Level 10 (MAX) _(2026-12-23)_
-* **Fortification Attributes:** Defense: 150 | Health: 2,400 _(2026-12-23)_
-* **Combined Hero Power:** 2.9M (Barricade screen, 23 Dec; the hero powers add up to 2,913,200. 2.7M on 17 Dec) _(2026-12-23)_
+* **Status:** Level 10 (MAX) _(2026-12-30)_
+* **Fortification Attributes:** Defense: 150 | Health: 2,400 _(2026-12-30)_
+* **Combined Hero Power:** 3.0M (Barricade screen, 30 Dec; the hero powers add up to 3,037,566. 2.9M on 23 Dec) _(2026-12-30)_
 * **Tactical Assignment:** Core elite garrison trio. _(2026-10-21)_
 
 | Slot | Hero | Class | Rarity | Level | Stars | Role & Function | Updated |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Slot 1** | **Howard** | Infantry | Epic (Purple) | Lv. 74 | 4-Star (T4) | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
-| **Slot 2** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 75 | 4-Star (T4) | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
-| **Slot 3** | **Quinn** | Archer | Epic (Purple) | Lv. 74 | 5-Star | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
+| **Slot 1** | **Howard** | Infantry | Epic (Purple) | Lv. 75 | 4-Star (T5) | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
+| **Slot 2** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 75 | 4-Star (T5) | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
+| **Slot 3** | **Quinn** | Archer | Epic (Purple) | Lv. 75 | 5-Star | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
 
 ### Barricade 2 (Secondary Gate)
-* **Status:** Level 10 (MAX) _(2026-12-23)_
-* **Fortification Attributes:** Defense: 150 | Health: 2,400 _(2026-12-23)_
-* **Combined Hero Power:** 2.6M (Barricade screen, 23 Dec; the hero powers add up to 2,632,815. 2.5M on 17 Dec) _(2026-12-23)_
+* **Status:** Level 10 (MAX) _(2026-12-30)_
+* **Fortification Attributes:** Defense: 150 | Health: 2,400 _(2026-12-30)_
+* **Combined Hero Power:** 2.7M (Barricade screen, 30 Dec; the hero powers add up to 2,737,960. 2.6M on 23 Dec) _(2026-12-30)_
 * **Tactical Assignment:** Fast cavalry flanking and defense support. _(2026-10-21)_
 
 | Slot | Hero | Class | Rarity | Level | Stars | Role & Function | Updated |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Slot 1** | **Gordon** | Cavalry | Epic (Purple) | Lv. 74 | 4-Star (T4) | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
-| **Slot 2** | **Chenko** | Cavalry | Epic (Purple) | Lv. 74 | 4-Star (T4) | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
-| **Slot 3** | **Diana** | Archer | Epic (Purple) | Lv. 74 | 5-Star | Fights alongside the governor in Rebel Invasions | 2026-12-23 |
+| **Slot 1** | **Gordon** | Cavalry | Epic (Purple) | Lv. 75 | 4-Star (T5) | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
+| **Slot 2** | **Chenko** | Cavalry | Epic (Purple) | Lv. 75 | 4-Star (T5) | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
+| **Slot 3** | **Diana** | Archer | Epic (Purple) | Lv. 75 | 5-Star | Fights alongside the governor in Rebel Invasions | 2026-12-30 |
 
-The 23 Dec Barricade screens show portraits, class icons, levels and stars but no names; the heroes are identified by
-portrait, class and level, the same six as on 17 Dec, 20 Nov, 18 Nov, 5 Nov and 22 Oct, and each Barricade's hero power fits the sum of the
+The 30 Dec Barricade screens show portraits, class icons, levels and stars but no names; the heroes are identified by
+portrait, class and level, the same six as on 23 Dec, 17 Dec, 20 Nov, 18 Nov, 5 Nov and 22 Oct, and each Barricade's hero power fits the sum of the
 recorded hero powers. Stars are from hero.md. The screen is opened by tapping the wall gate between two towers on the city
 map (shown to Claude by the account owner on 18 Nov): Barricade 1 is the gate right of the Town Center, Barricade 2 the gate
 below the Arena and the Guard Station; the gate by the cliff on the left is not a Barricade. _(2026-11-20)_
 
-* **Total Barricade Hero Power:** 5.5M (2.9M + 2.6M, each cut, not rounded; 23 Dec; 5.2M on 17 Dec) _(2026-12-23)_
+* **Total Barricade Hero Power:** 5.7M (3.0M + 2.7M, each cut, not rounded; 30 Dec; 5.5M on 23 Dec) _(2026-12-30)_
 
 ## Guard Station (City Defense)
 
 The three heroes who defend the city. The screen says: "Your City will burn for 30 minutes if defeated by attackers. Your City will also automatically Teleport to a random location on the map if City Defense ever reaches 0." _(2026-11-18)_
 
-* **Combined Hero Power:** 2.9M (Guard Station screen, 25 Dec; the hero powers add up to 2,942,778. 2.9M on 23 Dec) _(2026-12-25)_
-* **Status:** Intact, City Defense 20,000 / 20,000 (the screen says "City Defense maxed"; 15,000 / 15,000 on 20 Nov); the building is Level 7 _(2026-12-25)_
-* **Guards Locked:** No (the box "Garrisoned heroes cannot be deployed", right under the three heroes, is unticked, so these heroes can leave on marches; Jabel and Quinn are in `Go1`, Howard in `Te1` and `Go2`) _(2026-12-25)_
+* **Combined Hero Power:** 3.0M (Guard Station screen, 30 Dec; the hero powers add up to 3,037,566. 2.9M on 25 Dec) _(2026-12-30)_
+* **Status:** Intact, City Defense 20,000 / 20,000 (the screen says "City Defense maxed"; 15,000 / 15,000 on 20 Nov); the building is Level 7 _(2026-12-30)_
+* **Guards Locked:** Yes (30 Dec: the box "Garrisoned heroes cannot be deployed", right under the three heroes, is **ticked**; on 25 Dec it was not. By its text Jabel, Quinn and Howard cannot leave, so `Go1`, `Bea`, `Te1` and `Go2` cannot march complete; inferred, no march was tried) _(2026-12-30)_
 
 | Slot | Hero | Class | Rarity | Level | Hero Power (screen) | Updated |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Slot 1** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 75 | 1.1M | 2026-12-25 |
-| **Slot 2** | **Quinn** | Archer | Epic (Purple) | Lv. 76 | 933.3K | 2026-12-25 |
-| **Slot 3** | **Howard** | Infantry | Epic (Purple) | Lv. 74 | 824.6K | 2026-12-25 |
+| **Slot 1** | **Jabel** | Cavalry | Mythic (Orange) | Lv. 75 | 1.2M | 2026-12-30 |
+| **Slot 2** | **Quinn** | Archer | Epic (Purple) | Lv. 75 | 935.3K | 2026-12-30 |
+| **Slot 3** | **Howard** | Infantry | Epic (Purple) | Lv. 75 | 867.4K | 2026-12-30 |
 
 The screen shows portraits, class icons, levels, stars and powers but no names; the heroes are identified by portrait and
 class. Quinn replaced Diana (Slot 2 on 5 Nov) between the 5 Nov and 18 Nov readings. Jabel's 884.8K and Howard's 671.4K
