@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- Cards: the Guard Station box (new), KvK days 4 and 5 with the 30 Dec speedups, batches of 613. `CLAUDE.md`: the Bonus Overview screen and the rule
+  that "fetch new data" reads every screen.
 - `profile.md`, `hero.md`, `lineups.md`, `troops.md`: the rest of the game read on 30 Dec: speedups, books and shards, the new "Bonus Overview" table,
   research levels and totals, Hero Stats of all 17 heroes, both Barricades and the Guard Station (its heroes are locked now).
 - `codes.md`: `KS2027` and `SAUL1228` redeemed on 30 Dec (500 gems each); `SANTAHEARD` had expired.

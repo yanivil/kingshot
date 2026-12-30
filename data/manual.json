@@ -147,7 +147,7 @@
         "Beast Cage → Cheetah → Refine: use the 2 Advanced marks, then the 66 Common ones. If a refine offers lower values, keep the old ones.",
         "Finish 4 Intel Missions (you had 92 Stamina at 06:28 UTC).",
         "Check the event: 300,000, then collect the chest before 00:00 UTC.",
-        "Only 100 points missing after three missions? One Rare hero shard used in an ascension gives 350."
+        "Another way: Edwin has 93 of 100 shards and you have 4 general Rare ones. With 3 more today his promotion should score about 35,000 (100 × 350, inferred)."
       ],
       "evidence": [
         "Kingdom of Power screen, 30 Dec, 06:22 UTC: 176,000 points, chests at 80,000, 150,000 and 300,000",
@@ -164,6 +164,36 @@
       "ready": true
     },
     {
+      "id": "guard-box",
+      "priority": 1,
+      "type": "Formations",
+      "ready": true,
+      "what": "Guard Station: the box now keeps 3 heroes at home",
+      "summary": "\"Garrisoned heroes cannot be deployed\" is ticked (30 Dec); on 25 Dec it was not. Jabel, Quinn and Howard cannot leave, so Go1, Go2, Te1 and Bea cannot march complete. Untick it to use them.",
+      "why": "The box keeps the three heroes in the city so they always defend it. Your four strongest squads use the same heroes, and Te1 is the squad for joining rallies. If you ticked it on purpose, for a night or for the KvK battle, leave it, and use Te2, Be1 and Be2 meanwhile.",
+      "steps": [
+        "Guard Station → City Defense: tap the box under the three heroes, so the tick goes away.",
+        "Tick it again when you want the city defended, for example during the KvK battle on 2 Jan.",
+        "Before the next rally, check that Te1 shows Howard as free."
+      ],
+      "evidence": [
+        "Guard Station screen, 30 Dec, 06:43 UTC: the box is ticked; Jabel, Quinn and Howard, 3.0M",
+        "Guard Station screens, 23 and 25 Dec: the box was not ticked",
+        "troops.md, 30 Dec: the heroes of Te1, Go1, Go2 and Bea"
+      ],
+      "cost": "None",
+      "confidence": [
+        "Verified",
+        "Inferred"
+      ],
+      "heroes": [
+        "Jabel",
+        "Quinn",
+        "Howard"
+      ],
+      "note": "Verified: the box and the heroes. Inferred from its text: that the squads are blocked; no march was tried."
+    },
+    {
       "id": "tc26-tier9",
       "priority": 2,
       "type": "City",
@@ -173,7 +203,7 @@
       "steps": [
         "Town Center → Upgrade: read what it asks for, and start it if you can.",
         "Put another upgrade in the second queue: the building it asks for, or the Mill if that is still Lv 24.",
-        "Keep construction speedups for 1 Jan.",
+        "Keep the construction speedups (3 days 4 h 39 min) for 1 Jan: 137,970 KvK points.",
         "After Town Center 26: the Range to 26 first, for Tier 9 Archers, and Seth back in Drill Camp slot 11."
       ],
       "evidence": [
@@ -198,17 +228,17 @@
       "type": "City",
       "ready": true,
       "what": "All three camps are idle: time a batch for KvK day 4",
-      "summary": "A trained Tier 8 troop scores 35 KvK points on 31 Dec. 605 in each camp are 63,525 points a round. Start a round after 17:20 UTC (19:20 Israel) today, so it ends on 31 Dec.",
-      "why": "Infantry, Cavalry and Archers were all idle at 06:14 UTC. A batch of 605 took 6 h 43 min on 23 Dec. One round fits before the evening. The next, started after 17:20 UTC, ends after the reset, so its points should count for day 4 (inferred: the points come when the training ends).",
+      "summary": "A trained Tier 8 troop scores 35 KvK points on 31 Dec. 613 in each camp are 64,365 points a round. Start a round after 17:20 UTC (19:20 Israel) today, so it ends on 31 Dec.",
+      "why": "Infantry, Cavalry and Archers were all idle at 06:14 UTC. A camp trains 613 now; a batch takes about 6 h 56 min. One round fits before the evening. The next, started after 17:20 UTC, ends after the reset, so its points should count for day 4 (inferred: the points come when the training ends).",
       "steps": [
-        "Now: 605 Tier 8 in each camp.",
-        "After 17:20 UTC (19:20 Israel): collect, and start 605 in each camp again.",
-        "31 Dec: collect after 00:00 UTC, look whether the points moved, then use the training speedups on more batches, Archers first."
+        "Now: 613 Tier 8 in each camp.",
+        "After 17:20 UTC (19:20 Israel): collect, and start 613 in each camp again.",
+        "31 Dec: collect after 00:00 UTC, look whether the points moved, then use the training speedups (4 days 23 h) on more batches, Archers first."
       ],
       "evidence": [
         "Side panel, 30 Dec, 06:14 UTC: all three camps idle",
         "profile.md, 30 Dec: \"KvK preparation: what scores\", read from the event itself",
-        "Stable screen, 23 Dec: 605 Elite Cavalry in 06:43:28"
+        "Bonus Overview, 30 Dec: Training Capacity 613, Training Speed +177.7%"
       ],
       "cost": "Each round: about 0.9M bread, 0.8M wood, 170K stone, 40K iron",
       "confidence": [
@@ -216,7 +246,7 @@
         "Inferred"
       ],
       "heroes": [],
-      "note": "Verified: the idle camps and the 35 points. Inferred: that points count when a batch ends, and that all camps train equally fast."
+      "note": "Verified: the idle camps and the 35 points. Inferred: that points count when a batch ends, the batch time, and that all camps train equally fast."
     },
     {
       "id": "drill-hilde-be1",
@@ -304,20 +334,21 @@
       "priority": 3,
       "type": "Events",
       "ready": true,
-      "what": "KvK days 4 and 5: what to use on 31 Dec and 1 Jan",
-      "summary": "31 Dec: trained troops, 35 points for each Tier 8. 1 Jan: 10 Widget pieces, 1 Mithril, Forgehammers, speedups and Intel Missions. The lists are now read in the game.",
-      "why": "Mithril, Widgets and Forgehammers score the same on both days, so use them where they finish a chest. Day 4 lives from training: 3 days 8 h of training speedups (25 Dec) make about 7,230 Tier 8 troops, 253,050 points, and a timed round in three camps 63,525 more: 316,575, past the last chest. Day 5 has no such source: Widgets 80,000, Mithril 40,000, 5 Intel Missions 30,000 make 150,000, past the second chest (130,000).",
+      "what": "KvK 31 Dec: train troops. 1 Jan: use speedups",
+      "summary": "31 Dec: 4 days 23 h of training speedups make about 10,500 Tier 8 troops, 369,000 points. 1 Jan: 4 days 12 h of other speedups make 195,000, and 10 Widget pieces 80,000. Both pass the last chest.",
+      "why": "The backpack holds much more than on 25 Dec. By the guide's chests (300,000 on 31 Dec, 250,000 on 1 Jan) both days can be finished without the Mithril or the 10 Forgehammers. A training speedup is worth more on 31 Dec: about 52 points a minute through troops, against 30 on 1 Jan. Construction, general and research speedups score only on 1 Jan.",
       "steps": [
-        "31 Dec: collect the timed batches, then use the training speedups on Tier 8, Archers first (last chest 300,000 by the guide).",
-        "31 Dec: if you end just short, add the Mithril (40,000) that day.",
-        "1 Jan: Jabel's widget to +2 with 10 pieces, 80,000; Mithril, 40,000; construction, research and general speedups on running work, 30 a minute; Intel Missions, 6,000 each (chests 40,000 / 130,000 / 250,000 by the guide).",
-        "Governor Charms: 70 for each point of score on 30 and 31 Dec. Lv 1 to 2 is 87,500 by a guide, but needs 40 Charm Guides; you have 8.",
+        "Today: start Town Center 26 or another long upgrade in both queues, so 1 Jan has enough running time for 3 days 4 h of construction speedups.",
+        "31 Dec: collect the timed batches, then use training speedups on Tier 8, Archers first, until the last chest is reached.",
+        "1 Jan: construction 3 days 4 h 39 min (137,970 points), general 1 day 6 h (54,000), research 2 h 5 min (3,750), at 30 a minute.",
+        "1 Jan: Jabel's widget to +2 with 10 pieces: 80,000. Together about 275,700; Intel Missions add 6,000 each.",
+        "Keep the Mithril (40,000) as a reserve, and the 10 Forgehammers until you have 30 for Zoe's helmet, Mastery Lv 3.",
         "Leave the 16:00 UTC Intel Missions of 31 Dec for after the reset."
       ],
       "evidence": [
         "profile.md, 30 Dec: \"KvK preparation: what scores\", read from the event itself",
-        "profile.md, 25 Dec: speedups, Widget pieces, Mithril and Forgehammers (not read again on 30 Dec)",
-        "Stable screen, 23 Dec: 40 seconds for one Tier 8 troop",
+        "Backpack, 30 Dec, 06:37 UTC: Speedups overview, Widget pieces, Mithril and Forgehammers",
+        "Bonus Overview, 30 Dec: Training Speed +177.7%",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): the chests of days 4 and 5"
       ],
       "cost": "See the cards of each item",
@@ -329,7 +360,7 @@
       "heroes": [
         "Jabel"
       ],
-      "note": "Verified: what scores on each day. Inferred: the sums. Unverified: the chest points of days 4 and 5. The speedups, pieces and Mithril are the 25 Dec stock: check them first. If the alliance gives another plan, follow the alliance."
+      "note": "Verified: what scores on each day, and the stock. Inferred: the sums and the general speedups (two gift codes added 100 min after the reading). Unverified: the chest points of days 4 and 5. If the alliance gives another plan, follow the alliance."
     },
     {
       "id": "arena-defense-zoe",
@@ -457,7 +488,7 @@
         "Quinn",
         "Chenko"
       ],
-      "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes."
+      "note": "Verified: the squads, power and skills. Inferred: that the rule holds for Terror rallies as for Bear Hunt. Unverified: the rule itself. Go1 and Bea share their heroes. First untick the Guard Station box (see its own card)."
     },
     {
       "id": "mystic-trial-ratios",
@@ -613,7 +644,7 @@
       "steps": [
         "Give Zoe the first Epic or Mythic Infantry chest piece you get. Free now: Helga's Epic Praetorian's Shroud +30 (Te2 only); swap it with Zoe's Rare one.",
         "New plates: Quinn's Berserker's Faceplate, then the Berserker's Boots.",
-        "Keep the Forgehammers and the Mithril for 31 Dec or 1 Jan."
+        "Keep the 10 Forgehammers until you have 30: Zoe's helmet to Mastery Lv 3, on a KvK day that scores them."
       ],
       "evidence": [
         "hero.md, 30 Dec: gear of Zoe, Helga and Quinn",
@@ -669,15 +700,14 @@
       "ready": false,
       "waitingFor": "1 Jan, KvK preparation day 5 (31 Dec scores the same). Widgets are on the alliance's KvK save list.",
       "what": "1 Jan: Jabel's widget to +2 with 10 pieces",
-      "summary": "Banner of Faith is +1. By a guide +2 costs 10 pieces: you had Jabel's 9 and 1 general one on 25 Dec. They score 8,000 each on 31 Dec and 1 Jan, 80,000 in all.",
-      "why": "Jabel leads Go1 and Bea. By a guide the step from +1 to +2 opens the widget's march skill, so it helps every rally you start. The same day gives 4,000 points for a Forgehammer, but a guide puts one mastery level at 10 times its number: Jabel's lowest Mythic piece is at Lv 3, so its next level costs 40 and you had 17. Zoe's helmet is at Mastery Lv 2, so Lv 3 should cost 30.",
+      "summary": "Banner of Faith is +1. By a guide +2 costs 10 pieces: you have Jabel's 9 and 1 general one. They score 8,000 each on 31 Dec and 1 Jan, 80,000 in all.",
+      "why": "Jabel leads Go1 and Bea. By a guide the step from +1 to +2 opens the widget's march skill, so it helps every rally you start. The same day gives 4,000 points for a Forgehammer, but a guide puts one mastery level at 10 times its number: Jabel's lowest Mythic piece is at Lv 3, so its next level costs 40 and you have 10. Zoe's helmet is at Mastery Lv 2, so Lv 3 should cost 30.",
       "steps": [
         "On 1 Jan check that Widgets score.",
-        "Heroes → Jabel → Gear → Banner of Faith: check the cost, then upgrade with 9 + 1 pieces.",
-        "If you reach 40 Forgehammers by then: Jabel's breastplate from Mastery Lv. 3 to Lv. 4, 160,000 points."
+        "Heroes → Jabel → Gear → Banner of Faith: check the cost, then upgrade with 9 + 1 pieces."
       ],
       "evidence": [
-        "profile.md Upgrade materials, 25 Dec: 9 Jabel widget pieces, 1 general, 17 Forgehammers",
+        "profile.md Upgrade materials, 30 Dec: 9 Jabel widget pieces, 1 general, 10 Forgehammers",
         "heaven-guardian.com widget guide: +1 to +2 costs 10; +2 opens the march skill",
         "kingshotdata.com mastery table: Lv 4 costs 40 Forgehammers",
         "kingshotmastery.com KvK prep guide (23 Nov 2026): points and chests of each preparation day",
@@ -742,8 +772,8 @@
       "ready": false,
       "waitingFor": "52,500 gems and Generation 3 heroes, 4 Jan 2027 by the server tracker; 3,771 gems on 30 Dec.",
       "what": "Gems: save them for Petra (Gen 3, from 4 Jan)",
-      "summary": "3,771 gems on 30 Dec, after 107 Roulette spins for Zoe. The 35 spins a guide advises for Petra cost 52,500, so about 48,700 are missing. Leave the 120-spin chest: 13 spins more.",
-      "why": "You have 3,771 gems and 30 in items (30 Dec). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often.",
+      "summary": "3,771 gems and 1,030 in items on 30 Dec, after 107 Roulette spins for Zoe. 35 spins for Petra cost 52,500 by a guide: about 47,700 are missing. Leave the 120-spin chest.",
+      "why": "You have 3,771 gems and 1,030 in items (30 Dec, two gift codes included). The low-spender guide says to skip the Hero Roulette until Generation 3 and to spend on Petra when that hero appears. The gem guide lists rewards at 5, 15, 35, 70 and 120 spins, with 35 the best value and 15 the least worth doing. The tracker puts Generation 3 on 4 Jan 2027, though the hero may reach the Roulette later than that. An experienced player in the kingdom agrees: Petra is the more useful choice for an account that does not defend buildings often.",
       "steps": [
         "Do not chase the Roulette chest at 120: 13 spins need 12 chips, about 18,000 gems at the guide's 1,500.",
         "Do not spend gems on Finish buttons.",

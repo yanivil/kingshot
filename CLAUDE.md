@@ -63,11 +63,12 @@ screenshot):
 | :--- | :--- | :--- |
 | Power, gems, bread, citizens, VIP | City top bar | `profile.md` |
 | Kills, stamina, governor gear | Avatar (top left, ~87, 212); tap each gear icon. The screen shows the governor name and Player ID, which are never recorded | `profile.md` |
+| Power by part, battle results, all account bonuses (Training Capacity, march base, attack and defense) | Avatar → the magnifier beside the power → Bonus Overview; scroll. Hero, pet and gear power there check the other readings: their sums must match exactly | `profile.md` |
 | Troop counts, march queue, infirmary | Avatar → **Squad** (~546, 3001) = Troops Preview | `troops.md` |
 | March presets | Troops Preview → **Formations** (Deploy); tap each tab at the top. Never press Save, Clear All, Equalize or Balance | `troops.md`, `lineups.md` |
 | Gift codes | Avatar → Settings (~1239, 3001) → Gift Code. No history list | `codes.md` |
 | Town Center level and stats | The "Upgrade Town Center" quest bar (~468, 2661) | `profile.md` |
-| Heroes | Heroes (~381, 3042) → a hero. Tabs Stats (~265, 3042), Skills (~718, 3042), Gear (~1170, 3042); Hero Stats panel (~1232, 2777); promotion preview (~1232, 2309); next hero (~1335, 1966). Grey heroes at the end of the list are not recruited | `hero.md` |
+| Heroes | Heroes (~381, 3042) → a hero. Tabs Stats (~265, 3042), Skills (~718, 3042), Gear (~1170, 3042); Hero Stats panel (~1232, 2777), closed with a tap at (~187, 2246); promotion preview (~1232, 2309); next hero (~1335, 1966). Grey heroes at the end of the list are not recruited | `hero.md` |
 | Drill Camp | Heroes → **Drill Camp** | `data/manual.json` |
 | Arena defense, standing | The building with crowns → Arena of Glory → **Def. Lineup**. The attack squad: **History** → the camera button of your own attack (crossed swords at the left), never the swords button. Never press Challenge or Save | `lineups.md` |
 | Guard Station | The building labelled "Guard Station" → City Defense | `lineups.md` |
@@ -95,6 +96,9 @@ Finish, Speedups; anywhere: Recruit (except `play_tasks.md` task 13, with keys a
   label any unexplained part as inferred.
 - Follow the existing formats in each file; the generator parses them. After editing, run
   `python3 -m unittest scripts.test_build_data` and `python3 scripts/build_data.py`; both must pass with 0 warnings.
+
+- "Fetch new data" means every screen in the table above, not only the ones that usually change (owner, 30 Dec: "make sure you are
+  recording all"). Before saying it is done, list the values whose date is older, and read them or name them in the reply.
 
 ## Suggestions (`data/manual.json` → `recommendations`)
 
