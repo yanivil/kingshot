@@ -13,9 +13,9 @@ Book counts in skill rows ("a/b … Books") are the shared stock of that book ty
 The **Redeem** count on a promotion screen is likewise a shared stock of shards per rarity: shards redeemed for one hero are gone for the others of the same rarity (confirmed by the account owner, 2026-10-27). How many hero shards one Redeem shard gives is not recorded.
 
 **30 Dec reading.** Levels, stars (counted from the lit petals), power, capacity, escorts, gear levels and skill levels are from
-the hero screens of 2026-12-30 (06:17–06:20 UTC). Shards and skill books were not read again: those counts are from the Backpack's Other tab
-of 25 Dec. The Hero Stats panels and single gear pieces were not opened, so the "Overall Combat Attributes", promotion previews and gear stat
-sums below keep their 17 Nov or 17 Dec dates. Names of gear pieces new since 17 Nov are inferred from their class and rarity, and powers
+the hero screens of 2026-12-30 (06:17–06:20 UTC). Own shards and skill books are from the Backpack's Other tab of 30 Dec (06:38 UTC).
+The Hero Stats panels of all 17 heroes were read at 07:05 UTC. Single gear
+pieces and promotion previews were not opened, so those previews and gear stat sums keep their older dates; the dashboard does not show them. Names of gear pieces new since 17 Nov are inferred from their class and rarity, and powers
 marked "inferred" are those read before for the same rarity and level. _(2026-12-30)_
 
 ## Active Hero Roster
@@ -55,7 +55,7 @@ Heroes shown in the hero list but not recruited. They are not in the roster abov
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Cavalry Combat Specialist (Crossed Swords) _(2026-10-27)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 20 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **1,234,757** (hero screen, 30 Dec; +49,900 since the 1,184,857 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -65,16 +65,18 @@ Heroes shown in the hero list but not recruited. They are not in the roster abov
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **2,067** | Core attack scaling for exploration skills and auto-attacks (1,890 on 5 Nov) | 2026-11-17 |
-| | **Hero Defense** | **1,914** | Damage mitigation against incoming enemy hero attacks (1,719 on 5 Nov) | 2026-11-17 |
-| | **Hero Health** | **19,908** | Total health pool in Arena and Campaign stages (18,048 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **688** | Attack value of her 9 escort bodyguards (630 on 5 Nov) | 2026-11-17 |
-| | **Escort Defense** | **638** | Defense value of her 9 escort bodyguards (573 on 5 Nov) | 2026-11-17 |
-| | **Escort Health** | **6,636** | Health pool of escort bodyguards (6,016 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Cavalry Attack** | **+138.77%** | Massive offensive bonus applied to all deployed Cavalry (+127.16% on 5 Nov) | 2026-11-17 |
-| | **Cavalry Defense**| **+138.77%** | High armor rating reducing cavalry casualties in field battles (+127.16% on 5 Nov) | 2026-11-17 |
-| | **Cavalry Lethality**| **+52.02%** | Direct bonus to enemy casualty conversion (from gear and widget: 36.68% + 10.34% + 5.00%; +47.47% on 5 Nov) | 2026-11-17 |
-| | **Cavalry Health** | **+35.60%** | Expanded squad durability in open-field clashes (from gear and widget: 15.30% + 15.30% + 5.00%; +29.45% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **2,579** | Core attack scaling for exploration skills and auto-attacks (2,067 on 17 Nov) | 2026-12-30 |
+| | **Hero Defense** | **2,544** | Damage mitigation against incoming enemy hero attacks (1,914 on 17 Nov) | 2026-12-30 |
+| | **Hero Health** | **25,620** | Total health pool in Arena and Campaign stages (19,908 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **859** | Attack value of her 9 escort bodyguards (688 on 17 Nov) | 2026-12-30 |
+| | **Escort Defense** | **848** | Defense value of her 9 escort bodyguards (638 on 17 Nov) | 2026-12-30 |
+| | **Escort Health** | **8,540** | Health pool of escort bodyguards (6,636 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+183.91%** | Massive offensive bonus applied to all deployed Cavalry (+138.77% on 17 Nov) | 2026-12-30 |
+| | **Cavalry Defense** | **+183.91%** | High armor rating reducing cavalry casualties in field battles (+138.77% on 17 Nov) | 2026-12-30 |
+| | **Cavalry Lethality** | **+57.40%** | Direct bonus to enemy casualty conversion (from gear and widget: 36.68% + 10.34% + 5.00%; +47.47% on 5 Nov) (+52.02% on 17 Nov) | 2026-12-30 |
+| | **Cavalry Health** | **+53.45%** | Expanded squad durability in open-field clashes (from gear and widget: 15.30% + 15.30% + 5.00%; +29.45% on 5 Nov) (+35.60% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov the changes add up exactly: the 4-Star promotion gives +108 ATK / +108 DEF / +1,080 HP (escort +36 / +36 / +360) and Cavalry Attack / Defense +11.61%, as its preview said; the Armet +38 ATK / +189 HP (escort +12 / +63) and Lethality +4.41%; the Gauntlets +9 DEF / +45 HP (escort +3 / +15) and Health +1.05%; the new Breastplate +48 DEF / +240 HP (escort +16 / +80) and Health +5.10%; the Boots +1 ATK / +6 HP (escort +0 / +2) and Lethality +0.14%; and +30 ATK / +30 DEF / +300 HP (escort +10 / +10 / +100) not itemised on screen, presumably the five levels 64 → 69 (inferred). _(2026-11-17)_
 
@@ -131,7 +133,7 @@ Post-promotion values below are the current value plus the increase the game sho
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords / Shield) _(2026-10-25)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 9 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 4-Star (Tier 4) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **867,493** (hero screen, 30 Dec; +42,880 since the 824,613 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -141,16 +143,18 @@ Post-promotion values below are the current value plus the increase the game sho
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,353** | Moderate attack output focused on utility whacks (1,213 on 17 Nov) | 2026-12-17 |
-|  | **Hero Defense** | **2,136** | Solid frontline armor reducing physical damage (1,912 on 17 Nov) | 2026-12-17 |
-|  | **Hero Health** | **26,496** | **Highest health pool on the account**, anchoring the frontline (23,772 on 17 Nov) | 2026-12-17 |
-| **Conquest (Escort)** | **Escort Attack** | **449** | Attack rating of his 9 bodyguard defenders (403 on 17 Nov) | 2026-12-17 |
-|  | **Escort Defense** | **712** | Defense value of bodyguard escort (637 on 17 Nov) | 2026-12-17 |
-|  | **Escort Health** | **8,832** | High escort health pool absorbing splash damage (7,923 on 17 Nov) | 2026-12-17 |
-| **Expedition (March)** | **Infantry Attack** | **+116.09%** | Offensive multiplier for all deployed Infantry troops (+103.45% on 17 Nov) | 2026-12-17 |
-|  | **Infantry Defense** | **+116.09%** | Primary mitigation stat for deployed Infantry (+103.45% on 17 Nov) | 2026-12-17 |
-|  | **Infantry Lethality** | **+30.60%** | Casualty conversion rate for infantry (from gear) (+28.92% on 17 Nov) | 2026-12-17 |
-|  | **Infantry Health** | **+30.60%** | Base durability multiplier for frontline troops (from gear) (+29.13% on 17 Nov) | 2026-12-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,466** | Moderate attack output focused on utility whacks (1,353 on 17 Dec) | 2026-12-30 |
+|  | **Hero Defense** | **2,316** | Solid frontline armor reducing physical damage (2,136 on 17 Dec) | 2026-12-30 |
+|  | **Hero Health** | **28,683** | **Highest health pool on the account**, anchoring the frontline (26,496 on 17 Dec) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **487** | Attack rating of his 9 bodyguard defenders (449 on 17 Dec) | 2026-12-30 |
+|  | **Escort Defense** | **772** | Defense value of bodyguard escort (712 on 17 Dec) | 2026-12-30 |
+|  | **Escort Health** | **9,561** | High escort health pool absorbing splash damage (8,832 on 17 Dec) | 2026-12-30 |
+| **Expedition (March)** | **Infantry Attack** | **+128.73%** | Offensive multiplier for all deployed Infantry troops (+116.09% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Defense** | **+128.73%** | Primary mitigation stat for deployed Infantry (+116.09% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Lethality** | **+31.02%** | Casualty conversion rate for infantry (from gear) (+30.60% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Health** | **+30.60%** | Base durability multiplier for frontline troops (from gear) (+30.60% on 17 Dec) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +106 / +122 / +1,800 ATK / DEF / HP (escort +36 / +41 / +600). The 5 Nov stats were read before that day's boots swap, which the gear table already showed, so the change is not split by source. Infantry Lethality and Health equal the sums of the gear bonuses below exactly, and Infantry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -197,16 +201,16 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Shielded Strike** | Active (Top) | **Lv. 4** | A heavy shield whack knocks the target back, dealing **Attack * 260% AoE damage** (levels: 200% / 220% / 240% / 260% / 280%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5) | 2026-12-25 |
-| **Joint Defense** | Passive (Mid) | **Lv. 4** | Fortifies defenses, increasing **Defense by 12.5% for all heroes** (levels: 5% / 7.5% / 10% / 12.5% / 15%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5) | 2026-12-25 |
-| **Shield Block** | Passive (Bot) | **Lv. 4** | An upgraded shield **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5) | 2026-12-25 |
+| **Shielded Strike** | Active (Top) | **Lv. 4** | A heavy shield whack knocks the target back, dealing **Attack * 260% AoE damage** (levels: 200% / 220% / 240% / 260% / 280%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5) | 2026-12-30 |
+| **Joint Defense** | Passive (Mid) | **Lv. 4** | Fortifies defenses, increasing **Defense by 12.5% for all heroes** (levels: 5% / 7.5% / 10% / 12.5% / 15%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5) | 2026-12-30 |
+| **Shield Block** | Passive (Bot) | **Lv. 4** | An upgraded shield **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Garrison)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | **Defenders' Edge** | Top | **Lv. 5** | Guards the troops with his shield, **reducing damage taken by 20% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
-| **Weaken** | Bot | **Lv. 4** | His intimidating presence **reduces total Enemy Squads' Attack by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals) | 2026-12-25 |
+| **Weaken** | Bot | **Lv. 4** | His intimidating presence **reduces total Enemy Squads' Attack by 16%** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 11/75 Epic Expedition Manuals) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Chenko
 
@@ -214,7 +218,7 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Offensive Bruiser (Crossed Swords / Horse) _(2026-10-25)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 29 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 5)** (Shards: 8 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 39 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **901,322** (hero screen, 30 Dec; +2,960 since the 898,362 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -224,16 +228,18 @@ Gear power is 43,875 + 45,990 + 44,925 + 45,990 = 180,780 (158,325 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,698** | Solid attack value bolstered by *Weapon Upgrade* passive (1,528 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,831** | Massive defensive scaling bolstered by *Defense Upgrade* (1,704 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **16,008** | Durable cavalry bruiser health pool (14,628 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **566** | Attack output of her 9 escort cavalry (509 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **610** | Defense rating of escort guards (568 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **5,336** | Health pool of escort guards (4,876 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Cavalry Attack** | **+103.45%** | Army-wide bonus to all deployed Cavalry (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Defense** | **+103.45%** | Durability bonus for cavalry forces (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Lethality** | **+40.80%** | Higher enemy casualty conversion (from gear) (+31.50% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Health** | **+19.84%** | Squad health expansion for cavalry units (from gear) (+17.60% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **2,078** | Solid attack value bolstered by *Weapon Upgrade* passive (1,698 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **2,268** | Massive defensive scaling bolstered by *Defense Upgrade* (1,831 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **19,704** | Durable cavalry bruiser health pool (16,008 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **692** | Attack output of her 9 escort cavalry (566 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **756** | Defense rating of escort guards (610 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **6,568** | Health pool of escort guards (5,336 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+128.73%** | Army-wide bonus to all deployed Cavalry (+103.45% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Defense** | **+128.73%** | Durability bonus for cavalry forces (+103.45% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Lethality** | **+48.45%** | Higher enemy casualty conversion (from gear) (+40.80% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Health** | **+25.50%** | Squad health expansion for cavalry units (from gear) (+19.84% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +170 / +127 / +1,380 ATK / DEF / HP (escort +57 / +42 / +460) = the 5 Nov preview for 4-Star (Tier 1) (+67 / +84 / +672; escort +23 / +28 / +224) plus the gear changes (+84 / +19 / +516; escort +28 / +6 / +172) plus +19 / +24 / +192 (escort +6 / +8 / +64) not itemised on screen, presumably the levels 64 → 68 (inferred). Cavalry Lethality and Health equal the sums of the gear bonuses below exactly, and Cavalry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -280,16 +286,16 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Burst Fire** | Active (Top) | **Lv. 4** | Unleashes a rapid barrage dealing **Attack * 70% damage** to enemies in front every 0.5s for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Defense Upgrade** | Passive (Mid) | **Lv. 4** | Upgrades her armor, increasing personal **Defense by +62.5%** (levels: 25% / 37.5% / 50% / 62.5% / 70%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Weapon Upgrade** | Passive (Bot) | **Lv. 4** | Her upgraded weapon boosts personal **Attack by +20%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Dec) | 2026-12-25 |
+| **Burst Fire** | Active (Top) | **Lv. 4** | Unleashes a rapid barrage dealing **Attack * 70% damage** to enemies in front every 0.5s for 2s (levels: 55% / 60% / 65% / 70% / 75%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Defense Upgrade** | Passive (Mid) | **Lv. 4** | Upgrades her armor, increasing personal **Defense by +62.5%** (levels: 25% / 37.5% / 50% / 62.5% / 70%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Weapon Upgrade** | Passive (Bot) | **Lv. 4** | Her upgraded weapon boosts personal **Attack by +20%** (levels: 8% / 12% / 16% / 20% / 24%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Dec) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Stand of Arms** | Top | **Lv. 4** | Advanced weaponry increases **total Squads' Lethality by +20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals) | 2026-12-25 |
-| **Shield Wall** | Bot | **Lv. 4** | Enhanced troop armor **reduces damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals) | 2026-12-25 |
+| **Stand of Arms** | Top | **Lv. 4** | Advanced weaponry increases **total Squads' Lethality by +20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 11/75 Epic Expedition Manuals) | 2026-12-30 |
+| **Shield Wall** | Bot | **Lv. 4** | Enhanced troop armor **reduces damage taken by 16% for all troops** (levels: 4% / 8% / 12% / 16% / 20%). | **In Progress** (to Lv. 5: 11/75 Epic Expedition Manuals) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Gordon
 
@@ -297,7 +303,7 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Cavalry Combat Specialist / Support Bruiser (Crossed Swords / Horse) _(2026-10-25)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 5)** (Shards: 26 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 5)** (Shards: 56 / 100 to 5-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **917,747** (hero screen, 30 Dec; +2,960 since the 914,787 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -307,16 +313,18 @@ Gear power is 98,550 + 29,950 + 32,850 + 32,850 = 194,200 (145,725 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,483** | Balanced attack scaling for basic strikes and heal scaling (1,402 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,807** | Solid durability resisting enemy counter-attacks (1,704 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **14,820** | Bruiser health pool bolstered by self-healing (13,998 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **494** | Attack output of his 9 bodyguard cavalrymen (467 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **602** | Defense rating of his escort squad (568 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **4,940** | Health pool of escort guards (4,666 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Cavalry Attack** | **+103.45%** | Army-wide bonus to all deployed Cavalry (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Defense** | **+103.45%** | High armor multiplier for cavalry marches (+97.13% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Lethality** | **+18.30%** | Casualty conversion rate for cavalry (from gear) | 2026-11-17 |
-|  | **Cavalry Health** | **+17.74%** | Durability pool for cavalry forces (from gear) (+17.60% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **2,078** | Balanced attack scaling for basic strikes and heal scaling (1,483 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **2,316** | Solid durability resisting enemy counter-attacks (1,807 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **19,944** | Bruiser health pool bolstered by self-healing (14,820 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **692** | Attack output of his 9 bodyguard cavalrymen (494 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **772** | Defense rating of his escort squad (602 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **6,648** | Health pool of escort guards (4,940 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+128.73%** | Army-wide bonus to all deployed Cavalry (+103.45% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Defense** | **+128.73%** | High armor multiplier for cavalry marches (+103.45% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Lethality** | **+48.45%** | Casualty conversion rate for cavalry (from gear) (+18.30% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Health** | **+30.60%** | Durability pool for cavalry forces (from gear) (+17.74% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +81 / +103 / +822 ATK / DEF / HP (escort +27 / +34 / +274) = the 5 Nov preview for 4-Star (Tier 1) (+67 / +84 / +672; escort +23 / +28 / +224) plus the gear changes (+0 / +1 / +6; escort +0 / +0 / +2) plus +14 / +18 / +144 (escort +4 / +6 / +48) not itemised on screen, presumably the levels 64 → 67 (inferred). Cavalry Lethality and Health equal the sums of the gear bonuses below exactly, and Cavalry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -363,16 +371,16 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **BBQ Feast** | Active (Top) | **Lv. 4** | A lavish feast **restores Health by Attack * 260%** to all troops and **raises their Attack by 6.5%** for 4s (heal levels: 200% / 220% / 240% / 260% / 280%; Attack: 5% / 5.5% / 6% / 6.5% / 7%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Culinary Chaos** | Passive (Mid) | **Lv. 4** | Life in a chaotic kitchen **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Emergency Snack** | Passive (Bot) | **Lv. 4** | Regular snacking **restores Health equal to Attack * 65%** every 5s (levels: 50% / 55% / 60% / 65% / 70%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **BBQ Feast** | Active (Top) | **Lv. 4** | A lavish feast **restores Health by Attack * 260%** to all troops and **raises their Attack by 6.5%** for 4s (heal levels: 200% / 220% / 240% / 260% / 280%; Attack: 5% / 5.5% / 6% / 6.5% / 7%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Culinary Chaos** | Passive (Mid) | **Lv. 4** | Life in a chaotic kitchen **reduces his damage taken by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Emergency Snack** | Passive (Bot) | **Lv. 4** | Regular snacking **restores Health equal to Attack * 65%** every 5s (levels: 50% / 55% / 60% / 65% / 70%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
 | Skill Name | Slot | Current Level | Squad Effect & Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Super Nutrients** | Top | **Lv. 4** | His culinary masterpieces increase **total Squads' Health by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Trash Talk** | Bot | **Lv. 4** | His trash talk increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 19/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Super Nutrients** | Top | **Lv. 4** | His culinary masterpieces increase **total Squads' Health by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 11/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Trash Talk** | Bot | **Lv. 4** | His trash talk increases **total Squads' Attack by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 11/75 Epic Expedition Manuals; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Diana
 
@@ -380,7 +388,7 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-25)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-25)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; the same on 29 Dec) _(2026-12-30)_
-* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 266 own shards in the backpack) _(2026-12-30)_
 * **Total Hero Power:** **918,891** (hero screen, 30 Dec; +2,960 since the 915,931 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -390,16 +398,18 @@ Gear power is 29,250 + 26,550 + 25,900 + 25,900 = 107,600 (106,950 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **2,183** | High base attack scaling, delivering top-tier ranged damage (1,967 on 5 Nov) | 2026-11-17 |
-| | **Hero Defense** | **2,083** | Solid defense rating against enemy return fire (1,880 on 5 Nov) | 2026-11-17 |
-| | **Hero Health** | **13,129** | Ranged survivor health pool (11,843 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **727** | Attack output of her 9 escort marksmen (655 on 5 Nov) | 2026-11-17 |
-| | **Escort Defense** | **694** | Defense value of her escort guards (626 on 5 Nov) | 2026-11-17 |
-| | **Escort Health** | **4,376** | Health pool of escort guards (3,947 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+96.18%** | Troop-wide attack bonus for all deployed Archers (+86.25% on 5 Nov) | 2026-11-17 |
-| | **Archer Defense** | **+96.18%** | Troop-wide defense bonus for all deployed Archers (+86.25% on 5 Nov) | 2026-11-17 |
-| | **Archer Lethality**| **+29.34%** | Enemy casualty rate scaling for archers (from gear: 14.67% + 14.67%; +26.40% on 5 Nov) | 2026-11-17 |
-| | **Archer Health** | **+19.14%** | Durability pool for deployed archer squads (from gear: 9.64% + 9.50%; +17.88% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **2,470** | High base attack scaling, delivering top-tier ranged damage (2,183 on 17 Nov) | 2026-12-30 |
+| | **Hero Defense** | **2,424** | Solid defense rating against enemy return fire (2,083 on 17 Nov) | 2026-12-30 |
+| | **Hero Health** | **15,084** | Ranged survivor health pool (13,129 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **823** | Attack output of her 9 escort marksmen (727 on 17 Nov) | 2026-12-30 |
+| | **Escort Defense** | **808** | Defense value of her escort guards (694 on 17 Nov) | 2026-12-30 |
+| | **Escort Health** | **5,028** | Health pool of escort guards (4,376 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+110.08%** | Troop-wide attack bonus for all deployed Archers (+96.18% on 17 Nov) | 2026-12-30 |
+| | **Archer Defense** | **+110.08%** | Troop-wide defense bonus for all deployed Archers (+96.18% on 17 Nov) | 2026-12-30 |
+| | **Archer Lethality** | **+30.60%** | Enemy casualty rate scaling for archers (from gear: 14.67% + 14.67%; +26.40% on 5 Nov) (+29.34% on 17 Nov) | 2026-12-30 |
+| | **Archer Health** | **+25.50%** | Durability pool for deployed archer squads (from gear: 9.64% + 9.50%; +17.88% on 5 Nov) (+19.14% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov the changes add up exactly: Tier 2 → Tier 4 gives +163 ATK / +168 DEF / +1,008 HP (escort +55 / +56 / +336) and Archer Attack / Defense +9.93% (the Tier 3 preview of 5 Nov, then +81 / +84 / +504, escort +28 / +28 / +168 and +4.97% for Tier 4, read from the base values); gear +30 ATK / +11 DEF / +134 HP (escort +10 / +4 / +45), Lethality +2.94% and Health +1.26%; and +23 ATK / +24 DEF / +144 HP (escort +7 / +8 / +48) not itemised on screen, presumably the four levels 64 → 68 (inferred). _(2026-11-17)_
 
@@ -436,9 +446,9 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Incendiary Arrows** | Active (Top) | **Lv. 4** | Fires an Incendiary Shot dealing **Attack * 270% damage** to the target and **Attack * 91%** to nearby enemies (levels: 210% / 230% / 250% / 270% / 290%; area 70% / 77% / 84% / 91% / 98%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5) | 2026-12-25 |
-| **Sharpshooter** | Passive (Mid) | **Lv. 4** | Increases Diana's **Attack Speed by 25%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Deadly Strike** | Passive (Bot) | **Lv. 4** | Increases Diana's **Crit Rate by 16%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Incendiary Arrows** | Active (Top) | **Lv. 4** | Fires an Incendiary Shot dealing **Attack * 270% damage** to the target and **Attack * 91%** to nearby enemies (levels: 210% / 230% / 250% / 270% / 290%; area 70% / 77% / 84% / 91% / 98%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5) | 2026-12-30 |
+| **Sharpshooter** | Passive (Mid) | **Lv. 4** | Increases Diana's **Attack Speed by 25%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Deadly Strike** | Passive (Bot) | **Lv. 4** | Increases Diana's **Crit Rate by 16%** (the old Lv. 4 preview; the panel was not opened). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Beast Hunting)
 
@@ -453,7 +463,7 @@ All 4 pieces match the native **Archer** troop class synergy:
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-27)_
 * **Class & Role:** Archer / Marksman Combat Specialist (Crossed Swords) _(2026-10-27)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; Lv. 76 on 25 and 29 Dec, so a Level Reset probably paid for another instructor (inferred); Lv. 76 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **5-Star** (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 71 own shards in the backpack) _(2026-12-30)_
 * **Total Hero Power:** **935,316** (hero screen, 30 Dec; +2,008 since the 933,308 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -463,16 +473,18 @@ All 4 pieces match the native **Archer** troop class synergy:
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,953** | High base attack, delivering powerful burst sniper damage (1,833 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,954** | High personal defense against counter-sniping (1,830 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **12,070** | Balanced ranged health pool (11,312 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **650** | Attack rating of his 9 bodyguard archers (610 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **651** | Defense rating of his 9 bodyguard archers (610 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **4,022** | Health pool of his bodyguard squad (3,770 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+109.77%** | Army-wide bonus to all deployed Marksmen/Archers (+103.45% on 5 Nov) | 2026-11-17 |
-|  | **Archer Defense** | **+109.77%** | Defense bonus mitigating incoming enemy cavalry damage (+103.45% on 5 Nov) | 2026-11-17 |
-|  | **Archer Lethality** | **+24.03%** | Higher enemy casualty conversion rate for archers (from gear) (+22.56% on 5 Nov) | 2026-11-17 |
-|  | **Archer Health** | **+23.96%** | Durability scaling for ranged backline units (from gear) (+22.00% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **2,470** | High base attack, delivering powerful burst sniper damage (1,953 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **2,472** | High personal defense against counter-sniping (1,954 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **15,264** | Balanced ranged health pool (12,070 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **823** | Attack rating of his 9 bodyguard archers (650 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **824** | Defense rating of his 9 bodyguard archers (651 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **5,088** | Health pool of his bodyguard squad (4,022 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+140.11%** | Army-wide bonus to all deployed Marksmen/Archers (+109.77% on 17 Nov) | 2026-12-30 |
+|  | **Archer Defense** | **+140.11%** | Defense bonus mitigating incoming enemy cavalry damage (+109.77% on 17 Nov) | 2026-12-30 |
+|  | **Archer Lethality** | **+30.60%** | Higher enemy casualty conversion rate for archers (from gear) (+24.03% on 17 Nov) | 2026-12-30 |
+|  | **Archer Health** | **+30.60%** | Durability scaling for ranged backline units (from gear) (+23.96% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +120 / +124 / +758 ATK / DEF / HP (escort +40 / +41 / +252) = the 5 Nov preview for 4-Star (Tier 2) (+88 / +90 / +540; escort +29 / +30 / +180) plus the gear changes (+15 / +16 / +110; escort +5 / +5 / +36) plus +17 / +18 / +108 (escort +6 / +6 / +36) not itemised on screen, presumably the levels 64 → 67 (inferred). Archer Lethality and Health equal the sums of the gear bonuses below exactly, and Archer Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -519,9 +531,9 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Headshot** | Active (Top) | **Lv. 4** | His upgraded crossbow deals **Attack * 520% damage** (levels: 400% / 440% / 480% / 520% / 560%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5) | 2026-12-25 |
-| **Quick Shot** | Passive (Mid) | **Lv. 4** | Years of training increase his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
-| **Natural Selection** | Passive (Bot) | **Lv. 4** | Survival skills increase his **damage dealt by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (13/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-25 |
+| **Headshot** | Active (Top) | **Lv. 4** | His upgraded crossbow deals **Attack * 520% damage** (levels: 400% / 440% / 480% / 520% / 560%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5) | 2026-12-30 |
+| **Quick Shot** | Passive (Mid) | **Lv. 4** | Years of training increase his **Attack Speed by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
+| **Natural Selection** | Passive (Bot) | **Lv. 4** | Survival skills increase his **damage dealt by 25%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (19/75 Epic Conquest Books to Lv. 5; Lv. 3 on 17 Nov) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Rallies)
 
@@ -536,7 +548,7 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Infantry Economy Specialist / Iron Gathering (Shield / Hammer) _(2026-10-24)_
 * **Current Level:** **Lv. 1** (hero screen, 30 Dec; taken out of the Drill Camp on 29 Dec; the next level costs 480 Hero XP; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 25 / 100 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **574,473** (hero screen, 30 Dec; -72,280 since the 646,753 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
 * **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -546,16 +558,18 @@ Gear power is 43,875 + 42,840 + 31,380 + 30,660 = 148,755 (132,160 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical & Economic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **937** | Basic physical swing damage (903 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,807** | High defense rating bolstered by frontline gear (1,680 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **18,665** | Exceptional frontline health pool (17,703 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **311** | Attack output of his 9 bodyguard escorts (300 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **602** | Defense rating of his escort guards (560 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **6,221** | Health pool of escort guards (5,901 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Infantry Attack** | **+62.44%** | Army-wide bonus to deployed Infantry (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Defense** | **+62.44%** | Durability bonus for infantry units (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Lethality** | **+22.56%** | Casualty conversion rate for infantry (from gear) (+26.40% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Health** | **+26.61%** | Expanded squad durability for infantry (from gear) (+26.40% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **924** | Basic physical swing damage (937 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,704** | High defense rating bolstered by frontline gear (1,807 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **18,125** | Exceptional frontline health pool (18,665 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **306** | Attack output of his 9 bodyguard escorts (311 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **568** | Defense rating of his escort guards (602 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **6,042** | Health pool of escort guards (6,221 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Infantry Attack** | **+74.63%** | Army-wide bonus to deployed Infantry (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Defense** | **+74.63%** | Durability bonus for infantry units (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Lethality** | **+30.60%** | Casualty conversion rate for infantry (from gear) (+22.56% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Health** | **+30.60%** | Expanded squad durability for infantry (from gear) (+26.61% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 1. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +34 / +127 / +962 ATK / DEF / HP (escort +11 / +42 / +320). The 5 Nov stats were read before that day's boots swap, which the gear table already showed, so the change is not split by source. Infantry Lethality and Health equal the sums of the gear bonuses below exactly, and Infantry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -618,7 +632,7 @@ Gear power is 38,850 + 38,850 + 39,825 + 28,560 = 146,085 (145,110 on 5 Nov). Ch
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Economy Specialist / Food & Bread Gathering (Bow / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; a Drill Camp instructor; the Upgrade button shows 1.3M / 1.5M Hero XP to Lv. 76; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 21 / 100 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 4-Star (Tier 2) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **645,623** (hero screen, 30 Dec; +35,446 since the 610,177 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -628,16 +642,18 @@ Gear power is 38,850 + 38,850 + 39,825 + 28,560 = 146,085 (145,110 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical & Economic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,486** | Ranged damage scaling (1,351 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,696** | Solid defense rating against incoming enemy fire (1,566 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **8,915** | Ranged survivor health pool (8,175 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **494** | Attack output of her 9 escort marksmen (450 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **565** | Defense value of her escort guards (522 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **2,971** | Health pool of escort guards (2,724 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+62.44%** | Army-wide bonus to deployed Archers (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Archer Defense** | **+62.44%** | Durability bonus for archer units (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Archer Lethality** | **+22.56%** | Higher enemy casualty conversion rate for archers (from gear) (+19.20% on 5 Nov) | 2026-11-17 |
-|  | **Archer Health** | **+14.66%** | Durability pool for deployed archer squads (from gear) (+14.10% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,816** | Ranged damage scaling (1,486 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **2,052** | Solid defense rating against incoming enemy fire (1,696 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **10,866** | Ranged survivor health pool (8,915 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **605** | Attack output of her 9 escort marksmen (494 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **684** | Defense value of her escort guards (565 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **3,622** | Health pool of escort guards (2,971 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+74.63%** | Army-wide bonus to deployed Archers (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Archer Defense** | **+74.63%** | Durability bonus for archer units (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Archer Lethality** | **+30.60%** | Higher enemy casualty conversion rate for archers (from gear) (+22.56% on 17 Nov) | 2026-12-30 |
+|  | **Archer Health** | **+20.40%** | Durability pool for deployed archer squads (from gear) (+14.66% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +135 / +130 / +740 ATK / DEF / HP (escort +44 / +43 / +247) = the 5 Nov preview for 4-Star (Tier 0) (+85 / +108 / +527; escort +28 / +36 / +176) plus the gear changes (+35 / +4 / +126; escort +11 / +1 / +42) plus +15 / +18 / +87 (escort +5 / +6 / +29) not itemised on screen, presumably the levels 64 → 67 (inferred). Archer Lethality and Health equal the sums of the gear bonuses below exactly, and Archer Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -700,7 +716,7 @@ Gear power is 38,850 + 22,800 + 16,860 + 28,560 = 107,070 (91,650 on 5 Nov). Cha
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Economy Specialist / Wood Gathering (Shield / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 3)** (Shards: 41 / 100 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 3)** (Shards: 86 / 100 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **681,893** (hero screen, 30 Dec; +2,405 since the 679,488 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -710,16 +726,18 @@ Gear power is 38,850 + 22,800 + 16,860 + 28,560 = 107,070 (91,650 on 5 Nov). Cha
 
 | Category | Attribute | Total Value | Tactical & Economic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **895** | Basic melee attack scaling (833 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,763** | Solid defense rating anchoring secondary infantry frontline (1,637 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **17,927** | Substantial health pool serving as tank substitute in Beast March (16,699 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **297** | Attack output of his 9 bodyguard escorts (276 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **587** | Defense rating of his escort guards (545 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **5,975** | Health pool of escort guards (5,566 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Infantry Attack** | **+62.44%** | Army-wide bonus to deployed Infantry (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Defense** | **+62.44%** | Durability bonus for infantry units (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Lethality** | **+16.76%** | Casualty conversion rate for infantry (from gear) | 2026-11-17 |
-|  | **Infantry Health** | **+21.93%** | Expanded squad durability for infantry (from gear) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,149** | Basic melee attack scaling (895 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **2,148** | Solid defense rating anchoring secondary infantry frontline (1,763 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **22,494** | Substantial health pool serving as tank substitute in Beast March (17,927 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **382** | Attack output of his 9 bodyguard escorts (297 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **716** | Defense rating of his escort guards (587 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **7,498** | Health pool of escort guards (5,975 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Infantry Attack** | **+74.63%** | Army-wide bonus to deployed Infantry (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Defense** | **+74.63%** | Durability bonus for infantry units (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Lethality** | **+31.23%** | Casualty conversion rate for infantry (from gear) (+16.76% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Health** | **+30.60%** | Expanded squad durability for infantry (from gear) (+21.93% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +62 / +126 / +1,228 ATK / DEF / HP (escort +21 / +42 / +409) = the 5 Nov preview for 4-Star (Tier 0) (+54 / +108 / +1,053; escort +18 / +36 / +351) plus the gear changes (+0 / +0 / +0; escort +0 / +0 / +0) plus +8 / +18 / +175 (escort +3 / +6 / +58) not itemised on screen, presumably the levels 64 → 67 (inferred). Infantry Lethality and Health equal the sums of the gear bonuses below exactly, and Infantry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -782,7 +800,7 @@ Gear power is 24,010 + 26,550 + 37,890 + 24,010 = 112,460 (112,460 on 5 Nov). No
 * **Rarity:** **Rare (Blue)** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Economy Specialist / Stone Gathering & Quarrying (Horse / Hammer) _(2026-10-23)_
 * **Current Level:** **Lv. 1** (hero screen, 30 Dec; not in the Drill Camp; the same on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **4-Star (Tier 2)** (Shards: 63 / 100 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **4-Star (Tier 2)** (Shards: 93 / 100 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **522,406** (hero screen, 30 Dec; the same as on 25 Dec) _(2026-12-30)_
 * **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
 * **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -792,16 +810,18 @@ Gear power is 24,010 + 26,550 + 37,890 + 24,010 = 112,460 (112,460 on 5 Nov). No
 
 | Category | Attribute | Total Value | Tactical & Economic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,168** | Demolition explosives damage scaling (1,066 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,716** | Armor and survivability rating (1,536 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **11,709** | Bruiser health pool (10,569 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **389** | Attack output of his 8 bodyguard escorts (354 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **572** | Defense rating of his escort guards (512 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **3,903** | Health pool of escort guards (3,523 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Cavalry Attack** | **+62.44%** | Army-wide bonus to deployed Cavalry (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Defense** | **+62.44%** | Durability bonus for cavalry units (+57.22% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Lethality** | **+16.62%** | Casualty conversion rate for cavalry (from gear) (+16.48% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Health** | **+16.90%** | Durability pool for deployed cavalry squads (from gear) (+14.10% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,154** | Demolition explosives damage scaling (1,168 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,572** | Armor and survivability rating (1,716 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **11,307** | Bruiser health pool (11,709 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **384** | Attack output of his 8 bodyguard escorts (389 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **524** | Defense rating of his escort guards (572 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **3,769** | Health pool of escort guards (3,903 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+70.56%** | Army-wide bonus to deployed Cavalry (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Defense** | **+70.56%** | Durability bonus for cavalry units (+62.44% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Lethality** | **+30.81%** | Casualty conversion rate for cavalry (from gear) (+16.62% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Health** | **+25.50%** | Durability pool for deployed cavalry squads (from gear) (+16.90% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 1. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +102 / +180 / +1,140 ATK / DEF / HP (escort +35 / +60 / +380) = the 5 Nov preview for 4-Star (Tier 0) (+70 / +108 / +702; escort +23 / +36 / +234) plus the gear changes (+1 / +24 / +126; escort +1 / +8 / +42) plus +31 / +48 / +312 (escort +11 / +16 / +104) not itemised on screen, presumably the levels 59 → 67 (inferred). Cavalry Lethality and Health equal the sums of the gear bonuses below exactly, and Cavalry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -849,14 +869,14 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | **Shrapnel Load** | Active (Top) | **Lv. 5** | A homemade explosive deals **Attack * 196% AoE damage** to the target and nearby enemies (levels: 140% / 154% / 168% / 182% / 196%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
-| **Detonate** | Passive (Bot) | **Lv. 4** | His explosives have a **20% chance of stunning** the targets for **1s** (chance: 10% / 15% / 15% / 20% / 20%; stun: 0.5 / 0.5 / 1 / 1 / 1.5s). | **In Progress** (40/75 Rare Conquest Books to Lv. 5) | 2026-12-25 |
+| **Detonate** | Passive (Bot) | **Lv. 4** | His explosives have a **20% chance of stunning** the targets for **1s** (chance: 10% / 15% / 15% / 20% / 20%; stun: 0.5 / 0.5 / 1 / 1 / 1.5s). | **In Progress** (82/75 Rare Conquest Books to Lv. 5) | 2026-12-30 |
 
 ### 5. Expedition & Economy Skills (Town Development & Wilderness Gathering)
 
 | Skill Name | Slot | Current Level | Economic & Resource Buffs | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | **Demolitions Expert** | Top | **Lv. 5** | His knowledge of minerals increases the **Town's Quarry Output by 25%** (levels: 5% / 10% / 15% / 20% / 25%). | **Capped at Lv. 5** (the highest level; read on the skill icon; Lv. 4 on 17 Dec) | 2026-12-30 |
-| **Stone Mining** | Bot | **Lv. 4** | Increases his **Stone Mining Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 77/75 Rare Development Books) | 2026-12-25 |
+| **Stone Mining** | Bot | **Lv. 4** | Increases his **Stone Mining Speed in the Wilderness by 20%** (levels: 5% / 10% / 15% / 20% / 25%). | **In Progress** (to Lv. 5: 53/75 Rare Development Books) | 2026-12-30 |
 
 ## In-Depth Hero Profile: Yeonwoo
 
@@ -864,7 +884,7 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Archer Development Specialist / Dual-Blade Duelist (Bow / Hammer) _(2026-10-23)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **3-Star (Tier 5)** (Shards: 0 / 40 to 4-Star promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 5)** (Shards: 1 / 40 to 4-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **607,490** (hero screen, 30 Dec; +6,488 since the 601,002 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -874,16 +894,18 @@ Gear power is 25,900 + 22,800 + 25,900 + 21,630 = 96,230 (84,760 on 5 Nov). Chan
 
 | Category | Attribute | Total Value | Tactical & Strategic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,413** | Dual-blade melee strike scaling boosted by *Twin Fangs* (1,278 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,350** | Solid defensive rating (1,270 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **8,531** | Agile combat health pool (7,874 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **470** | Attack output of her 9 escort guards (426 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **450** | Defense rating of her escort guards (423 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **2,843** | Health pool of escort guards (2,624 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+70.95%** | Army-wide bonus to deployed Archers (+66.44% on 5 Nov) | 2026-11-17 |
-|  | **Archer Defense** | **+70.95%** | Durability bonus for archer units (+66.44% on 5 Nov) | 2026-11-17 |
-|  | **Archer Lethality** | **+21.44%** | Casualty conversion rate for archers (from gear) (+16.20% on 5 Nov) | 2026-11-17 |
-|  | **Archer Health** | **+15.50%** | Durability pool for deployed archer squads (from gear) (+15.36% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,799** | Dual-blade melee strike scaling boosted by *Twin Fangs* (1,413 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,686** | Solid defensive rating (1,350 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **10,764** | Agile combat health pool (8,531 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **600** | Attack output of her 9 escort guards (470 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **562** | Defense rating of her escort guards (450 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **3,588** | Health pool of escort guards (2,843 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+89.01%** | Army-wide bonus to deployed Archers (+70.95% on 17 Nov) | 2026-12-30 |
+|  | **Archer Defense** | **+89.01%** | Durability bonus for archer units (+70.95% on 17 Nov) | 2026-12-30 |
+|  | **Archer Lethality** | **+30.60%** | Casualty conversion rate for archers (from gear) (+21.44% on 17 Nov) | 2026-12-30 |
+|  | **Archer Health** | **+20.40%** | Durability pool for deployed archer squads (from gear) (+15.50% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +135 / +80 / +657 ATK / DEF / HP (escort +44 / +27 / +219) = the 5 Nov preview for 3-Star (Tier 1) (+59 / +60 / +360; escort +19 / +20 / +120) plus the gear changes (+59 / +2 / +189; escort +19 / +1 / +63) plus +17 / +18 / +108 (escort +6 / +6 / +36) not itemised on screen, presumably the levels 64 → 67 (inferred). Archer Lethality and Health equal the sums of the gear bonuses below exactly, and Archer Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -947,7 +969,7 @@ Gear power is 40,815 + 22,800 + 19,950 + 21,630 = 105,195 (87,900 on 5 Nov). Cha
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-23)_
 * **Class & Role:** Cavalry Combat Specialist / Defensive Bruiser (Horse / Crossed Swords) _(2026-10-23)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **3-Star (Tier 4)** (Shards: 2 / 40 to Tier 5 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 4)** (Shards: 25 / 40 to Tier 5 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **557,361** (hero screen, 30 Dec; +2,960 since the 554,401 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -957,16 +979,18 @@ Gear power is 40,815 + 22,800 + 19,950 + 21,630 = 105,195 (87,900 on 5 Nov). Cha
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,117** | Base melee sword strike scaling (1,055 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,328** | Solid defensive rating resisting enemy assaults (1,249 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **11,034** | Durable frontline brawler health pool (10,404 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **372** | Attack output of his 9 bodyguard escorts (351 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **442** | Defense rating of his escort guards (416 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **3,678** | Health pool of escort guards (3,468 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Cavalry Attack** | **+70.95%** | Army-wide bonus to deployed Cavalry (+66.44% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Defense** | **+70.95%** | Durability bonus for cavalry units (+66.44% on 5 Nov) | 2026-11-17 |
-|  | **Cavalry Lethality** | **+16.48%** | Casualty conversion rate for cavalry (from gear) | 2026-11-17 |
-|  | **Cavalry Health** | **+12.98%** | Durability pool for deployed cavalry squads (from gear) (+12.84% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,387** | Base melee sword strike scaling (1,117 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,626** | Solid defensive rating resisting enemy assaults (1,328 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **13,632** | Durable frontline brawler health pool (11,034 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **462** | Attack output of his 9 bodyguard escorts (372 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **542** | Defense rating of his escort guards (442 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **4,544** | Health pool of escort guards (3,678 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+84.49%** | Army-wide bonus to deployed Cavalry (+70.95% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Defense** | **+84.49%** | Durability bonus for cavalry units (+70.95% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Lethality** | **+25.50%** | Casualty conversion rate for cavalry (from gear) (+16.48% on 17 Nov) | 2026-12-30 |
+|  | **Cavalry Health** | **+20.40%** | Durability pool for deployed cavalry squads (from gear) (+12.98% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +62 / +79 / +630 ATK / DEF / HP (escort +21 / +26 / +210) = the 5 Nov preview for 3-Star (Tier 1) (+48 / +60 / +480; escort +16 / +20 / +160) plus the gear changes (+0 / +1 / +6; escort +0 / +0 / +2) plus +14 / +18 / +144 (escort +5 / +6 / +48) not itemised on screen, presumably the levels 64 → 67 (inferred). Cavalry Lethality and Health equal the sums of the gear bonuses below exactly, and Cavalry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -1013,9 +1037,9 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sandstorm** | Active (Top) | **Lv. 3** | A blinding sandstorm **reduces all Enemy Squads' Attack by 3%** for 2s (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
-| **Eagle Wings** | Passive (Mid) | **Lv. 3** | After Sandstorm, his eagle **raises his and nearby friendly Squads' Attack by 25%** for 2s (levels: 15% / 20% / 25% / 30% / 35%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
-| **Dune General** | Passive (Bot) | **Lv. 3** | Increases his **Attack Speed by 20%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
+| **Sandstorm** | Active (Top) | **Lv. 3** | A blinding sandstorm **reduces all Enemy Squads' Attack by 3%** for 2s (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
+| **Eagle Wings** | Passive (Mid) | **Lv. 3** | After Sandstorm, his eagle **raises his and nearby friendly Squads' Attack by 25%** for 2s (levels: 15% / 20% / 25% / 30% / 35%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
+| **Dune General** | Passive (Bot) | **Lv. 3** | Increases his **Attack Speed by 20%** (levels: 10% / 15% / 20% / 25% / 30%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
 
 ### 5. Expedition Skills (Army Warfare & Beast Hunting)
 
@@ -1030,7 +1054,7 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 * **Rarity:** **SR / Epic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Archer Development Specialist / Umbrella Marksman (Bow / Hammer) _(2026-10-21)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **3-Star (Tier 3)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 3)** (Shards: 2 / 40 to Tier 4 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **519,606** (hero screen, 30 Dec; +23,840 since the 495,766 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -1040,16 +1064,18 @@ Gear power is 25,900 + 15,450 + 17,850 + 21,060 = 80,260 (79,810 on 5 Nov). Chan
 
 | Category | Attribute | Total Value | Tactical & Strategic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,266** | Ranged magical umbrella and sigil damage scaling (1,173 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,260** | Base defense rating against counter-attacks (1,164 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **7,789** | Backline ranged combatant health pool (7,213 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **421** | Attack output of her 9 escort marksmen (390 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **420** | Defense rating of her escort guards (388 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **2,596** | Health pool of escort guards (2,404 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+66.44%** | Army-wide bonus to deployed Archers (+60.64% on 5 Nov) | 2026-11-17 |
-|  | **Archer Defense** | **+66.44%** | Durability bonus for archer units (+60.64% on 5 Nov) | 2026-11-17 |
-|  | **Archer Lethality** | **+13.54%** | Casualty conversion rate for archers (from gear) | 2026-11-17 |
-|  | **Archer Health** | **+12.00%** | Durability pool for deployed archer squads (from gear) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,566** | Ranged magical umbrella and sigil damage scaling (1,266 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,567** | Base defense rating against counter-attacks (1,260 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **9,688** | Backline ranged combatant health pool (7,789 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **520** | Attack output of her 9 escort marksmen (421 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **522** | Defense rating of her escort guards (420 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **3,229** | Health pool of escort guards (2,596 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+79.98%** | Army-wide bonus to deployed Archers (+66.44% on 17 Nov) | 2026-12-30 |
+|  | **Archer Defense** | **+79.98%** | Durability bonus for archer units (+66.44% on 17 Nov) | 2026-12-30 |
+|  | **Archer Lethality** | **+20.40%** | Casualty conversion rate for archers (from gear) (+13.54% on 17 Nov) | 2026-12-30 |
+|  | **Archer Health** | **+20.54%** | Durability pool for deployed archer squads (from gear) (+12.00% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +93 / +96 / +576 ATK / DEF / HP (escort +31 / +32 / +192) = the 5 Nov preview for 3-Star (Tier 0) (+76 / +78 / +468; escort +26 / +26 / +156) plus the gear changes (+0 / +0 / +0; escort +0 / +0 / +0) plus +17 / +18 / +108 (escort +5 / +6 / +36) not itemised on screen, presumably the levels 64 → 67 (inferred). Archer Lethality and Health equal the sums of the gear bonuses below exactly, and Archer Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -1096,9 +1122,9 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 
 | Skill Name | Slot | Current Level | Skill Effect & Multipliers | Upgrade Status & Next Rank | Updated |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **Sakura Blossom** | Active (Top) | **Lv. 3** | A protective enchantment raises **all Heroes' and Escorts' Attack by 2.5% and Attack Speed by 3.5%** for 4s (Attack: 1.5% / 2% / 2.5% / 3% / 3.5%; Speed: 2.5% / 3% / 3.5% / 4% / 4.5%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
-| **Fire Sigil** | Passive (Mid) | **Lv. 3** | Lobs a fiery sigil dealing **Attack * 180% damage** (levels: 150% / 165% / 180% / 195% / 210%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
-| **Divine Melody** | Passive (Bot) | **Lv. 3** | Every 3 basic attacks **raise her Attack Speed by 3%** until the end of the battle (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (13/50 Epic Conquest Books to Lv. 4) | 2026-12-25 |
+| **Sakura Blossom** | Active (Top) | **Lv. 3** | A protective enchantment raises **all Heroes' and Escorts' Attack by 2.5% and Attack Speed by 3.5%** for 4s (Attack: 1.5% / 2% / 2.5% / 3% / 3.5%; Speed: 2.5% / 3% / 3.5% / 4% / 4.5%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
+| **Fire Sigil** | Passive (Mid) | **Lv. 3** | Lobs a fiery sigil dealing **Attack * 180% damage** (levels: 150% / 165% / 180% / 195% / 210%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
+| **Divine Melody** | Passive (Bot) | **Lv. 3** | Every 3 basic attacks **raise her Attack Speed by 3%** until the end of the battle (levels: 1% / 2% / 3% / 4% / 5%). | **In Progress** (19/50 Epic Conquest Books to Lv. 4) | 2026-12-30 |
 
 ### 5. Expedition & Development Skills (Army Warfare & City Management)
 
@@ -1113,7 +1139,7 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-24)_
 * **Class & Role:** Archer Development Specialist / Master Engineer (Bow / Green Hammer) _(2026-10-24)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **3-Star (Tier 2)** (Shards: 0 / 40 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 2)** (Shards: 0 / 40 to Tier 3 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **679,260** (hero screen, 30 Dec; +3,700 since the 675,560 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -1124,16 +1150,18 @@ Gear power is 20,500 + 15,000 + 15,000 + 15,000 = 65,500 (65,500 on 5 Nov). Chan
 
 | Category | Attribute | Total Value | Tactical & Strategic Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,670** | Ballista bolt and projectile strike scaling (1,487 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **1,375** | Base defensive rating (1,270 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **10,318** | Engineer combat health pool (9,362 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **556** | Attack output of his 9 escort guards (494 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **458** | Defense rating of his escort guards (423 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **3,439** | Health pool of escort guards (3,120 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Archer Attack** | **+94.92%** | Army-wide bonus to deployed Archers (+86.63% on 5 Nov) | 2026-11-17 |
-|  | **Archer Defense** | **+94.92%** | Durability bonus for archer units (+86.63% on 5 Nov) | 2026-11-17 |
-|  | **Archer Lethality** | **+25.08%** | Casualty conversion rate for archers (from gear) (+19.28% on 5 Nov) | 2026-11-17 |
-|  | **Archer Health** | **+24.94%** | Durability pool for deployed archer squads (from gear) (+23.89% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,944** | Ballista bolt and projectile strike scaling (1,670 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **1,602** | Base defensive rating (1,375 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **12,015** | Engineer combat health pool (10,318 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **648** | Attack output of his 9 escort guards (556 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **534** | Defense rating of his escort guards (458 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **4,005** | Health pool of escort guards (3,439 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Archer Attack** | **+107.81%** | Army-wide bonus to deployed Archers (+94.92% on 17 Nov) | 2026-12-30 |
+|  | **Archer Defense** | **+107.81%** | Durability bonus for archer units (+94.92% on 17 Nov) | 2026-12-30 |
+|  | **Archer Lethality** | **+30.60%** | Casualty conversion rate for archers (from gear) (+25.08% on 17 Nov) | 2026-12-30 |
+|  | **Archer Health** | **+30.60%** | Durability pool for deployed archer squads (from gear) (+24.94% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +183 / +105 / +956 ATK / DEF / HP (escort +62 / +35 / +319) = the 5 Nov preview for 3-Star (Tier 0) (+95 / +78 / +585; escort +32 / +26 / +195) plus the gear changes (+66 / +9 / +236; escort +23 / +3 / +79) plus +22 / +18 / +135 (escort +7 / +6 / +45) not itemised on screen, presumably the levels 64 → 67 (inferred). Archer Lethality and Health equal the sums of the gear bonuses below exactly, and Archer Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -1198,7 +1226,7 @@ Gear power is 30,660 + 49,275 + 29,950 + 49,275 = 159,160 (133,725 on 5 Nov). Ch
 * **Rarity:** **SSR / Mythic** (Generation 1) _(2026-10-21)_
 * **Class & Role:** Infantry Combat Specialist / Valkyrie Tank (Shield / Crossed Swords) _(2026-10-21)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **1-Star (Tier 0)** (Shards: 0 / 5 to Tier 1 promotion) (hero screen, 30 Dec, counted from the lit petals; the shard count is the Backpack reading of 25 Dec; the same tier on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **1-Star (Tier 0)** (Shards: 0 / 5 to Tier 1 promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec) _(2026-12-30)_
 * **Total Hero Power:** **439,445** (hero screen, 30 Dec; +13,520 since the 425,925 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -1209,16 +1237,18 @@ Gear power is 30,660 + 49,275 + 29,950 + 49,275 = 159,160 (133,725 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **692** | Spear strike and antler charge scaling (656 on 5 Nov) | 2026-11-17 |
-|  | **Hero Defense** | **882** | Solid armor rating mitigating physical damage (832 on 5 Nov) | 2026-11-17 |
-|  | **Hero Health** | **13,891** | Massive frontline tank health pool (13,135 on 5 Nov) | 2026-11-17 |
-| **Conquest (Escort)** | **Escort Attack** | **229** | Attack rating of her 9 bodyguard escorts (216 on 5 Nov) | 2026-11-17 |
-|  | **Escort Defense** | **293** | Defense rating of her escort guards (277 on 5 Nov) | 2026-11-17 |
-|  | **Escort Health** | **4,630** | Health pool of escort guards (4,378 on 5 Nov) | 2026-11-17 |
-| **Expedition (March)** | **Infantry Attack** | **+41.23%** | Army-wide bonus to deployed Infantry | 2026-11-17 |
-|  | **Infantry Defense** | **+41.23%** | Durability bonus for infantry units | 2026-11-17 |
-|  | **Infantry Lethality** | **+21.58%** | Casualty conversion rate for infantry (from gear) (+18.22% on 5 Nov) | 2026-11-17 |
-|  | **Infantry Health** | **+25.77%** | Expanded squad durability pool for infantry (from gear) (+21.99% on 5 Nov) | 2026-11-17 |
+| **Conquest (Hero)** | **Hero Attack** | **799** | Spear strike and antler charge scaling (692 on 17 Nov) | 2026-12-30 |
+|  | **Hero Defense** | **972** | Solid armor rating mitigating physical damage (882 on 17 Nov) | 2026-12-30 |
+|  | **Hero Health** | **15,633** | Massive frontline tank health pool (13,891 on 17 Nov) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **264** | Attack rating of her 9 bodyguard escorts (229 on 17 Nov) | 2026-12-30 |
+|  | **Escort Defense** | **324** | Defense rating of her escort guards (293 on 17 Nov) | 2026-12-30 |
+|  | **Escort Health** | **5,211** | Health pool of escort guards (4,630 on 17 Nov) | 2026-12-30 |
+| **Expedition (March)** | **Infantry Attack** | **+41.23%** | Army-wide bonus to deployed Infantry (+41.23% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Defense** | **+41.23%** | Durability bonus for infantry units (+41.23% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Lethality** | **+31.02%** | Casualty conversion rate for infantry (from gear) (+21.58% on 17 Nov) | 2026-12-30 |
+|  | **Infantry Health** | **+30.60%** | Expanded squad durability pool for infantry (from gear) (+25.77% on 17 Nov) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Since 5 Nov: +36 / +50 / +756 ATK / DEF / HP (escort +13 / +16 / +252) = the gear changes (+22 / +32 / +459; escort +8 / +10 / +153) plus +14 / +18 / +297 (escort +5 / +6 / +99) not itemised on screen, presumably the levels 64 → 67 (inferred). Infantry Lethality and Health equal the sums of the gear bonuses below exactly, and Infantry Attack / Defense equals the current value on the promotion screen. _(2026-11-17)_
 
@@ -1283,7 +1313,7 @@ Gear power is 38,850 + 37,890 + 36,945 + 24,010 = 137,695 (107,845 on 5 Nov). Ch
 * **Rarity:** **SSR / Mythic** (Generation 2, from community guides, Unverified) _(2026-12-17)_
 * **Class & Role:** Infantry Combat Specialist (Crossed Swords) _(2026-12-17)_
 * **Current Level:** **Lv. 75** (hero screen, 30 Dec; in the Drill Camp; Lv. 74 on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **3-Star (Tier 5)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **3-Star (Tier 5)** (Shards: 8 / 40 to 4-Star promotion) (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; 3-Star (Tier 2) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **1,024,125** (hero screen, 30 Dec; +119,748 since the 904,377 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+13,270 Troops** (hero screen, 30 Dec, at Lv. 75) _(2026-12-30)_
 * **Escort Guards:** **10 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
@@ -1294,16 +1324,18 @@ Gear power is 38,850 + 37,890 + 36,945 + 24,010 = 137,695 (107,845 on 5 Nov). Ch
 
 | Category | Attribute | Total Value | Tactical Effect | Updated |
 | :--- | :--- | :---: | :--- | :---: |
-| **Conquest (Hero)** | **Hero Attack** | **1,471** | Hero Stats panel (Howard: 1,353) | 2026-12-17 |
-|  | **Hero Defense** | **1,826** | Hero Stats panel (Howard: 2,136) | 2026-12-17 |
-|  | **Hero Health** | **28,116** | Hero Stats panel (Howard: 26,496) | 2026-12-17 |
-| **Conquest (Escort)** | **Escort Attack** | **488** | Hero Stats panel (Howard: 449) | 2026-12-17 |
-|  | **Escort Defense** | **608** | Hero Stats panel (Howard: 712) | 2026-12-17 |
-|  | **Escort Health** | **9,372** | Hero Stats panel (Howard: 8,832) | 2026-12-17 |
-| **Expedition (March)** | **Infantry Attack** | **+129.37%** | Hero Stats panel (Howard: +116.09%) | 2026-12-17 |
-|  | **Infantry Defense** | **+129.37%** | Hero Stats panel (Howard: +116.09%) | 2026-12-17 |
-|  | **Infantry Lethality** | **+36.60%** | Hero Stats panel (Howard: +30.60%) | 2026-12-17 |
-|  | **Infantry Health** | **+26.40%** | Hero Stats panel (Howard: +30.60%) | 2026-12-17 |
+| **Conquest (Hero)** | **Hero Attack** | **1,796** | Hero Stats panel (1,471 on 17 Dec) | 2026-12-30 |
+|  | **Hero Defense** | **2,326** | Hero Stats panel (1,826 on 17 Dec) | 2026-12-30 |
+|  | **Hero Health** | **35,064** | Hero Stats panel (28,116 on 17 Dec) | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **597** | Hero Stats panel (488 on 17 Dec) | 2026-12-30 |
+|  | **Escort Defense** | **774** | Hero Stats panel (608 on 17 Dec) | 2026-12-30 |
+|  | **Escort Health** | **11,688** | Hero Stats panel (9,372 on 17 Dec) | 2026-12-30 |
+| **Expedition (March)** | **Infantry Attack** | **+152.59%** | Hero Stats panel (+129.37% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Defense** | **+152.59%** | Hero Stats panel (+129.37% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Lethality** | **+57.90%** | Hero Stats panel (+36.60% on 17 Dec) | 2026-12-30 |
+|  | **Infantry Health** | **+56.16%** | Hero Stats panel (+26.40% on 17 Dec) | 2026-12-30 |
+
+The table is the Hero Stats panel of 30 Dec, at Lv. 75. Notes below this line are older and explain earlier changes. _(2026-12-30)_
 
 Her promotion preview was not opened on 17 or 23 Dec. _(2026-12-23)_
 
@@ -1340,14 +1372,29 @@ All 4 pieces match the native **Infantry** troop class synergy; level and rarity
 * **Rarity:** **SSR / Mythic** (Generation 2, from community guides, Unverified) _(2026-12-23)_
 * **Class & Role:** Cavalry Combat Specialist (Crossed Swords) _(2026-12-23)_
 * **Current Level:** **Lv. 1** (hero screen, 30 Dec; not in the Drill Camp; the next level costs 480 Hero XP; the same on 25 Dec) _(2026-12-30)_
-* **Star Tier:** **2-Star (Tier 4)** (hero screen, 30 Dec, counted from the lit petals; the shards left were not read; 1-Star (Tier 0) on 25 Dec) _(2026-12-30)_
+* **Star Tier:** **2-Star (Tier 4)** (hero screen, 30 Dec, counted from the lit petals; own shards from the Backpack, 30 Dec; no own shards in the backpack; 1-Star (Tier 0) on 25 Dec) _(2026-12-30)_
 * **Total Hero Power:** **453,517** (hero screen, 30 Dec; +261,217 since the 192,300 of 25 Dec, which the screen does not split: levels, stars, gear and skills, inferred) _(2026-12-30)_
 * **Troop Capacity Boost:** **+65 Troops** (hero screen, 30 Dec, at Lv. 1) _(2026-12-30)_
 * **Escort Guards:** **2 Escorts** (hero screen, 30 Dec) _(2026-12-30)_
 * **Total Equipped Gear Power:** **Not recorded** (30 Dec: only the levels on the icons were read) _(2026-12-30)_
 * **Exclusive Widget:** **Revelation (+1)** (gear screen, 30 Dec; still locked on 25 Dec; its stats were not opened) _(2026-12-30)_
 
-Her Hero Stats panel and promotion preview were not opened on 23 Dec. _(2026-12-23)_
+### 1. Overall Combat Attributes (Base + Gear)
+
+| Category | Attribute | Total Value | Tactical Effect | Updated |
+| :--- | :--- | :---: | :--- | :---: |
+| **Conquest (Hero)** | **Hero Attack** | **1,177** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Hero Defense** | **880** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Hero Health** | **10,920** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+| **Conquest (Escort)** | **Escort Attack** | **392** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Escort Defense** | **292** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Escort Health** | **3,640** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+| **Expedition (March)** | **Cavalry Attack** | **+98.42%** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Cavalry Defense** | **+98.42%** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Cavalry Lethality** | **+43.97%** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+|  | **Cavalry Health** | **+25.56%** | Hero Stats panel, at Lv. 1 | 2026-12-30 |
+
+Her promotion preview was not opened. _(2026-12-23)_
 
 ### 3. Equipped Hero Gear
 

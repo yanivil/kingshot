@@ -12,7 +12,7 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 
 | Attribute | Value | Details / In-Game Notes | Updated |
 | :--- | :---: | :--- | :---: |
-| **Overall Account Power** | **40,762,053** | City top bar, 30 Dec, 06:20 UTC, after 271 injured were healed (40,751,755 before); +996,508 since 25 Dec, which the screens do not split (heroes, gear, pets, troops, the Command Center; inferred). 39,765,545 on 25 Dec: City top bar, 25 Dec, 09:09 UTC; +732,783 since 23 Dec, which the screens do not split (heroes, hero gear, pets, troops, research and the Stable; inferred). 39,032,762 on 23 Dec: City top bar, 23 Dec, 08:24 UTC, with the Barracks at Lv. 25 (39,011,642 at 08:00 UTC); +5,916,310 since 17 Dec, of which the gear screens show 4,463,000 (18 Governor Charms and the Rare legs piece); the rest is Town Center 25, troops, heroes, pets and research (inferred). 33,116,452 on 17 Dec, 20:58 UTC, +6,870,860 since 30 Nov, which the screens read do not split (troops, gear, research and heroes; inferred). 26,245,592 on 30 Nov. Earlier: City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-12-30 |
+| **Overall Account Power** | **40,762,053** | City top bar, 30 Dec, 06:20 UTC, after 271 injured were healed (40,751,755 before); +996,508 since 25 Dec. At 06:41 UTC it was 40,761,863; its parts are in "Bonus Overview" below. 39,765,545 on 25 Dec: City top bar, 25 Dec, 09:09 UTC; +732,783 since 23 Dec, which the screens do not split (heroes, hero gear, pets, troops, research and the Stable; inferred). 39,032,762 on 23 Dec: City top bar, 23 Dec, 08:24 UTC, with the Barracks at Lv. 25 (39,011,642 at 08:00 UTC); +5,916,310 since 17 Dec, of which the gear screens show 4,463,000 (18 Governor Charms and the Rare legs piece); the rest is Town Center 25, troops, heroes, pets and research (inferred). 33,116,452 on 17 Dec, 20:58 UTC, +6,870,860 since 30 Nov, which the screens read do not split (troops, gear, research and heroes; inferred). 26,245,592 on 30 Nov. Earlier: City top bar, 30 Nov (the Governor Profile shows 26.2M); +5,660,365 since 21 Nov, which the screens read do not split (Town Center 24, healed and trained troops; inferred). 20,585,227 on 21 Nov after the King's Castle rallies (22,427,011 earlier that day). 23,449,642 on 20 Nov. 23,171,282 on the morning of 18 Nov, 23,042,384 the night before, 17,819,499 on 5 Nov, 13,969,554 on 27 Oct, 12,464,731 on 25 Oct | 2026-12-30 |
 | **Kingdom / Server** | **#2508** | Home realm state (Governor Profile) | 2026-11-18 |
 | **Kingdom Opened** | **2026-09-20 14:45 UTC** | Server open date from the kingshotmastery.com Server Timeline (Unverified: a community tracker; the game shows no server day). The tracker showed **Day 62** on 20 Nov (UTC); the dashboard works the day out from this date, counting the opening day as Day 1 as the tracker does (inferred) | 2026-11-20 |
 | **Alliance** | **SPQ** | Primary allied faction (Governor Profile) | 2026-11-18 |
@@ -23,7 +23,46 @@ Dates in the **Updated** column, and in _(YYYY-MM-DD)_ after other values, show 
 | **Governor Gear** | **6 / 6 Equipped** | 30, 25 and 23 Dec: 5 Rare and 1 Uncommon (1-Star) piece worn, with 18 of 18 Governor Charms (see below). 17 Dec: 4 Rare and 2 Uncommon (1-Star). On 18 Nov: 6 Uncommon pieces worn, four of them 1-Star (see "Governor Gear" below; one was 1-Star on 5 Nov); 3 / 6 on 27 Oct | 2026-12-30 |
 | **Conquest Stage** | **363** | Current stage on the Conquest screen, 30 Dec. 360 on 25 Dec. 356 on 23 Dec. 350 on 17 Dec. 339 on 18 and 20 Nov, 306 on 5 Nov | 2026-12-30 |
 
+### Bonus Overview (whole account)
+
+From the magnifier beside the power on the Governor Profile, 30 Dec, 06:41 UTC. The six power parts add up to exactly 40,761,863. These
+bonuses are for the whole account; the research share alone is under "Tech Bonus Overview". _(2026-12-30)_
+
+| Group | Value | Total | Updated |
+| :--- | :--- | :--- | :---: |
+| Power | **Troops Power** | 12,131,500 | 2026-12-30 |
+| Power | **Building Power** | 2,390,916 | 2026-12-30 |
+| Power | **Tech Power** | 3,384,282 | 2026-12-30 |
+| Power | **Governor Gear Power** | 6,707,000 (gear and charms) | 2026-12-30 |
+| Power | **Hero Power** | 12,480,725 (exactly the 17 heroes of `hero.md`) | 2026-12-30 |
+| Power | **Pet Power** | 3,667,440 (exactly the five pets below) | 2026-12-30 |
+| Battle | **Victories / losses** | 169 / 32 (84.1% won) | 2026-12-30 |
+| Battle | **As attacker: won / lost** | 161 / 23 | 2026-12-30 |
+| Battle | **As defender: won / lost** | 8 / 9 | 2026-12-30 |
+| Battle | **Successful scouts** | 32 | 2026-12-30 |
+| Battle | **Kills / troops lost** | 794,061 / 75,913 | 2026-12-30 |
+| Military | **March queue / march speed** | 4 / +10.0% | 2026-12-30 |
+| Military | **Deployment Capacity (without heroes)** | 65,300 | 2026-12-30 |
+| Military | **Training Capacity** | 613 | 2026-12-30 |
+| Military | **Training Speed / Healing Speed** | +177.7% / +414.8% | 2026-12-30 |
+| Military | **Squads' Attack / Defense** | +79.1% / +74.1% | 2026-12-30 |
+| Military | **Squads' Lethality / Health** | +23.5% / +23.5% | 2026-12-30 |
+| Military | **Infantry Attack / Defense** | +97.0% / +97.5% | 2026-12-30 |
+| Military | **Infantry Lethality / Health** | +128.5% / +129.0% | 2026-12-30 |
+| Military | **Cavalry Attack / Defense** | +92.8% / +88.0% | 2026-12-30 |
+| Military | **Cavalry Lethality / Health** | +110.2% / +111.0% | 2026-12-30 |
+| Military | **Archer Attack / Defense** | +97.0% / +97.5% | 2026-12-30 |
+| Military | **Archer Lethality / Health** | +116.0% / +115.4% | 2026-12-30 |
+| City | **Defender Squads' Attack / Defense** | +0.0% / +0.0% | 2026-12-30 |
+| City | **Territory Defender Attack / Defense** | +10.0% / +10.0% | 2026-12-30 |
+| Resources | **Gathering: bread / wood / stone / iron** | +185.5% / +185.5% / +185.0% / +215.0% | 2026-12-30 |
+| Growth | **Construction Speed / Research Speed** | +54.4% / +53.1% | 2026-12-30 |
+| Growth | **Hunting March Speed** | +10.0% | 2026-12-30 |
+
 ### Governor Gear
+
+**30 Dec:** the icons of all six pieces and 18 charms are the same as on 23 Dec, and the Bonus Overview gives the same total, 6,707,000, so
+the values below still hold; the single pieces were not opened again. _(2026-12-30)_
 
 Read from the Governor Profile on 2026-12-23 by opening each piece: five slots now hold a Rare piece and the amulet an Uncommon 1-Star
 piece. On 2026-12-17 the legs were still Uncommon 1-Star too. The power below is the gear without its charms, as recorded before; the
@@ -31,12 +70,12 @@ screen now shows both together (next table). On 2026-11-18 all six were Uncommon
 
 | Slot icon | Item | Rarity | Power | Gear Stats | Updated |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| **Crown** | **Pioneer's Wreath** | Rare | 408,000 | Cavalry Attack +17.00% / Cavalry Defense +17.00% (Plain Hood, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-23 |
-| **Chest** | **Pioneer's Garb** | Rare | 408,000 | Infantry Attack +17.00% / Infantry Defense +17.00% (Modest Cloak, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-23 |
-| **Ring** | **Ranger's Lament** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Oakheart Ring, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-23 |
-| **Amulet** | **Charmstone** | Uncommon (1-Star) | 306,000 | Cavalry Attack +12.75% / Cavalry Defense +12.75% (no star, 224,400 and +9.35% on 18 Nov) | 2026-12-23 |
-| **Legs** | **Pioneer's Gaiters** | Rare | 408,000 | Infantry Attack +17.00% / Infantry Defense +17.00% (Plain Breeches, 1-Star, 306,000 and +12.75% on 17 Dec) | 2026-12-23 |
-| **Weapon** | **Pioneer's Quarterstaff** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Shortstaff, 224,400 and +9.35% on 18 Nov) | 2026-12-23 |
+| **Crown** | **Pioneer's Wreath** | Rare | 408,000 | Cavalry Attack +17.00% / Cavalry Defense +17.00% (Plain Hood, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-30 |
+| **Chest** | **Pioneer's Garb** | Rare | 408,000 | Infantry Attack +17.00% / Infantry Defense +17.00% (Modest Cloak, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-30 |
+| **Ring** | **Ranger's Lament** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Oakheart Ring, 1-Star, 306,000 and +12.75% on 18 Nov) | 2026-12-30 |
+| **Amulet** | **Charmstone** | Uncommon (1-Star) | 306,000 | Cavalry Attack +12.75% / Cavalry Defense +12.75% (no star, 224,400 and +9.35% on 18 Nov) | 2026-12-30 |
+| **Legs** | **Pioneer's Gaiters** | Rare | 408,000 | Infantry Attack +17.00% / Infantry Defense +17.00% (Plain Breeches, 1-Star, 306,000 and +12.75% on 17 Dec) | 2026-12-30 |
+| **Weapon** | **Pioneer's Quarterstaff** | Rare | 408,000 | Archer Attack +17.00% / Archer Defense +17.00% (Shortstaff, 224,400 and +9.35% on 18 Nov) | 2026-12-30 |
 
 Slot names are read from the icons (inferred). Totals: gear power without charms 2,346,000 (5 × 408,000 + 306,000; 2,244,000 on 17 Dec, 1,672,800 on 18 Nov); Attack and Defense of Cavalry, Infantry and Archer are +29.75% (17.00% + 12.75%) for Cavalry and +34.00% (17.00% + 17.00%) for Infantry and Archer (Infantry +29.75% on 17 Dec). A star raises an Uncommon piece from 224,400 to 306,000 power and from +9.35% to +12.75%; a Rare piece without a star has 408,000 and +17.00%. _(2026-12-23)_
 
@@ -46,12 +85,12 @@ Town Center 25 opened the charms. All 18 are placed, read on the same screens; t
 
 | Piece | Charms | Power on screen (gear + charms) | Charm stats | Updated |
 | :--- | :---: | :---: | :--- | :---: |
-| **Crown** | 3 × Lv. 1 | 1,025,100 | Cavalry Lethality and Health +27.00% each | 2026-12-23 |
-| **Amulet** | 3 × Lv. 1 | 923,100 | Cavalry Lethality and Health +27.00% each | 2026-12-23 |
-| **Chest** | 3 × Lv. 2 | 1,272,000 | Infantry Lethality and Health +36.00% each | 2026-12-23 |
-| **Legs** | 3 × Lv. 2 | 1,272,000 | Infantry Lethality and Health +36.00% each | 2026-12-23 |
-| **Ring** | 2 × Lv. 2, 1 × Lv. 1 | 1,189,700 | Archer Lethality and Health +33.00% each | 2026-12-23 |
-| **Weapon** | 3 × Lv. 1 | 1,025,100 | Archer Lethality and Health +27.00% each | 2026-12-23 |
+| **Crown** | 3 × Lv. 1 | 1,025,100 | Cavalry Lethality and Health +27.00% each | 2026-12-30 |
+| **Amulet** | 3 × Lv. 1 | 923,100 | Cavalry Lethality and Health +27.00% each | 2026-12-30 |
+| **Chest** | 3 × Lv. 2 | 1,272,000 | Infantry Lethality and Health +36.00% each | 2026-12-30 |
+| **Legs** | 3 × Lv. 2 | 1,272,000 | Infantry Lethality and Health +36.00% each | 2026-12-30 |
+| **Ring** | 2 × Lv. 2, 1 × Lv. 1 | 1,189,700 | Archer Lethality and Health +33.00% each | 2026-12-30 |
+| **Weapon** | 3 × Lv. 1 | 1,025,100 | Archer Lethality and Health +27.00% each | 2026-12-30 |
 
 Totals: 6,707,000 power, 4,361,000 of it from charms. Lethality and Health: Cavalry +54.00%, Infantry +72.00%, Archer +60.00%. One Lv. 1 charm gives
 205,700 power and +9.00%, one Lv. 2 charm 288,000 and +12.00%: worked out from the screens, and the sums fit all six pieces (inferred). _(2026-12-23)_
@@ -97,46 +136,46 @@ The Town Center screens of 5 Nov, 18 Nov and 23 Dec show the same six perk icons
 The building's Details screen of 22 Oct reads "An Institute for researching new technologies. Upgrade for access to more powerful tech." On 18 Nov the building's label on the city map reads **Academy** with level 23.
 
 * **Institute Level:** **Level 25** (the Academy's label on the city map, 23, 25 and 30 Dec; Level 24 on 17 Dec, Level 23 on 18 Nov, Level 20 on 22 Oct) _(2026-12-30)_
-* **Research Speed Bonus:** **+15.60%** in total (Tech Bonus Overview, 17, 23 and 25 Dec; +13.60% on 20 Nov) _(2026-12-25)_
+* **Research Speed Bonus:** **+15.60%** from research (Tech Bonus Overview, 30 Dec, as on 17, 23 and 25 Dec; +13.60% on 20 Nov); +53.1% with everything (Bonus Overview, 30 Dec) _(2026-12-30)_
 * **Building Power:** **94,996** at Lv 20; Lv 21 shows 107,624 (+12,628); later levels were not read _(2026-10-22)_
 * **Current Research:** **Bulwark Formations V**, 1 day 8 h 38 min left on 30 Dec, 06:14 UTC. Weapons Prep V on 25 Dec _(2026-12-30)_
 * **Queues (side panel, 30 Dec, 06:14 UTC):** Building Queue 1 and 2 are both **idle**; Infantry, Cavalry and Archer training are all **idle**; research **Bulwark Formations V**, 1 day 8 h 38 min left. The city map shows the Command Center at Lv. 25. The quest bar says "Upgrade Town Center to Lv. 26 (25 / 26)" _(2026-12-30)_
-* **Research Levels:** Battle tab, 25 Dec; the rows below Cavalry Charge V are from 23 Dec. Tier IV: Regimental Expansion at the maximum; Close Combat, Targeted Sniping, Lance Upgrade, Shield Upgrade, Leathercraft and Fortified Mail 4 / 5 (the last two 3 / 5 on 23 Dec). Tier V: Weapons Prep 2 / 6; Reprisal Tactics, Precision Targeting, Cavalry Charge, Defensive Formations, Picket Lines and Bulwark Formations 1 / 6; Special Defensive Training V is open at 0 / 6 and everything below it is locked. The Growth and Economy trees were not opened; their totals are in the table below _(2026-12-25)_
+* **Research Levels:** all three trees, 30 Dec, 07:01 UTC. **Battle:** Tier IV: Regimental Expansion and all above it that was seen at the maximum; Close Combat, Targeted Sniping, Lance Upgrade, Shield Upgrade, Leathercraft and Fortified Mail 4 / 5. Tier V: Weapons Prep 3 / 6 (2 on 25 Dec); Reprisal Tactics, Precision Targeting, Cavalry Charge, Defensive Formations and Picket Lines 2 / 6 (1 on 25 Dec); Bulwark Formations 1 / 6, the second level is running; Special Defensive Training 0 / 6, open; the rest is locked. **Growth:** Tool Enhancement V, Bandaging V and Trainer Tools V at the maximum; Tooling Up VI 1 / 3; Ward Expansion VI and Camp Expansion VI 0 / 3, open. **Economy:** Food Foraging IV, Stone Gathering III, Wood Gathering IV and Iron Mining III at the maximum; Bread Output V, Stone Output IV and Wood Output V 2 / 3; Iron Output IV 0 / 3, open _(2026-12-30)_
 
 #### Tech Bonus Overview
 
-All research bonuses together, from the list button on the Tech Research screen, read again on 25 Dec (older values in brackets where they changed). These are research only; heroes, gear and buildings add their own.
+All research bonuses together, from the list button on the Tech Research screen, read again on 30 Dec, 07:01 UTC (25 Dec in brackets where they changed). These are research only; heroes, gear and buildings add their own.
 
 | Tree | Bonus | Total | Updated |
 | :--- | :--- | :---: | :---: |
-| Growth | **Research Speed** | +15.60% | 2026-12-25 |
-| Growth | **Construction Speed** | +17.40% | 2026-12-25 |
-| Growth | **Healing Speed** | +224.80% | 2026-12-25 |
-| Growth | **Training Speed** | +112.60% | 2026-12-25 |
-| Growth | **Infirmary Capacity** | +56,300 | 2026-12-25 |
-| Growth | **Training Capacity** | +112 | 2026-12-25 |
-| Growth | **March Queue** | +3 | 2026-12-25 |
-| Economy | **Bread Output** | +83.50% | 2026-12-25 |
-| Economy | **Wood Output** | +83.50% | 2026-12-25 |
-| Economy | **Stone Output** | +83.50% | 2026-12-25 |
-| Economy | **Iron Output** | +67.50% | 2026-12-25 |
-| Economy | **Bread Gathering Speed** | +135.50% | 2026-12-25 |
-| Economy | **Wood Gathering Speed** | +135.50% | 2026-12-25 |
-| Economy | **Stone Gathering Speed** | +135.00% | 2026-12-23 |
-| Economy | **Iron Mining Speed** | +135.00% | 2026-12-23 |
-| Battle | **Infantry Attack / Defense** | +48.25% / +48.25% | 2026-12-25 |
-| Battle | **Infantry Lethality / Health** | +37.00% / +37.00% | 2026-12-25 |
-| Battle | **Cavalry Attack / Defense** | +48.25% / +48.25% | 2026-12-25 |
-| Battle | **Cavalry Lethality / Health** | +37.00% / +37.00% (Health +33.00% on 23 Dec) | 2026-12-25 |
-| Battle | **Archer Attack / Defense** | +48.25% / +48.25% | 2026-12-25 |
-| Battle | **Archer Lethality / Health** | +37.00% / +37.00% (Health +33.00% on 23 Dec) | 2026-12-25 |
-| Battle | **Squads' Attack** | +22.50% | 2026-12-25 |
-| Battle | **Squads' Defense / Lethality / Health** | +18.50% / +18.50% / +18.50% | 2026-12-25 |
-| Battle | **Troops Deployment Capacity** | +10,800 | 2026-12-25 |
+| Growth | **Research Speed** | +15.60% | 2026-12-30 |
+| Growth | **Construction Speed** | +17.40% | 2026-12-30 |
+| Growth | **Healing Speed** | +224.80% | 2026-12-30 |
+| Growth | **Training Speed** | +112.60% | 2026-12-30 |
+| Growth | **Infirmary Capacity** | +56,300 | 2026-12-30 |
+| Growth | **Training Capacity** | +112 | 2026-12-30 |
+| Growth | **March Queue** | +3 | 2026-12-30 |
+| Economy | **Bread Output** | +83.50% | 2026-12-30 |
+| Economy | **Wood Output** | +83.50% | 2026-12-30 |
+| Economy | **Stone Output** | +83.50% | 2026-12-30 |
+| Economy | **Iron Output** | +67.50% | 2026-12-30 |
+| Economy | **Bread Gathering Speed** | +135.50% | 2026-12-30 |
+| Economy | **Wood Gathering Speed** | +135.50% | 2026-12-30 |
+| Economy | **Stone Gathering Speed** | +135.00% | 2026-12-30 |
+| Economy | **Iron Mining Speed** | +135.00% | 2026-12-30 |
+| Battle | **Infantry Attack / Defense** | +53.00% / +53.00% (+48.25% each) | 2026-12-30 |
+| Battle | **Infantry Lethality / Health** | +37.00% / +37.00% | 2026-12-30 |
+| Battle | **Cavalry Attack / Defense** | +53.00% / +48.25% (Attack +48.25%) | 2026-12-30 |
+| Battle | **Cavalry Lethality / Health** | +37.00% / +37.00% | 2026-12-30 |
+| Battle | **Archer Attack / Defense** | +53.00% / +53.00% (+48.25% each) | 2026-12-30 |
+| Battle | **Archer Lethality / Health** | +37.00% / +37.00% | 2026-12-30 |
+| Battle | **Squads' Attack** | +24.50% (+22.50%) | 2026-12-30 |
+| Battle | **Squads' Defense / Lethality / Health** | +18.50% / +18.50% / +18.50% | 2026-12-30 |
+| Battle | **Troops Deployment Capacity** | +10,800 | 2026-12-30 |
 
 ## Backpack (Overview: Resources & Speedups)
 
-From the chart button on the Backpack screen, 2026-12-30 (values of 25 Dec in brackets). Pet Food and Hero XP are from the pet and hero screens, and the speedups below were not read again. "Items" are resource packs still in the backpack; "In Stock"
+From the chart button on the Backpack screen, 2026-12-30 (values of 25 Dec in brackets). Pet Food and Hero XP are from the pet and hero screens, and the speedups are from the same chart. "Items" are resource packs still in the backpack; "In Stock"
 is the city's storage plus those items. Custom Resource Chests are not counted (the screen says so).
 
 | Resource | In backpack items | In stock (city + items) | Updated |
@@ -151,31 +190,32 @@ is the city's storage plus those items. Custom Resource Chests are not counted (
 
 | Speedup | Total time in the backpack | Updated |
 | :--- | :---: | :---: |
-| **General Speedup** | 18 h 52 min (2 h 40 min) | 2026-12-25 |
-| **Soldier Training Speedup** | 3 days 8 h 20 min (2 days 7 h 17 min) | 2026-12-25 |
-| **Construction Speedup** | 5 h 45 min (2 h) | 2026-12-25 |
-| **Research Speedup** | 11 h 30 min (16 h 38 min) | 2026-12-25 |
-| **Soldier Healing Speedup** | 5 days 7 h 36 min (4 days 19 h 26 min) | 2026-12-25 |
+| **General Speedup** | 1 day 6 h (read as 1 day 4 h 20 min at 06:37 UTC, plus 100 min from two gift codes minutes later, inferred; 18 h 52 min) | 2026-12-30 |
+| **Soldier Training Speedup** | 4 days 23 h 11 min (3 days 8 h 20 min) | 2026-12-30 |
+| **Construction Speedup** | 3 days 4 h 39 min (5 h 45 min) | 2026-12-30 |
+| **Research Speedup** | 2 h 5 min (11 h 30 min) | 2026-12-30 |
+| **Soldier Healing Speedup** | 6 days 2 h 33 min (5 days 7 h 36 min) | 2026-12-30 |
 
-**Upgrade materials** (Backpack, Other tab, 30 Dec, 25 Dec in brackets; rows dated 25 Dec are further down the tab and were not read again; names marked * are read from the icon only). _(2026-12-30)_
+**Upgrade materials** (Backpack, Other tab, the whole tab, 30 Dec; 25 Dec in brackets; names marked * are read from the icon only). _(2026-12-30)_
 
 | Use | Stock | Updated |
 | :--- | :--- | :---: |
 | **Governor Gear** | Satin 7,702 (6,584); Gilded Threads 24 (24); Artisan's Vision 114 (114) | 2026-12-30 |
 | **Governor Charms** | Charm Designs 82 (68); Charm Guides 8 (8) | 2026-12-30 |
 | **Pets** | Growth Manual 276 (134); Nutrient Potion 25 (0); Common Taming Marks 66 (25); Advanced Taming Marks 2 (1) | 2026-12-30 |
-| **Hero gear*** | Forgehammers 17 (30); Mithril 1; Jabel's widget pieces 9; general widget pieces 1; metal plates 1 × 100 and 1 × 10 (19 and 72; hero gear XP, inferred) | 2026-12-25 |
-| **General hero shards** | Mythic 10 (28); Epic 10 (91); Rare 4 | 2026-12-25 |
-| **Conquest books** | Mythic 56 (31); Epic 13 (21); Rare 40 (30) | 2026-12-25 |
-| **Expedition manuals / development books** | Mythic 98 (74); Epic 19 (53); Rare 77 (46) | 2026-12-25 |
-| **Gems in items** | 30 (3 × 10; 4,028), not counted in the top bar | 2026-12-30 |
+| **Hero gear*** | Forgehammers 10 (17); Mithril 1 (1); Jabel's widget pieces 9 (9); general widget pieces 1 (1); no metal plates in the tab (1 × 100 and 1 × 10). The Gear tab shows no piece without a hero | 2026-12-30 |
+| **General hero shards** | Mythic 3 (10); Epic 11 (10); Rare 4 (4) | 2026-12-30 |
+| **Conquest books** | Mythic 81 (56); Epic 19 (13); Rare 82 (40) | 2026-12-30 |
+| **Expedition manuals / development books** | Mythic 132 (98); Epic 11 (19); Rare 53 (77) | 2026-12-30 |
+| **Gems in items** | 1,030 (3 × 10 read; 10 × 100 more from two gift codes at 06:41 UTC, inferred), not counted in the top bar; 4,028 on 25 Dec | 2026-12-30 |
 | **Truegold*** | 849 (637; a golden ore on the Resources tab; the name is inferred from the events that count Truegold used in buildings) | 2026-12-30 |
 
 Skill books and general shards are one shared stock per rarity. Single heroes' shards are in `hero.md`.
 
 ## Pets
 
-From the Beast Cage on 30 Dec (25 Dec in brackets; the Refine tabs were not opened, so refined stats are from 23 Dec and their totals from 25 Dec). Every pet adds to all marches, and the totals match the game's "Pet Stat Bonuses Details":
+From the Beast Cage on 30 Dec (25 Dec in brackets). The Refine tabs were not opened, but the refined totals are unchanged: research, charms, these totals and one more
+5% give exactly the Bonus Overview of 30 Dec for all six values (inferred). Every pet adds to all marches, and the totals match the game's "Pet Stat Bonuses Details":
 Squads' Attack and Defense +36.60% each (+35.73%; the sum of the five pets); Lethality / Health of Infantry +14.47% / +14.96%, Cavalry +14.18% / +14.99%, Archers
 +13.98% / +13.44%. Refined stats are the average of the six Lethality and Health values. _(2026-12-30)_
 
