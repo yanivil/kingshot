@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- `codes.md`: `LUCKY27` added on 1 Jan, not tried in the game yet.
 - `learned.md`, `lineups.md`: what the rallies of 30 Dec showed about the Guard Station box and Auto-joining.
 - The Guard Station box is ticked on purpose (owner, 30 Dec): its card is removed, and rallies use `Te2` meanwhile.
 - Cards: the Guard Station box (new), KvK days 4 and 5 with the 30 Dec speedups, batches of 613. `CLAUDE.md`: the Bonus Overview screen and the rule
