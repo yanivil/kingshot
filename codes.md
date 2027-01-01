@@ -22,8 +22,6 @@ with ✓.
 
 | Gift Code | Rewards | Source / Notes | Updated |
 | :--- | :--- | :--- | :---: |
-| `EVENT104` | Not recorded | Unverified: found by the automated gift-code check on 31 Dec, listed on 2 trackers (kingshot.net, kingshotmastery.com); not tried in the game yet | 2026-12-31 |
-| `LUCKY27` | Not recorded | Unverified: found by the automated gift-code check on 1 Jan, listed on 3 trackers (kingshot.net, kingshotguide.org, kingshotmastery.com); not tried in the game yet | 2027-01-01 |
 
 ## Expired Codes
 
@@ -35,6 +33,8 @@ outside of redemption period!" for an expired code or "Redemption limit reached!
 
 | Gift Code | Redeemed | Rewards | Source / Notes | Updated |
 | :--- | :---: | :--- | :--- | :---: |
+| `LUCKY27` | ✓ | Not recorded | Found by the gift-code check on 1 Jan (3 trackers). Redeemed by the account owner (told on 1 Jan) | 2027-01-01 |
+| `EVENT104` | ✓ | Not recorded | Found by the gift-code check on 31 Dec (2 trackers). Redeemed by the account owner (told on 1 Jan) | 2027-01-01 |
 | `KS2027` | ✓ | 500 Gems (5 × 100), 50 min of 5-minute speedups (10), 200 VIP points (2 × 100), avatar frame for 3 days | Found on 30 Dec by running the gift-code check by hand (kingshot.net only). Redeemed in the game on 30 Dec: the Rewards window opened | 2026-12-30 |
 | `SAUL1228` | ✓ | 500 Gems (5 × 100), 50 min of 5-minute speedups (10), 200 VIP points (2 × 100), avatar frame for 3 days | Found by the automated gift-code check on 28 Dec (3 trackers). Redeemed in the game on 30 Dec: the Rewards window opened | 2026-12-30 |
 | `SANTAHEARD` | ✗ | Not recorded | Found by the automated gift-code check on 25 Dec (3 trackers). Tried in the game on 30 Dec: "Cannot be redeemed outside of redemption period!", so it expired before it was redeemed on this account | 2026-12-30 |
